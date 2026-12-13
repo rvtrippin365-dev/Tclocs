@@ -1,0 +1,7 @@
+from group import *
+def archive(q):
+ return 'https://archive.org/advancedsearch.php?q='+U.quote_plus(q)+'&fl%5B%5D=identifier&fl%5B%5D=title&rows=100&output=json'
+if __name__=='__main__':
+ many({'at':'https://archive.org/metadata/piaggio-typhoon-50-manual-fin','abr':'https://www.vesparesources.com/files/category/2-largeframe/','pv':'https://wiki.germanscooterforum.de/index.php/Vespa_PX_200_E_(VSX1T)','pva':'https://wiki.germanscooterforum.de/index.php/Vespa_PX_200_E_Arcobaleno/Lusso_(VSX1T)','yplate':'https://www.bike-parts-yam.com/yamaha-motorcycle/125-MOTO/2022','tv':'https://www.vespaforum.com/manuals/More%20Manuals/Piaggio/Typhoon_50_Parts.pdf','grr':'https://scootergrisen.org/scooterhjemmeside/download/gilera_runner_servicemanual_tysk.pdf','grt':'https://scootergrisen.org/scooterhjemmeside/download/piaggio_teknisk_manual.pdf','vmanual':'https://www.manualslib.de/brand/vespa/','pmanual':'https://www.manualslib.de/brand/piaggio/','gmanual':'https://www.manualslib.de/brand/gilera/','pil':'https://www.manualslib.fr/brand/piaggio/','gil':'https://www.manualslib.fr/brand/gilera/','pim':'https://www.manualslib.es/brand/piaggio/','gim':'https://www.manualslib.es/brand/gilera/'})
+ q={str(i):k for i,k in [(173,'piaggio typhoon'),(219,'vespa px'),(390,'gilera runner'),(179,'gilera dna'),(315,'piaggio zip'),(266,'piaggio skipper'),(400,'title:Piaggio')]}
+ for i,k in q.items():get(('ax'+i,archive(k+' AND mediatype:texts')))

@@ -1,0 +1,1623 @@
+{
+  "2": {
+    "grade": "SAE 5W-40",
+    "spec": "API SL · JASO MA2",
+    "note": "BMW recommends ADVANTEC Ultimate. Do not use oil additives.",
+    "scope": "R 1200 GS · US, June 2016 edition",
+    "ref": "PDF p. 190 (printed p. 188)",
+    "url": "https://manuals.bmw-motorrad.com/manuals/BA-Extern/IN/BA-INTERNET-COM/PDF/R_0A61_RM_0616_07.pdf#page=190"
+  },
+  "4": {
+    "grade": "SAE 10W-40 or 10W-50",
+    "spec": "API SH or higher · JASO MA",
+    "note": "Semi-synthetic or fully synthetic motorcycle oil. The chart shows 10W-40 from −10 to 40 °C and 10W-50 from −10 °C to above 40 °C. Do not use oil additives.",
+    "scope": "Street Triple S (660 cc), R, R LRH and RS · Dec 2019 handbook",
+    "ref": "PDF pp. 143, 202, 206, 210",
+    "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Street_Triple_Owners_Handbook_3855672EN.pdf?v=1587544429#page=143"
+  },
+  "7": {
+    "grade": "SAE 10W-40",
+    "note": "Suzuki specifies ECSTAR R9000 or an equivalent meeting these standards. Do not mix oils. Avoid oils labelled “Energy Conserving” or “Resource Conserving”. See the chart for alternatives. Only API SJ or SL applies to 10W-30.",
+    "ref": "ManualsLib pp. 148–149",
+    "scope": "GSX-R 1000 2024",
+    "spec": "API SJ, SL, SM or SN · JASO MA (MA1 or MA2)",
+    "url": "https://www.manualslib.com/manual/3506908/Suzuki-Gsx-R-1000-2024.html?page=148#manual"
+  },
+  "8": {
+    "grade": "SAE 10W-40 or 15W-50",
+    "note": "Fully synthetic. Avoid additives, diesel ratings of CD or higher and “Energy Conserving II” or higher.",
+    "ref": "ManualsLib pp. 127, 95",
+    "scope": "US edition, YZFR1R1, YZFR1R1C, YZFR1MR and YZFR1MRC · 2024",
+    "spec": "API SG or higher · JASO MA",
+    "url": "https://www.manualslib.com/manual/3538917/Yamaha-Yzfr1-2024.html?page=127#manual"
+  },
+  "11": {
+    "grade": "SAE 10W-40",
+    "note": "If unavailable, select an alternative from the manual’s temperature chart.",
+    "ref": "ManualsLib p. 8",
+    "scope": "SV650",
+    "spec": "API SF or SG",
+    "url": "https://www.manualslib.com/manual/1005788/Suzuki-Sv650.html?page=8#manual"
+  },
+  "13": {
+    "grade": "SAE 10W-40",
+    "note": "If unavailable, select an alternative from the manual’s temperature chart.",
+    "ref": "ManualsLib p. 18",
+    "scope": "GSX R600 2003",
+    "spec": "API SF or SG",
+    "url": "https://www.manualslib.com/manual/1215217/Suzuki-Gsx-R600-2003.html?page=18#manual"
+  },
+  "14": {
+    "grade": "SAE 5W-40",
+    "spec": "API SL · JASO MA2",
+    "note": "BMW recommends ADVANTEC Ultimate. Do not use oil additives.",
+    "scope": "R 1250 GS · 2020",
+    "ref": "PDF p. 245 (printed p. 239)",
+    "url": "https://manuals.bmw-motorrad.com/manuals/BA-Extern/IN/BA-INTERNET-COM/PDF/R_0M01_RM_0620_R1250GS_01.pdf#page=245"
+  },
+  "15": {
+    "grade": "SAE 10W-40",
+    "note": "10W-40 is one option for −10 to 40 °C. Check the ambient temperature chart for 10W-50, 15W-40, 20W-40 or 20W-50. Avoid additives, diesel ratings of CD or higher and “Energy Conserving II” or higher.",
+    "ref": "ManualsLib pp. 103, 72",
+    "scope": "US edition, YZFR6J and YZFR6JC · 2017",
+    "spec": "API SG or higher · JASO MA",
+    "url": "https://www.manualslib.com/manual/3303770/Yamaha-Yzf-R6-2017.html?page=103#manual"
+  },
+  "19": {
+    "grade": "SAE 10W-40 or 20W-50",
+    "spec": "Harley-Davidson H-D 360 multigrade",
+    "note": "Use the lowest temperature expected before the next oil change. Choose 10W-40 below 4 °C or 20W-50 above 4 °C. Table 1 also lists SAE 50 above 16 °C and SAE 60 above 27 °C.",
+    "scope": "Sportster XL 883 (International) · 2006",
+    "ref": "Engine Lubrication, Table 1",
+    "url": "https://serviceinfo.harley-davidson.com/sip/service/procedure/2190695378551866064/BLAISE/369695/en_US?uid=369695&nid=5729"
+  },
+  "20": {
+    "grade": "SAE 10W-40 or 15W-50",
+    "spec": "API SH or higher · JASO MA",
+    "note": "Semi-synthetic or fully synthetic motorcycle oil. Do not use oil additives.",
+    "scope": "Bonneville · US 2008 handbook",
+    "ref": "ManualsLib pp. 66, 110",
+    "url": "https://www.manualslib.com/manual/538499/Triumph-Bonneville.html?page=66#manual"
+  },
+  "21": {
+    "grade": "SAE 10W-30",
+    "spec": "API SJ or higher · JASO T 903 MA",
+    "note": "Pro Honda GN4 four-stroke oil or equivalent. Avoid oils labelled “Energy Conserving” or “Resource Conserving”.",
+    "scope": "CBR1000RR · US and Canada · 2024",
+    "ref": "ManualsLib pp. 115, 116, 185",
+    "url": "https://www.manualslib.com/manual/3782177/Honda-Cbr1000rr-2024.html?page=185#manual"
+  },
+  "24": {
+    "grade": "SAE 10W-40",
+    "ref": "ManualsLib p. 549",
+    "scope": "GSX-R750X, 1999 supplement",
+    "spec": "API SF or SG",
+    "url": "https://www.manualslib.com/manual/1024381/Suzuki-1996-Gsx-R750.html?page=549#manual"
+  },
+  "25": {
+    "grade": "SAE 10W-40",
+    "note": "10W-40 is one option for −10 to 40 °C. Check the ambient temperature chart for 10W-50, 15W-40, 20W-40 or 20W-50. Avoid additives, diesel ratings of CD or higher and “Energy Conserving II” or higher.",
+    "ref": "ManualsLib pp. 96, 65",
+    "scope": "US edition, MT07P and MT07PC · 2023",
+    "spec": "API SG or higher · JASO MA",
+    "url": "https://www.manualslib.com/manual/3544510/Yamaha-Mt-07-2023.html?page=96#manual"
+  },
+  "26": {
+    "grade": "SAE 10W-40 or 10W-50",
+    "spec": "API SH or higher · JASO MA",
+    "note": "Semi-synthetic or fully synthetic motorcycle oil. The chart shows 10W-40 from −10 to 40 °C and 10W-50 from −10 °C to above 40 °C. Do not use oil additives.",
+    "scope": "Tiger 800 XR and XC ranges · Aug 2017 handbook",
+    "ref": "PDF pp. 142, 143, 200",
+    "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Tiger_800_Series_Owners_Handbook_English.pdf?v=1587544426#page=142"
+  },
+  "27": {
+    "grade": "SAE 10W-40 or 20W-50",
+    "spec": "Harley-Davidson H-D 360 multigrade",
+    "note": "Use the lowest temperature expected before the next oil change. Choose 10W-40 below 4 °C or 20W-50 above 4 °C. Table 1 also lists SAE 50 above 16 °C and SAE 60 above 27 °C.",
+    "scope": "Sportster XL 1200 (International) · 2006",
+    "ref": "Engine Lubrication, Table 1",
+    "url": "https://serviceinfo.harley-davidson.com/sip/service/procedure/2190695378551866064/BLAISE/369695/en_US?uid=369695&nid=5729"
+  },
+  "28": {
+    "grade": "SAE 10W-40",
+    "spec": "API SG or higher · JASO T 903 MA",
+    "note": "Pro Honda GN4 or HP4 without molybdenum, or equivalent. Avoid graphite additives. Check the temperature chart for other grades. Avoid oils labelled “Energy Conserving”.",
+    "scope": "VFR800/A Interceptor · US and Canada · 2005",
+    "ref": "ManualsLib pp. 114–115",
+    "url": "https://www.manualslib.com/manual/744509/Honda-Vfr800a-2005.html?page=114#manual"
+  },
+  "30": {
+    "grade": "SAE 10W-30",
+    "spec": "API SJ or higher · JASO T 903 MA",
+    "note": "Pro Honda GN4 four-stroke oil or equivalent. Avoid oils labelled “Energy Conserving” or “Resource Conserving”.",
+    "scope": "CBR600RR · US · 2024",
+    "ref": "ManualsLib pp. 49, 119",
+    "url": "https://www.manualslib.com/manual/3579867/Honda-Cbr600rr-2024.html?page=119#manual"
+  },
+  "31": {
+    "grade": "SAE 10W-40",
+    "spec": "API SG or higher · JASO T 903 MA",
+    "note": "The chart also lists 10W-30 from about −10 °C upwards. Use four-stroke motorcycle oil without graphite or molybdenum additives. Avoid oils labelled “Energy Conserving”.",
+    "scope": "CBR600F · 2005",
+    "ref": "ManualsLib pp. 94–95",
+    "url": "https://www.manualslib.com/manual/3586037/Honda-Cbr600f-2005.html?page=94#manual"
+  },
+  "32": {
+    "grade": "SAE 10W-40",
+    "spec": "API SG, SH, SJ, SL or SM · JASO MA, MA1 or MA2",
+    "note": "Kawasaki lists four-stroke motorcycle oils, including semi-synthetic and fully synthetic options. Do not mix in additives. See the temperature chart for other viscosities.",
+    "scope": "Ninja ZX-6R (ZX636KRFAL) (US) · 2024",
+    "ref": "Printed pp. 139–140, Engine Oil",
+    "url": "https://pws.ktivs.net/dispeBook?file=99803-0360&lang_code=EN"
+  },
+  "34": {
+    "grade": "SAE 10W-40",
+    "note": "Avoid additives, diesel ratings of CD or higher and “Energy Conserving II” or higher.",
+    "ref": "ManualsLib pp. 135, 103",
+    "scope": "MTN890R · 2024",
+    "spec": "API SG or higher · JASO MA",
+    "url": "https://www.manualslib.com/manual/3515340/Yamaha-Mt-09-2024.html?page=135#manual"
+  },
+  "35": {
+    "grade": "SAE 5W-40",
+    "spec": "API SJ · JASO MA2",
+    "note": "BMW recommends ADVANTEC Ultimate. Do not use oil additives.",
+    "scope": "S 1000 RR 2021",
+    "ref": "PDF p. 251 (printed p. 245)",
+    "url": "https://manuals.bmw-motorrad.com/manuals/BA-Extern/IN/BA-INTERNET-COM/PDF/S_0E21_RM_0421_01.pdf#page=251"
+  },
+  "36": {
+    "grade": "SAE 10W-30",
+    "spec": "API SJ or higher · JASO T 903 MA",
+    "note": "Pro Honda GN4 four-stroke oil or equivalent. Avoid oils labelled “Energy Conserving” or “Resource Conserving”.",
+    "scope": "NC750X · US and Canada · 2024",
+    "ref": "ManualsLib pp. 116, 186",
+    "url": "https://www.manualslib.com/manual/3782890/Honda-Nc750x-2024.html?page=186#manual"
+  },
+  "41": {
+    "grade": "SAE 10W-40",
+    "spec": "High-detergent oil · Meets or exceeds API SE, SF or SG",
+    "note": "The chart shows 10W-40 from about −10 °C to above 40 °C. Check the ambient temperature chart for other grades.",
+    "scope": "CB600F Hornet · 1997 handbook",
+    "ref": "ManualsLib p. 63",
+    "url": "https://www.manualslib.com/manual/922653/Honda-Cb600f.html?page=63#manual"
+  },
+  "42": {
+    "grade": "SAE 5W-40",
+    "spec": "API SL · JASO MA2",
+    "note": "BMW recommends ADVANTEC Ultimate. Do not use oil additives.",
+    "scope": "R 1200 RT, US model · 2017",
+    "ref": "PDF p. 184 (printed p. 182)",
+    "url": "https://manuals.bmw-motorrad.com/manuals/BA-Extern/IN/BA-INTERNET-COM/PDF/R_0A13_RM_0717_07.pdf#page=184"
+  },
+  "45": {
+    "grade": "SAE 10W-40 or 10W-50",
+    "spec": "API SH or higher · JASO MA",
+    "note": "Semi-synthetic or fully synthetic motorcycle oil. The chart shows 10W-40 from −10 to 40 °C and 10W-50 from −10 °C to above 40 °C. Do not use oil additives.",
+    "scope": "Bonneville T100 and T100 Bud Ekins · Aug 2019 handbook",
+    "ref": "PDF pp. 104, 164, 172",
+    "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Modern_Classics_Owners_Handbook_English.pdf?v=1587544424#page=104"
+  },
+  "46": {
+    "grade": "SAE 10W-40",
+    "spec": "API SE, SF or SG · Alternatively, API SH, SJ or SL with JASO MA",
+    "note": "Use the handbook’s temperature chart to check which viscosity suits your riding conditions.",
+    "scope": "Ninja ZX-10R (ZX1000E8F) (US) · 2008",
+    "ref": "Printed pp. 101–102, Engine Oil",
+    "url": "https://pws.ktivs.net/dispeBook?file=99987-1444&lang_code=EN"
+  },
+  "47": {
+    "grade": "SAE 10W-40",
+    "note": "10W-40 is one option for −10 to 40 °C. Check the ambient temperature chart for 10W-30, 15W-40, 20W-40 or 20W-50. Avoid additives, diesel ratings of CD or higher and “Energy Conserving II” or higher.",
+    "ref": "ManualsLib pp. 90, 54–55",
+    "scope": "FZ6-NHG and FZ6-NAHG · 2009",
+    "spec": "API SG or higher · JASO MA",
+    "url": "https://www.manualslib.com/manual/4503214/Yamaha-Fz6-2009.html?page=90#manual"
+  },
+  "48": {
+    "grade": "SAE 10W-40",
+    "note": "If unavailable, select an alternative from the manual’s temperature chart.",
+    "ref": "ManualsLib p. 30",
+    "scope": "DL650",
+    "spec": "API SF or SG",
+    "url": "https://www.manualslib.com/manual/1090593/Suzuki-Dl650.html?page=30#manual"
+  },
+  "50": {
+    "grade": "SAE 10W-40 or 10W-50",
+    "spec": "API SH or higher · JASO MA",
+    "note": "Semi-synthetic or fully synthetic motorcycle oil. The chart shows 10W-40 from −10 to 40 °C and 10W-50 from −10 °C to above 40 °C. Do not use oil additives.",
+    "scope": "Tiger 900, GT and Rally ranges · Dec 2019 handbook",
+    "ref": "PDF pp. 128, 189, 195",
+    "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Tiger_900_Series_Owners_Handbook_3855668_English.pdf?v=1587544422#page=128"
+  },
+  "52": {
+    "grade": "SAE 10W-40",
+    "ref": "ManualsLib p. 370",
+    "scope": "2002 GSF600K2 and GSF600SK2",
+    "spec": "API SF or SG",
+    "url": "https://www.manualslib.com/manual/1235913/Suzuki-Gsf600y-2000.html?page=370#manual"
+  },
+  "53": {
+    "grade": "SAE 10W-40",
+    "spec": "API SE, SF or SG · Alternatively, API SH or SJ with JASO MA",
+    "note": "The chart shows 10W-40 from −10 °C to 40 °C. Check the chart for other grades by temperature.",
+    "scope": "Ninja ZX-6R ZX600-J3 · US 2002",
+    "ref": "Printed pp. 9, 79, Engine Oil",
+    "url": "https://pws.ktivs.net/dispeBook?file=99987-1091&lang_code=EN"
+  },
+  "56": {
+    "grade": "SAE 10W-40",
+    "spec": "API SG, SH, SJ, SL or SM · JASO MA, MA1 or MA2",
+    "note": "Kawasaki lists four-stroke motorcycle oils, including semi-synthetic and fully synthetic options. Do not mix in additives. See the temperature chart for other viscosities.",
+    "scope": "Z1000SX / Ninja 1000 (ZX1000WJF) (US) · 2018",
+    "ref": "Printed pp. 126–127, Engine Oil",
+    "url": "https://pws.ktivs.net/dispeBook?file=99987-0017&lang_code=EN"
+  },
+  "57": {
+    "grade": "SAE 10W-40",
+    "note": "Avoid oils labelled “Energy Conserving”. If unavailable, select an alternative from the manual’s temperature chart.",
+    "ref": "ManualsLib pp. 16–17",
+    "scope": "GSX-1300R",
+    "spec": "API SF or SG, or API SH or SJ with JASO MA",
+    "url": "https://www.manualslib.com/manual/2760502/Suzuki-Gsx1300r.html?page=16#manual"
+  },
+  "58": {
+    "grade": "SAE 10W-40",
+    "note": "If unavailable, select an alternative from the manual’s temperature chart.",
+    "ref": "ManualsLib p. 16",
+    "scope": "GSF650 series · 2007–2008",
+    "spec": "API SF/SG or SH/SJ with JASO MA",
+    "url": "https://www.manualslib.com/manual/832713/Suzuki-Gsf650a.html?page=16#manual"
+  },
+  "59": {
+    "grade": "SAE 20W-50",
+    "spec": "Harley-Davidson H-D 360",
+    "note": "Preferred for normal riding when the lowest expected temperature is above 4 °C. Table 1 also lists SYN3 full synthetic 15W-50 or 20W-50 above −1 °C and other options for hot weather.",
+    "scope": "Fat Boy 114 (FLFBS) (International) · 2024",
+    "ref": "Engine Lubrication, Table 1",
+    "url": "https://serviceinfo.harley-davidson.com/sip/service/procedure/2239516353231396657/BLAISE/480830/en_US?uid=480830&nid=5729"
+  },
+  "60": {
+    "grade": "SAE 5W-40",
+    "spec": "API SJ · JASO MA2",
+    "note": "BMW recommends ADVANTEC Ultimate. Do not use oil additives.",
+    "scope": "S 1000 XR, US model · 2023",
+    "ref": "PDF p. 226 (printed p. 220)",
+    "url": "https://manuals.bmw-motorrad.com/manuals/BA-Extern/IN/BA-INTERNET-COM/PDF/S_0P13_RM_0823_07.pdf#page=226"
+  },
+  "61": {
+    "grade": "SAE 10W-40",
+    "spec": "API SE, SF or SG · Alternatively, API SH, SJ or SL with JASO MA",
+    "note": "Use the handbook’s temperature chart to check which viscosity suits your riding conditions.",
+    "scope": "ER-6f / Ninja 650R (EX650A6F, US) · 2006",
+    "ref": "Printed pp. 86–87, Engine Oil",
+    "url": "https://pws.ktivs.net/dispeBook?file=99987-1333&lang_code=EN"
+  },
+  "62": {
+    "grade": "SAE 10W-40",
+    "spec": "API SE, SF or SG · Alternatively, API SH or SJ with JASO MA",
+    "note": "Use the handbook’s temperature chart to check which viscosity suits your riding conditions.",
+    "scope": "Z1000 ZR1000A · US 2004, handbook 99987-1214",
+    "ref": "Printed p. 100, Engine Oil",
+    "url": "https://pws.ktivs.net/dispeBook?file=99987-1214&lang_code=EN"
+  },
+  "63": {
+    "grade": "SAE 10W-40",
+    "spec": "API SE, SF or SG · Alternatively, API SH or SJ with JASO MA",
+    "note": "Use the handbook’s temperature chart to check which viscosity suits your riding conditions.",
+    "scope": "Z750 ZR750-J1H · 2004 · handbook 99986-1199",
+    "ref": "Printed p. 74, Engine Oil",
+    "url": "https://pws.ktivs.net/dispeBook?file=99986-1199&lang_code=EN"
+  },
+  "66": {
+    "grade": "SAE 5W-40",
+    "spec": "API SL · JASO MA2",
+    "note": "BMW recommends ADVANTEC Ultimate. Do not use oil additives.",
+    "scope": "R 1300 GS · US, February 2023 edition",
+    "ref": "PDF p. 272 (printed p. 266)",
+    "url": "https://manuals.bmw-motorrad.com/manuals/BA-Extern/IN/BA-INTERNET-COM/PDF/R_0M23_RM_0223_07.pdf#page=272"
+  },
+  "68": {
+    "grade": "SAE 10W-40",
+    "note": "Avoid oils labelled “Energy Conserving” or “Resource Conserving”. If unavailable, select an alternative from the manual’s temperature chart.",
+    "ref": "ManualsLib pp. 58–59",
+    "scope": "GSX-S1000",
+    "spec": "API SG, SH, SJ or SL · JASO MA",
+    "url": "https://www.manualslib.com/manual/1063571/Suzuki-Gsx-S1000.html?page=58#manual"
+  },
+  "73": {
+    "grade": "SAE 10W-40",
+    "note": "10W-40 is one option for about −10 to 45 °C. Check the ambient temperature chart for 10W-30, 15W-40, 20W-40 or 20W-50. Avoid additives, diesel ratings of CD or higher and “Energy Conserving II” or higher.",
+    "ref": "ManualsLib pp. 82, 52",
+    "scope": "XJR1300T · 2004",
+    "spec": "API SE or higher",
+    "url": "https://www.manualslib.com/manual/3033399/Yamaha-Xjr1300t-2004.html?page=82#manual"
+  },
+  "74": {
+    "grade": "SAE 10W-40",
+    "spec": "API SG, SH, SJ, SL or SM · JASO MA, MA1 or MA2",
+    "note": "Kawasaki lists four-stroke motorcycle oils, including semi-synthetic and fully synthetic options. Do not mix in additives. See the temperature chart for other viscosities.",
+    "scope": "ZZR1400 / Ninja ZX-14R (ZX1400ECF) (US) · 2012",
+    "ref": "Printed pp. 121–122, Engine Oil",
+    "url": "https://pws.ktivs.net/dispeBook?file=99987-1710&lang_code=EN"
+  },
+  "77": {
+    "grade": "SAE 10W-40",
+    "spec": "API SG, SH, SJ, SL or SM · JASO MA, MA1 or MA2",
+    "note": "Kawasaki lists four-stroke motorcycle oils, including semi-synthetic and fully synthetic options. Do not mix in additives. See the temperature chart for other viscosities.",
+    "scope": "Versys 650 KLE650H · US 2024",
+    "ref": "Printed pp. 139–140, Engine Oil",
+    "url": "https://pws.ktivs.net/dispeBook?file=99803-0404&lang_code=EN"
+  },
+  "80": {
+    "grade": "SAE 10W-40",
+    "note": "10W-40 is one of four grades on p. 23. Check the ambient temperature chart for 10W-30, 20W-40 or 20W-50. Avoid additives, diesel ratings of CD or higher and “Energy Conserving II” or higher.",
+    "ref": "ManualsLib pp. 23, 76",
+    "scope": "FZS600 · 2000 supplement, base service manual 5DM1-AE1 (1998)",
+    "spec": "API SE or higher · ACEA G4 or G5",
+    "url": "https://www.manualslib.com/manual/3829816/Yamaha-1998-Fzs600-5dm1-Ae1.html?page=23#manual"
+  },
+  "81": {
+    "grade": "SAE 10W-40",
+    "note": "Avoid additives, diesel ratings of CD or higher and “Energy Conserving II” or higher.",
+    "ref": "CarManualsOnline pp. 105, 72",
+    "scope": "Tracer 900 · 2018",
+    "spec": "API SG or higher · JASO MA",
+    "url": "https://www.carmanualsonline.info/yamaha-tracer-900-2018-owners-manual/11"
+  },
+  "83": {
+    "grade": "SAE 10W-40",
+    "note": "Avoid additives, diesel ratings of CD or higher and “Energy Conserving II” or higher.",
+    "ref": "ManualsLib pp. 114, 83",
+    "scope": "FJR1300-AE",
+    "spec": "API SG or higher · JASO MA",
+    "url": "https://www.manualslib.com/manual/1161795/Yamaha-Fjr1300-Ae.html?page=114#manual"
+  },
+  "85": {
+    "grade": "SAE 10W-40",
+    "ref": "ManualsLib p. 337",
+    "scope": "GSF1200K1 · 2001",
+    "spec": "API SF or SG",
+    "url": "https://www.manualslib.com/manual/3835847/Suzuki-Gsf1200-2001.html?page=337#manual"
+  },
+  "87": {
+    "grade": "SAE 10W-50",
+    "spec": "API SL or higher · JASO MA2",
+    "note": "The handbook gives fully synthetic ELF MOTO4 TECH 10W-50 as an example.",
+    "scope": "Interceptor 650 · Europe and UK · June 2024 handbook",
+    "ref": "PDF p. 21",
+    "url": "https://www.royalenfield.com/content/dam/open-pdf/royal-enfield_interceptor-650-owners-manual-english.pdf#page=21"
+  },
+  "89": {
+    "grade": "SAE 10W-40 or 10W-50",
+    "spec": "API SH or higher · JASO MA",
+    "note": "Semi-synthetic or fully synthetic motorcycle oil. The chart shows 10W-40 from −10 to 40 °C and 10W-50 from −10 °C to above 40 °C. Do not use oil additives.",
+    "scope": "Bonneville T120, Ace, Diamond and Bud Ekins · Aug 2019 handbook",
+    "ref": "PDF pp. 104, 164, 168, 172",
+    "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Modern_Classics_Owners_Handbook_English.pdf?v=1587544424#page=104"
+  },
+  "90": {
+    "grade": "SAE 10W-30",
+    "spec": "API SJ or higher · JASO T 903 MA",
+    "note": "Pro Honda GN4 four-stroke oil or equivalent. Avoid oils labelled “Energy Conserving” or “Resource Conserving”.",
+    "scope": "CB1000R · US and Canada · 2024",
+    "ref": "ManualsLib pp. 109, 184",
+    "url": "https://www.manualslib.com/manual/3791818/Honda-Cb1000r-2024.html?page=184#manual"
+  },
+  "92": {
+    "grade": "SAE 10W-40 or 15W-50",
+    "note": "Fully synthetic. Avoid additives, diesel ratings of CD or higher and “Energy Conserving II” or higher.",
+    "ref": "ManualsLib pp. 117, 85",
+    "scope": "US edition, MT10P and MT10PC · 2023",
+    "spec": "API SG or higher · JASO MA",
+    "url": "https://www.manualslib.com/manual/3369933/Yamaha-Mt-10-2023.html?page=117#manual"
+  },
+  "93": {
+    "grade": "SAE 10W-30",
+    "spec": "API SG or higher · JASO T 903 MA",
+    "note": "Honda four-stroke motorcycle oil or equivalent. Avoid oils labelled “Energy Conserving” or “Resource Conserving”.",
+    "scope": "Africa Twin CRF1000A/D and CRF1000A II/D II",
+    "ref": "ManualsLib pp. 106, 198",
+    "url": "https://www.manualslib.com/manual/3270477/Honda-Crf1000l.html?page=198#manual"
+  },
+  "94": {
+    "grade": "SAE 10W-40",
+    "spec": "High-detergent oil · Meets or exceeds API SE, SF or SG",
+    "note": "The chart shows 10W-40 from about −10 °C to above 40 °C. Check the ambient temperature chart for other grades.",
+    "scope": "CBR900RR Fire Blade · 929 cc · handbook 3CMCJ600",
+    "ref": "ManualsLib p. 84",
+    "url": "https://www.manualslib.com/manual/3918032/Honda-Cbr900rr-1999.html?page=84#manual"
+  },
+  "95": {
+    "grade": "SAE 5W-40",
+    "spec": "API SL · JASO MA2",
+    "note": "BMW recommends ADVANTEC Ultimate. Do not use oil additives.",
+    "scope": "S 1000 R, US model · 2018",
+    "ref": "PDF p. 181 (printed p. 179)",
+    "url": "https://manuals.bmw-motorrad.com/manuals/BA-Extern/IN/BA-INTERNET-COM/PDF/S_0D62_RM_0418_07.pdf#page=181"
+  },
+  "98": {
+    "grade": "SAE 10W-40 or 10W-50",
+    "spec": "API SH or higher · JASO MA",
+    "note": "Semi-synthetic or fully synthetic motorcycle oil. The chart shows 10W-40 from −10 to 40 °C and 10W-50 from −10 °C to above 40 °C. Do not use oil additives.",
+    "scope": "Speed Triple S and RS (1050 cc) · Nov 2017 handbook",
+    "ref": "PDF pp. 101, 102, 155",
+    "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Speed_Triple_S_and_Speed_Triple_RS_Owners_Handbook_English.pdf?v=1587544430#page=101"
+  },
+  "100": {
+    "grade": "SAE 10W-40",
+    "note": "10W-40 is one option for −10 to 40 °C. Check the ambient temperature chart for 10W-30, 10W-50, 15W-40, 20W-40 or 20W-50. Avoid additives, diesel ratings of CD or higher and “Energy Conserving II” or higher.",
+    "ref": "ManualsLib pp. 95, 59",
+    "scope": "XJ6F and XJ6FA · 2010",
+    "spec": "API SG or higher · JASO MA",
+    "url": "https://www.manualslib.com/manual/3919944/Yamaha-Xj6f-2010.html?page=95#manual"
+  },
+  "101": {
+    "grade": "SAE 15W-50",
+    "spec": "API SJ · JASO MA2",
+    "note": "BMW recommends ADVANTEC Pro. Do not use oil additives.",
+    "scope": "R nineT 2020",
+    "ref": "PDF p. 168 (printed p. 162)",
+    "url": "https://manuals.bmw-motorrad.com/manuals/BA-Extern/IN/BA-INTERNET-COM/PDF/R_0L51_RM_0620_01.pdf#page=168"
+  },
+  "103": {
+    "grade": "SAE 0W-30 or 10W-30",
+    "spec": "API SL or higher · JASO T 903 MA",
+    "note": "Semi-synthetic or fully synthetic four-stroke motorcycle oil. Avoid oils labelled “Energy Conserving” or “Resource Conserving”.",
+    "scope": "CBR1000SP / CBR1000ST · 2024",
+    "ref": "ManualsLib pp. 149, 231",
+    "url": "https://www.manualslib.com/manual/3454772/Honda-Cbr1000sp-2024.html?page=231#manual"
+  },
+  "104": {
+    "grade": "SAE 10W-40 or 15W-50",
+    "spec": "API SH or higher · JASO MA",
+    "note": "Semi-synthetic or fully synthetic motorcycle oil. Do not use oil additives.",
+    "scope": "Daytona 675 · US 2006 handbook",
+    "ref": "ManualsLib pp. 114, 73",
+    "url": "https://www.manualslib.com/manual/461455/Triumph-Daytona-675.html?page=114#manual"
+  },
+  "106": {
+    "grade": "SAE 10W-40",
+    "note": "10W-40 is one option for −10 to 40 °C. Check the ambient temperature chart for 10W-50, 15W-40, 20W-40 or 20W-50. Avoid additives, diesel ratings of CD or higher and “Energy Conserving II” or higher.",
+    "ref": "ManualsLib pp. 112, 80",
+    "scope": "XTZ07AS, Canadian edition · 2025",
+    "spec": "API SG or higher · JASO MA",
+    "url": "https://www.manualslib.com/manual/3683413/Yamaha-Tenere-700-2025.html?page=112#manual"
+  },
+  "107": {
+    "grade": "SAE 10W-40 or 15W-50",
+    "spec": "API SH or higher · JASO MA",
+    "note": "Semi-synthetic or fully synthetic motorcycle oil. Do not use oil additives.",
+    "scope": "Sprint ST 1050 · Service manual, section 8.6",
+    "ref": "ManualsLib p. 124",
+    "url": "https://www.manualslib.com/manual/3682364/Triumph-Sprint-St.html?page=124#manual"
+  },
+  "109": {
+    "grade": "SAE 10W-30",
+    "spec": "API SG or higher · JASO T 903 MA",
+    "note": "10W-30 covers −10 to 30 °C in the chart. Check the chart for other temperatures. Use four-stroke motorcycle oil without graphite or molybdenum additives. Avoid oils labelled “Energy Conserving”.",
+    "scope": "CBF600N · 2006",
+    "ref": "ManualsLib pp. 92–93",
+    "url": "https://www.manualslib.com/manual/3850266/Honda-Cbf600n-2006.html?page=92#manual"
+  },
+  "110": {
+    "grade": "SAE 20W-50",
+    "spec": "Harley-Davidson H-D 360",
+    "note": "Preferred for normal riding when the lowest expected temperature is above 4 °C. Table 1 also lists SYN3 full synthetic 15W-50 or 20W-50 above −1 °C and other options for hot weather.",
+    "scope": "Heritage Classic 114 (FLHCS) (International) · 2024",
+    "ref": "Engine Lubrication, Table 1",
+    "url": "https://serviceinfo.harley-davidson.com/sip/service/procedure/2239516353231396657/BLAISE/480830/en_US?uid=480830&nid=5729"
+  },
+  "111": {
+    "grade": "SAE 10W-40",
+    "note": "If unavailable, select an alternative from the manual’s temperature chart.",
+    "ref": "ManualsLib p. 15",
+    "scope": "GSX1400 owner’s manual, 2001 publication",
+    "spec": "API SF or SG",
+    "url": "https://www.manualslib.com/manual/1147389/Suzuki-Gsx1400.html?page=15#manual"
+  },
+  "113": {
+    "grade": "SAE 10W-30",
+    "spec": "API SG or higher · JASO T 903 MA",
+    "note": "10W-30 covers −10 to 30 °C in the chart. Check the chart for other temperatures. Use four-stroke motorcycle oil without graphite or molybdenum additives. Avoid oils labelled “Energy Conserving”.",
+    "scope": "CBF1000/A · 2006",
+    "ref": "ManualsLib pp. 89–90",
+    "url": "https://www.manualslib.com/manual/1054834/Honda-2006-Cbf1000-A.html?page=89#manual"
+  },
+  "114": {
+    "grade": "SAE 10W-40",
+    "spec": "API SH or higher · JASO MA",
+    "note": "Triumph recommends fully synthetic 10W-40 for most conditions. The chart shows −10 to 40 °C for this grade. The handbook gives conflicting alternatives of 10W-50 and 15W-50. Check with Triumph before using another grade.",
+    "scope": "Explorer XR and XC ranges · Dec 2015 handbook",
+    "ref": "PDF pp. 140, 139, 185",
+    "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Tiger_Explorer_Owner_Manual-EN.pdf?v=1587544434#page=140"
+  },
+  "115": {
+    "grade": "SAE 10W-40 or 20W-50",
+    "spec": "Harley-Davidson H-D 360 multigrade",
+    "note": "Use the lowest temperature expected before the next oil change. Choose 10W-40 below 4 °C or 20W-50 above 4 °C. Table 1 also lists SAE 50 above 16 °C and SAE 60 above 27 °C.",
+    "scope": "Touring Road King / Classic (International) · 2005",
+    "ref": "Engine Lubrication, Table 1",
+    "url": "https://serviceinfo.harley-davidson.com/sip/service/procedure/2193776455017943760/BLAISE/369667/en_US?uid=369667&nid=5729"
+  },
+  "116": {
+    "grade": "SAE 10W-40",
+    "spec": "API SE, SF or SG · Alternatively, API SH, SJ, SL or SM with JASO MA, MA1 or MA2",
+    "note": "Do not mix in additives. Use the handbook’s temperature chart to check which viscosity suits your riding conditions.",
+    "scope": "ER-6n (ER650C9F) (US) · 2009",
+    "ref": "Printed pp. 92–93, Engine Oil",
+    "url": "https://pws.ktivs.net/dispeBook?file=99987-1499&lang_code=EN"
+  },
+  "117": {
+    "grade": "SAE 10W-40 or 20W-50",
+    "spec": "Harley-Davidson H-D 360 multigrade",
+    "note": "Use the lowest temperature expected before the next oil change. Choose 10W-40 below 4 °C or 20W-50 above 4 °C.",
+    "scope": "VRSC V-Rod family (International) · 2006",
+    "ref": "Engine Lubrication, Table 1",
+    "url": "https://serviceinfo.harley-davidson.com/sip/service/procedure/2190625472011446989/BLAISE/369695/en_US?uid=369695&nid=5729"
+  },
+  "118": {
+    "grade": "SAE 10W-40 or 10W-50",
+    "spec": "API SH or higher · JASO MA",
+    "note": "Semi-synthetic or fully synthetic motorcycle oil. The chart shows 10W-40 from −10 to 40 °C and 10W-50 from −10 °C to above 40 °C. Do not use oil additives.",
+    "scope": "Speed Triple S and RS (1050 cc) · Nov 2017 handbook",
+    "ref": "PDF pp. 101, 102, 155",
+    "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Speed_Triple_S_and_Speed_Triple_RS_Owners_Handbook_English.pdf?v=1587544430#page=101"
+  },
+  "119": {
+    "grade": "SAE 10W-40 or 10W-50",
+    "spec": "API SH or higher · JASO MA",
+    "note": "Semi-synthetic or fully synthetic motorcycle oil. The chart shows 10W-40 from −10 to 40 °C and 10W-50 from −10 °C to above 40 °C. Do not use oil additives.",
+    "scope": "Tiger 1200 XR and XC ranges · Oct 2017 handbook",
+    "ref": "PDF pp. 178, 226",
+    "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Tiger_1200_Series_Owners_Handbook_English.pdf?v=1587544419#page=178"
+  },
+  "120": {
+    "grade": "SAE 10W-40",
+    "spec": "API SG, SH, SJ, SL or SM · JASO MA, MA1 or MA2",
+    "note": "Kawasaki lists four-stroke motorcycle oils, including semi-synthetic and fully synthetic options. Do not mix in additives. See the temperature chart for other viscosities.",
+    "scope": "Z900RS (ZR900CSFBL) (US) · 2025",
+    "ref": "Printed pp. 118–119, Engine Oil",
+    "url": "https://pws.ktivs.net/dispeBook?file=99814-0046&lang_code=EN"
+  },
+  "122": {
+    "grade": "SAE 10W-40",
+    "note": "Avoid oils labelled “Energy Conserving”. If unavailable, select an alternative from the manual’s temperature chart.",
+    "ref": "ManualsLib pp. 20–21",
+    "scope": "GSF1250",
+    "spec": "API SF or SG, or API SH or SJ with JASO MA",
+    "url": "https://www.manualslib.com/manual/1964615/Suzuki-Gsf1250.html?page=20#manual"
+  },
+  "124": {
+    "grade": "SAE 10W-40 or 20W-50",
+    "spec": "Harley-Davidson H-D 360 multigrade",
+    "note": "Use the lowest temperature expected before the next oil change. Choose 10W-40 below 4 °C or 20W-50 above 4 °C. Table 1 also lists SAE 50 above 16 °C and SAE 60 above 27 °C.",
+    "scope": "Dyna Street Bob (FXDB) (US) · 2009",
+    "ref": "Engine Lubrication, Table 1",
+    "url": "https://serviceinfo.harley-davidson.com/sip/service/procedure/2190537138068913871/BLAISE/369240/en_US?uid=369240&nid=5729"
+  },
+  "126": {
+    "grade": "SAE 10W-40",
+    "spec": "API SG, SH, SJ, SL or SM · JASO MA, MA1 or MA2",
+    "note": "Kawasaki lists four-stroke motorcycle oils, including semi-synthetic and fully synthetic options. Do not mix in additives. See the temperature chart for other viscosities.",
+    "scope": "Ninja 1000SX (ZX1002KRFAL) (US) · 2024",
+    "ref": "Printed pp. 163–164, Engine Oil",
+    "url": "https://pws.ktivs.net/dispeBook?file=99803-0422&lang_code=EN"
+  },
+  "127": {
+    "grade": "SAE 10W-40 or 10W-50",
+    "spec": "API SH or higher · JASO MA",
+    "note": "Semi-synthetic or fully synthetic motorcycle oil. The chart shows 10W-40 from −10 to 40 °C and 10W-50 from −10 °C to above 40 °C. Do not use oil additives.",
+    "scope": "Bonneville Speedmaster · Aug 2017 handbook",
+    "ref": "PDF pp. 82, 133",
+    "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Bonneville_Bobber_Bobber_Black_Bonneville_Speedmaster_Owners_Handbook_English_1.pdf?v=1587486952#page=82"
+  },
+  "129": {
+    "grade": "SAE 10W-40 or 20W-50",
+    "spec": "Harley-Davidson H-D 360 multigrade",
+    "note": "Use the lowest temperature expected before the next oil change. Choose 10W-40 below 4 °C or 20W-50 above 4 °C. Table 1 also lists SAE 50 above 16 °C and SAE 60 above 27 °C.",
+    "scope": "Dyna Fat Bob (FXDF, US) · 2009",
+    "ref": "Engine Lubrication, Table 1",
+    "url": "https://serviceinfo.harley-davidson.com/sip/service/procedure/2190537138068913871/BLAISE/369240/en_US?uid=369240&nid=5729"
+  },
+  "130": {
+    "grade": "SAE 15W-50",
+    "scope": "Multistrada 1200 · 2016",
+    "ref": "ManualsLib pp. 320–321",
+    "url": "https://www.manualslib.com/manual/1310867/Ducati-Multistrada-1200-2016.html?page=320#manual",
+    "spec": "API SM · JASO MA2",
+    "note": "Ducati recommends Shell Advance 4T Ultra. Other motorcycle oils must match this grade and both standards."
+  },
+  "131": {
+    "grade": "SAE 10W-40",
+    "note": "10W-40 is one option for about −10 to 45 °C. Check the ambient temperature chart for 10W-30, 15W-40, 20W-40 or 20W-50. Avoid friction modifiers, chemical additives, diesel ratings above CD and “Energy Conserving II” or higher.",
+    "ref": "ManualsLib pp. 106, 65",
+    "scope": "US edition, FZS1000N and FZS1000NC",
+    "spec": "API SE or higher",
+    "url": "https://www.manualslib.com/manual/559992/Yamaha-Fzs1000n.html?page=106#manual"
+  },
+  "132": {
+    "grade": "SAE 10W-40",
+    "spec": "API SG, SH, SJ, SL or SM · JASO MA, MA1 or MA2",
+    "note": "Kawasaki lists four-stroke motorcycle oils, including semi-synthetic and fully synthetic options. Do not mix in additives. See the temperature chart for other viscosities.",
+    "scope": "Z900 (ZR900SSFAL) (US) · 2025",
+    "ref": "Printed pp. 163–164, Engine Oil",
+    "url": "https://pws.ktivs.net/dispeBook?file=99814-0076&lang_code=EN"
+  },
+  "136": {
+    "grade": "SAE 10W-40 or 10W-50",
+    "spec": "API SH or higher · JASO MA",
+    "note": "Semi-synthetic or fully synthetic motorcycle oil. The chart shows 10W-40 from −10 to 40 °C and 10W-50 from −10 °C to above 40 °C. Do not use oil additives.",
+    "scope": "Street Twin 900 · Aug 2019 handbook",
+    "ref": "PDF pp. 104, 184",
+    "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Modern_Classics_Owners_Handbook_English.pdf?v=1587544424#page=104"
+  },
+  "140": {
+    "grade": "SAE 15W-50 or 10W-40",
+    "spec": "API SF–SH or CCMC G4–G5",
+    "note": "Use non-synthetic HD oil without additives. 15W-50 from −15 °C or 10W-40 from −20 to 20 °C. See the temperature chart for other grades.",
+    "scope": "F 650 GS and Dakar · October 2003 GB maintenance instructions",
+    "ref": "PDF p. 70 (printed p. 68)",
+    "url": "https://manuals.bmw-motorrad.com/manuals/BA-Extern/IN/BA-INTERNET-COM/PDF/F_0175_ST_1003_F650GS_01.pdf#page=70"
+  },
+  "141": {
+    "grade": "SAE 10W-50 or 5W-40",
+    "spec": "JASO T903 MA",
+    "note": "Use fully synthetic 10W-50 at 0 °C and above or synthetic 5W-40 below 0 °C. KTM recommends Motorex Power Synt 4T.",
+    "scope": "1290 Super Adventure, 2016",
+    "ref": "ManualsLib pp. 237, 245–246",
+    "url": "https://www.manualslib.com/manual/1150032/Ktm-1290-Super-Adventure.html?page=245#manual"
+  },
+  "142": {
+    "grade": "SAE 10W-50 or 5W-40",
+    "spec": "JASO T903 MA2",
+    "note": "Use fully synthetic 10W-50 at 0 °C and above or fully synthetic 5W-40 below 0 °C. KTM recommends Motorex Power Synt 4T.",
+    "scope": "1290 Super Duke R, 2021",
+    "ref": "ManualsLib pp. 165, 177–178",
+    "url": "https://www.manualslib.com/manual/2777647/Ktm-1290-Super-Duke-R-2021.html?page=177#manual"
+  },
+  "143": {
+    "grade": "SAE 10W-40",
+    "note": "The chart shows 10W-40 for −10 to 40 °C. Avoid additives, diesel ratings of CD or higher and “Energy Conserving II” or higher.",
+    "ref": "ManualsLib pp. 89, 60",
+    "scope": "MTT690 and MTT690-U · 2020",
+    "spec": "API SG or higher · JASO MA",
+    "url": "https://www.manualslib.com/manual/2171521/Yamaha-Tracer-700-2020.html?page=89#manual"
+  },
+  "144": {
+    "grade": "SAE 10W-30 or 20W-40",
+    "note": "The chart shows about −10 to 35 °C for 10W-30 and 5 to 45 °C for 20W-40. Avoid additives, diesel ratings of CD or higher and “Energy Conserving II” or higher.",
+    "ref": "ManualsLib pp. 107, 66",
+    "scope": "US edition, FZS1000R, FZS1000RC, FZS1000SR and FZS1000SRC",
+    "spec": "API SE or higher",
+    "url": "https://www.manualslib.com/manual/659465/Yamaha-Fz1.html?page=107#manual"
+  },
+  "151": {
+    "grade": "SAE 15W-50",
+    "spec": "API SJ · JASO MA2",
+    "note": "BMW recommends its High Performance oil and advises against additives.",
+    "scope": "F 800 GS 2012",
+    "ref": "PDF p. 137 (printed p. 135)",
+    "url": "https://manuals.bmw-motorrad.com/manuals/BA-Extern/IN/BA-INTERNET-COM/PDF/F_0B02_RM_0612_F800GS_01.pdf#page=137"
+  },
+  "156": {
+    "grade": "SAE 10W-40",
+    "note": "Avoid oils labelled “Energy Conserving”. If unavailable, select an alternative from the manual’s temperature chart.",
+    "ref": "ManualsLib pp. 11–12",
+    "scope": "DL1000",
+    "spec": "API SF or SG, or API SH or SJ with JASO MA",
+    "url": "https://www.manualslib.com/manual/759936/Suzuki-Dl1000.html?page=11#manual"
+  },
+  "159": {
+    "grade": "SAE 10W-40",
+    "spec": "API SG, SH, SJ, SL or SM · JASO MA, MA1 or MA2",
+    "note": "Kawasaki lists four-stroke motorcycle oils, including semi-synthetic and fully synthetic options. Do not mix in additives. See the temperature chart for other viscosities.",
+    "scope": "Ninja 650 (EX650PRFAL) (US) · 2024",
+    "ref": "Printed pp. 133–134, Engine Oil",
+    "url": "https://pws.ktivs.net/dispeBook?file=99803-0396&lang_code=EN"
+  },
+  "160": {
+    "grade": "SAE 10W-40",
+    "spec": "API SG, SH, SJ, SL or SM · JASO MA, MA1 or MA2",
+    "note": "Kawasaki lists four-stroke motorcycle oils, including semi-synthetic and fully synthetic options. Do not mix in additives. See the temperature chart for other viscosities.",
+    "scope": "Versys 1000 (KLZ1000DPFXL) (US) · 2023",
+    "ref": "Printed pp. 173–174, Engine Oil",
+    "url": "https://pws.ktivs.net/dispeBook?file=99803-0317&lang_code=EN"
+  },
+  "161": {
+    "grade": "SAE 10W-30",
+    "spec": "API SG or higher · JASO T 903 MA",
+    "note": "Honda four-stroke motorcycle oil or equivalent. Avoid oils labelled “Energy Conserving” or “Resource Conserving”.",
+    "scope": "Africa Twin CRF1100AL / DL · Malaysia, Indonesia and Taiwan · 2019",
+    "ref": "ManualsLib pp. 247, 365",
+    "url": "https://www.manualslib.com/manual/3297929/Honda-Crf1100al-2019.html?page=365#manual"
+  },
+  "163": {
+    "grade": "SAE 10W-30",
+    "spec": "API SJ or higher · JASO T 903 MA",
+    "note": "Pro Honda GN4 four-stroke oil or equivalent. Avoid oils labelled “Energy Conserving” or “Resource Conserving”.",
+    "scope": "CB650R · US and Canada · 2025",
+    "ref": "ManualsLib pp. 113, 177",
+    "url": "https://www.manualslib.com/manual/3749377/Honda-Cb650r-2025.html?page=177#manual"
+  },
+  "164": {
+    "grade": "SAE 20W-50 or 15W-50",
+    "spec": "API SF–SH or CCMC G4–G5",
+    "note": "Use HD oil without additives. 20W-50 from −10 °C or 15W-50 from −15 °C. See the temperature chart for other grades.",
+    "scope": "R 1150 GS and GS Adventure · October 2002 GB maintenance instructions",
+    "ref": "PDF p. 76 (printed p. 74)",
+    "url": "https://manuals.bmw-motorrad.com/manuals/BA-Extern/IN/BA-INTERNET-COM/PDF/R_0441_ST_1002_R1150GS_R1150Adv_01.pdf#page=76"
+  },
+  "165": {
+    "grade": "SAE 10W-40 or 10W-50",
+    "spec": "API SH or higher · JASO MA",
+    "note": "Semi-synthetic or fully synthetic motorcycle oil. The chart shows 10W-40 from −10 to 40 °C and 10W-50 from −10 °C to above 40 °C. Do not use oil additives.",
+    "scope": "Bonneville Bobber and Bobber Black · 2018",
+    "ref": "ManualsLib pp. 82, 129",
+    "url": "https://www.manualslib.com/manual/1489286/Triumph-Bonneville-Bobber-2018.html?page=82#manual"
+  },
+  "166": {
+    "grade": "SAE 10W-40",
+    "spec": "API SG, SH, SJ, SL or SM · JASO MA, MA1 or MA2",
+    "note": "Kawasaki lists four-stroke motorcycle oils, including semi-synthetic and fully synthetic options. Do not mix in additives. See the temperature chart for other viscosities.",
+    "scope": "Vulcan S (EN650ESFNL, US) · 2025",
+    "ref": "Printed pp. 104–105, Engine Oil",
+    "url": "https://pws.ktivs.net/dispeBook?file=99814-0038&lang_code=EN"
+  },
+  "170": {
+    "grade": "SAE 10W-40",
+    "spec": "API SG, SH, SJ, SL or SM · JASO MA, MA1 or MA2",
+    "note": "Kawasaki lists four-stroke motorcycle oils, including semi-synthetic and fully synthetic options. Do not mix in additives. See the temperature chart for other viscosities.",
+    "scope": "Z650 ABS (ER650N/P) (US) · 2024",
+    "ref": "Printed pp. 133–134, Engine Oil",
+    "url": "https://pws.ktivs.net/dispeBook?file=99803-0393&lang_code=EN"
+  },
+  "172": {
+    "grade": "SAE 10W-40 or 15W-50",
+    "spec": "API SH or higher · JASO MA",
+    "note": "Semi-synthetic or fully synthetic motorcycle oil. Do not use oil additives.",
+    "scope": "Tiger 1050 · US 2008 handbook",
+    "ref": "ManualsLib pp. 66, 109",
+    "url": "https://www.manualslib.com/manual/1354024/Triumph-Tiger-1050-2008.html?page=66#manual"
+  },
+  "174": {
+    "grade": "SAE 10W-30",
+    "spec": "API SJ or higher · JASO T 903 MA",
+    "note": "Honda four-stroke motorcycle oil or equivalent. Avoid oils labelled “Energy Conserving” or “Resource Conserving”.",
+    "scope": "Gold Wing GL1800 · 2025",
+    "ref": "ManualsLib p. 170",
+    "url": "https://www.manualslib.com/manual/3969087/Honda-Goldwing-Gl1800-2025.html?page=170#manual"
+  },
+  "175": {
+    "grade": "SAE 10W-40",
+    "note": "Avoid additives, diesel ratings of CD or higher and “Energy Conserving II” or higher.",
+    "ref": "ManualsLib pp. 150, 120",
+    "scope": "TRACER 9 GT+ 2023",
+    "spec": "API SG or higher · JASO MA",
+    "url": "https://www.manualslib.com/manual/3490743/Yamaha-Tracer-9-GtPlus-2023.html?page=150#manual"
+  },
+  "176": {
+    "grade": "SAE 15W-50",
+    "scope": "Tornado Tre 1130 and Novecento 900",
+    "ref": "1130 · Handbook pp. 63, 87",
+    "url": "https://www.manualslib.com/manual/1050909/Benelli-Tornado-Tre1130.html?page=34#manual",
+    "spec": "Synthetic · API SJ · JASO MA · CCMC G4",
+    "note": "If unavailable, Benelli specifies a fully synthetic alternative meeting or exceeding API SJ, ACEA A3, JASO MA and CCMC G4. Check the 900 RS separately.",
+    "other": {
+      "ref": "900 · Handbook pp. 63, 87",
+      "url": "https://www.manualslib.com/manual/1050158/Benelli-Tornado-Tre-Novecento-900.html?page=34#manual"
+    }
+  },
+  "177": {
+    "grade": "SAE 20W-50",
+    "spec": "Harley-Davidson H-D 360",
+    "note": "Preferred for normal riding when the lowest expected temperature is above 4 °C. Table 1 also lists SYN3 full synthetic 15W-50 or 20W-50 above −1 °C and other options for hot weather.",
+    "scope": "Breakout (FXBR) (International) · 2024",
+    "ref": "Engine Lubrication, Table 1",
+    "url": "https://serviceinfo.harley-davidson.com/sip/service/procedure/2239516353231396657/BLAISE/480830/en_US?uid=480830&nid=5729"
+  },
+  "181": {
+    "grade": "SAE 10W-30",
+    "spec": "API SG or higher · JASO T 903 MA",
+    "note": "The chart also lists 10W-40 from about −10 °C upwards. Use four-stroke motorcycle oil without graphite or molybdenum additives. Avoid oils labelled “Energy Conserving”.",
+    "scope": "CBR1100XX · 2006",
+    "ref": "ManualsLib pp. 96–97",
+    "url": "https://www.manualslib.com/manual/1005990/Honda-2006-Cbr1100xx.html?page=96#manual"
+  },
+  "183": {
+    "grade": "SAE 10W-40 or 10W-50",
+    "spec": "API SH or higher · JASO MA",
+    "note": "Semi-synthetic or fully synthetic motorcycle oil. The chart shows 10W-40 from −10 to 40 °C and 10W-50 from −10 °C to above 40 °C. Do not use oil additives.",
+    "scope": "Speed Twin 1200 · Aug 2019 handbook",
+    "ref": "PDF pp. 104, 180",
+    "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Modern_Classics_Owners_Handbook_English.pdf?v=1587544424#page=104"
+  },
+  "184": {
+    "grade": "SAE 10W-30",
+    "spec": "API SJ or higher · JASO T 903 MA",
+    "note": "Pro Honda GN4 four-stroke oil or equivalent. Avoid oils labelled “Energy Conserving” or “Resource Conserving”.",
+    "scope": "CBR650R · US and Canada · 2023",
+    "ref": "ManualsLib pp. 77, 139",
+    "url": "https://www.manualslib.com/manual/3460221/Honda-Cbr650r-2023.html?page=139#manual"
+  },
+  "185": {
+    "grade": "SAE 5W-40",
+    "spec": "API SL · JASO MA2",
+    "note": "BMW recommends ADVANTEC Ultimate. Do not use oil additives.",
+    "scope": "R 1250 RT · US, August 2019 edition",
+    "ref": "PDF p. 220 (printed p. 218)",
+    "url": "https://manuals.bmw-motorrad.com/manuals/BA-Extern/IN/BA-INTERNET-COM/PDF/R_0J63_RM_0819_07.pdf#page=220"
+  },
+  "187": {
+    "grade": "SAE 15W-50",
+    "scope": "Multistrada V4 S Essential · November 2020 handbook",
+    "ref": "ManualsLib pp. 302–303, 317",
+    "url": "https://www.manualslib.com/manual/2107822/Ducati-Multistrada-V45.html?page=302#manual",
+    "spec": "API SN · JASO MA2",
+    "note": "Ducati recommends Shell Advance 4T Ultra. The UK edition recommends Shell Advance Ducati 15W-50 Fully Synthetic."
+  },
+  "191": {
+    "grade": "SAE 20W-50",
+    "spec": "Harley-Davidson H-D 360",
+    "note": "Preferred for normal riding when the lowest expected temperature is above 4 °C. Table 1 also lists SYN3 full synthetic 15W-50 or 20W-50 above −1 °C and other options for hot weather.",
+    "scope": "Touring Street Glide (US) · 2023",
+    "ref": "Engine Lubrication, Table 1",
+    "url": "https://serviceinfo.harley-davidson.com/sip/service/procedure/2239527267498381104/BLAISE/480830/en_US?uid=480830&nid=5729"
+  },
+  "192": {
+    "grade": "SAE 10W-30",
+    "spec": "API SG or higher · JASO T 903 MA",
+    "note": "The chart also lists 10W-40 from about −10 °C upwards. Use four-stroke motorcycle oil without graphite or molybdenum additives. Avoid oils labelled “Energy Conserving”.",
+    "scope": "CB1300 / S / A / SA",
+    "ref": "ManualsLib pp. 129–130",
+    "url": "https://www.manualslib.com/manual/1005601/Honda-Cb1300.html?page=129#manual"
+  },
+  "193": {
+    "grade": "SAE 10W-40 or 10W-50",
+    "spec": "API SN or higher · JASO MA2",
+    "note": "Triumph recommends its Performance fully synthetic oil. Semi-synthetic is also permitted. The chart shows 10W-40 from −10 to 40 °C and 10W-50 from −10 °C to above 40 °C. Do not use oil additives.",
+    "scope": "Trident 660 · Dec 2023 handbook",
+    "ref": "ManualsLib pp. 136, 222",
+    "url": "https://www.manualslib.com/manual/3466311/Triumph-Trident-2023.html?page=136#manual"
+  },
+  "195": {
+    "grade": "SAE 10W-40",
+    "note": "If unavailable, select an alternative from the manual’s temperature chart.",
+    "ref": "ManualsLib p. 14",
+    "scope": "SV1000S · 2003",
+    "spec": "API SF or SG",
+    "url": "https://www.manualslib.com/manual/2175876/Suzuki-Sv-1000s-2003.html?page=14#manual"
+  },
+  "199": {
+    "grade": "SAE 10W-40",
+    "spec": "API SE, SF or SG · Alternatively, API SH or SJ with JASO MA",
+    "note": "Use the handbook’s temperature chart to check which viscosity suits your riding conditions.",
+    "scope": "Ninja ZX-12R (ZX1200B3) (US) · 2004",
+    "ref": "Printed pp. 102–103, Engine Oil",
+    "url": "https://pws.ktivs.net/dispeBook?file=99987-1218&lang_code=EN"
+  },
+  "202": {
+    "grade": "SAE 15W-50",
+    "scope": "RSV Mille · 1999 and 2002, Mille R · 2002",
+    "ref": "1999 · Part 3, p. 122",
+    "url": "https://www.manualslib.com/manual/363604/Aprilia-Rsv-Mille-Part-3-1999.html?page=56#manual",
+    "spec": "CCMC G-4 · API SG or higher",
+    "note": "Aprilia lists Extra Raid in 1999 and Extra Raid 4 or TEC 4T in 2002. Alternatives must meet or exceed both standards.",
+    "other": {
+      "ref": "2002 · Handbook p. 114",
+      "url": "https://www.manualslib.com/manual/363610/Aprilia-Rsv-Mille-2002.html?page=114#manual"
+    }
+  },
+  "203": {
+    "grade": "SAE 10W-40",
+    "spec": "SF or SG",
+    "note": "The Finnish handbook lists 10W-40 for year-round use. Check its chart for other viscosities.",
+    "scope": "NT650V Deauville · Finnish handbook · 2004–05",
+    "ref": "PDF p. 39",
+    "url": "https://www.hondabikes.fi/content/download/6963/43352/file/NT650V%202004-05%20k%C3%A4sikirja.pdf#page=39"
+  },
+  "204": {
+    "grade": "SAE 10W-30",
+    "spec": "API SG or higher · JASO T 903 MA",
+    "note": "The chart also lists 10W-40 from about −10 °C upwards. Use four-stroke motorcycle oil without graphite or molybdenum additives. Avoid oils labelled “Energy Conserving”.",
+    "scope": "NT700V / VA Deauville · European edition",
+    "ref": "ManualsLib pp. 110–111",
+    "url": "https://www.manualslib.com/manual/581589/Honda-Nt700v.html?page=110#manual"
+  },
+  "205": {
+    "grade": "SAE 10W-40 or 15W-50",
+    "spec": "API SH or higher · JASO MA",
+    "note": "Semi-synthetic or fully synthetic motorcycle oil. Do not use oil additives.",
+    "scope": "Thunderbird · May 2009 handbook",
+    "ref": "PDF pp. 64, 108",
+    "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Thunderbird_EN.pdf?v=1587544432#page=64"
+  },
+  "208": {
+    "grade": "SAE 10W-40 or 15W-50",
+    "spec": "API SH or higher · JASO MA",
+    "note": "Semi-synthetic or fully synthetic motorcycle oil. Do not use oil additives.",
+    "scope": "Rocket III Touring · Feb 2010 handbook",
+    "ref": "ManualsLib pp. 64, 104",
+    "url": "https://www.manualslib.com/manual/1074609/Triumph-2010-Rocket-Iii.html?page=64#manual"
+  },
+  "212": {
+    "grade": "SAE 10W-40 or 10W-50",
+    "spec": "API SH or higher · JASO MA",
+    "note": "Semi-synthetic or fully synthetic motorcycle oil. The chart shows 10W-40 from −10 to 40 °C and 10W-50 from −10 °C to above 40 °C. Do not use oil additives.",
+    "scope": "Scrambler 1200 XC and XE · Nov 2018 handbook",
+    "ref": "PDF pp. 118, 170",
+    "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Scrambler_1200_XC_and_Scrambler_1200_XE_Owners_Handbook_English.pdf?v=1587544415#page=118"
+  },
+  "214": {
+    "grade": "SAE 10W-50",
+    "scope": "Tuono V4 1100 Factory · 2021",
+    "ref": "Service manual · MAIN 34",
+    "url": "https://www.manualslib.com/manual/2864422/Aprilia-Tuono-V4-1100-Factory-2021.html?page=34#manual",
+    "spec": "API SL · JASO MA2",
+    "note": "Use a synthetic-based four-stroke oil that meets or exceeds both standards, including for top-ups."
+  },
+  "215": {
+    "grade": "SAE 10W-40",
+    "note": "If unavailable, select an alternative from the manual’s temperature chart.",
+    "ref": "ManualsLib pp. 16, 22",
+    "scope": "GSX650FK8 · 2008, combined GSF650 and GSX650F service manual",
+    "spec": "API SF/SG or SH/SJ with JASO MA",
+    "url": "https://www.manualslib.com/manual/832713/Suzuki-Gsf650a.html?page=16#manual"
+  },
+  "218": {
+    "grade": "SAE 15W-60",
+    "spec": "JASO MA · API SM · ILSAC GF-4",
+    "note": "Indian recommends its 15W-60 Synthetic Blend engine oil. JASO MA compliance is required. Do not mix in oil additives.",
+    "scope": "2025 Scout Classic, Bobber, Super Scout, Sport Scout and 101 Scout",
+    "ref": "PDF p. 194, Engine Oil Recommendation",
+    "url": "https://cdn.polarisportal.com/servicemanagement-public/OwnerManuals/IND/9941836r02_web.pdf#page=194"
+  },
+  "222": {
+    "grade": "SAE 20W-50",
+    "spec": "Harley-Davidson H-D 360",
+    "note": "Preferred for normal riding when the lowest expected temperature is above 4 °C. Table 1 also lists SYN3 full synthetic 15W-50 or 20W-50 above −1 °C and other options for hot weather.",
+    "scope": "Softail Standard (FXST) (International) · 2024",
+    "ref": "Engine Lubrication, Table 1",
+    "url": "https://serviceinfo.harley-davidson.com/sip/service/procedure/2239516353231396657/BLAISE/480830/en_US?uid=480830&nid=5729"
+  },
+  "223": {
+    "grade": "SAE 10W-40",
+    "spec": "High-detergent oil · Meets or exceeds API SE, SF or SG",
+    "note": "The chart shows 10W-40 from about −10 °C to above 40 °C. Check the ambient temperature chart for other grades.",
+    "scope": "XL1000V Varadero · Montesa Honda edition",
+    "ref": "ManualsLib p. 102",
+    "url": "https://www.manualslib.com/manual/1332055/Honda-Xl1000v-Varadero.html?page=102#manual"
+  },
+  "225": {
+    "grade": "SAE 10W-40 or 10W-50",
+    "spec": "API SH or higher · JASO MA",
+    "note": "Semi-synthetic or fully synthetic motorcycle oil. The chart shows 10W-40 from −10 to 40 °C and 10W-50 from −10 °C to above 40 °C. Do not use oil additives.",
+    "scope": "Street Scrambler 900 · Aug 2019 handbook",
+    "ref": "PDF pp. 104, 176",
+    "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Modern_Classics_Owners_Handbook_English.pdf?v=1587544424#page=104"
+  },
+  "226": {
+    "grade": "SAE 10W-30",
+    "spec": "API SG or higher · JASO T 903 MA",
+    "note": "The chart also lists 10W-40 from about −10 °C upwards. Use four-stroke motorcycle oil without graphite or molybdenum additives. Avoid oils labelled “Energy Conserving”.",
+    "scope": "VT750C · handbook 32MEG630",
+    "ref": "ManualsLib pp. 79–80",
+    "url": "https://www.manualslib.com/manual/610177/Honda-Vt750c.html?page=79#manual"
+  },
+  "234": {
+    "grade": "SAE 10W-30",
+    "spec": "API SG or higher · JASO T 903 MA",
+    "note": "Pro Honda GN4 four-stroke oil or equivalent. Avoid oils labelled “Energy Conserving” or “Resource Conserving”.",
+    "scope": "CBR650F · US and Canada · 2018",
+    "ref": "ManualsLib pp. 54, 129",
+    "url": "https://www.manualslib.com/manual/3640280/Honda-Cbr650f-2018.html?page=129#manual"
+  },
+  "235": {
+    "grade": "SAE 10W-40 or 15W-50",
+    "spec": "API SH or higher · JASO MA",
+    "note": "Semi-synthetic or fully synthetic motorcycle oil. Do not use oil additives.",
+    "scope": "Daytona 955i · 2005 handbook",
+    "ref": "ManualsLib pp. 64, 112",
+    "url": "https://www.manualslib.com/manual/538481/Triumph-Daytona-955i.html?page=64#manual"
+  },
+  "236": {
+    "grade": "SAE 10W-40 or 10W-50",
+    "spec": "API SN or higher · JASO MA2",
+    "note": "Triumph recommends its Performance fully synthetic oil. Semi-synthetic is also permitted. The chart shows 10W-40 from −10 to 40 °C and 10W-50 from −10 °C to above 40 °C. Do not use oil additives.",
+    "scope": "Tiger Sport 660 · Sept 2024 handbook",
+    "ref": "PDF pp. 158, 253",
+    "url": "https://korlas.com.tr/wp-content/uploads/2025/04/Trident-Tiger-Sport-Tiger-Sport-800-Daytona-660-ENG.pdf#page=158"
+  },
+  "237": {
+    "grade": "SAE 10W-40 or 20W-50",
+    "spec": "Harley-Davidson H-D 360 multigrade",
+    "note": "Use the lowest temperature expected before the next oil change. Choose 10W-40 below 4 °C or 20W-50 above 4 °C. Table 1 also lists SAE 50 above 16 °C and SAE 60 above 27 °C.",
+    "scope": "Dyna Low Rider (FXDL) (US) · 2009",
+    "ref": "Engine Lubrication, Table 1",
+    "url": "https://serviceinfo.harley-davidson.com/sip/service/procedure/2190537138068913871/BLAISE/369240/en_US?uid=369240&nid=5729"
+  },
+  "238": {
+    "grade": "SAE 10W-40",
+    "note": "10W-40 is one option for −10 to 40 °C. Check the ambient temperature chart for 10W-50, 15W-40, 20W-40 or 20W-50. Avoid additives, diesel ratings of CD or higher and “Energy Conserving II” or higher.",
+    "ref": "ManualsLib pp. 107, 76",
+    "scope": "US edition, XSR900N and XSR900NC · 2022",
+    "spec": "API SG or higher · JASO MA",
+    "url": "https://www.manualslib.com/manual/3271619/Yamaha-Xsr900-2022.html?page=107#manual"
+  },
+  "242": {
+    "grade": "SAE 10W-40",
+    "spec": "API SE, SF or SG · Alternatively, API SH or SJ with JASO MA",
+    "note": "Use the handbook’s temperature chart to check which viscosity suits your riding conditions.",
+    "scope": "Ninja ZX-9R (ZX900F1) (US) · 2002",
+    "ref": "Printed pp. 90–91, Engine Oil",
+    "url": "https://pws.ktivs.net/dispeBook?file=99987-1082&lang_code=EN"
+  },
+  "243": {
+    "grade": "SAE 10W-50",
+    "spec": "JASO T903 MA2",
+    "note": "Fully synthetic. KTM recommends Motorex Power Synt 4T.",
+    "scope": "790 Duke · 2024",
+    "ref": "ManualsLib p. 133",
+    "url": "https://www.manualslib.com/manual/4119536/Ktm-790-Duke-2024.html?page=133#manual"
+  },
+  "244": {
+    "grade": "SAE 10W-40",
+    "note": "Avoid additives, diesel ratings of CD or higher and “Energy Conserving II” or higher.",
+    "ref": "ManualsLib pp. 90, 60",
+    "scope": "MTM690 · 2022",
+    "spec": "API SG or higher · JASO MA",
+    "url": "https://www.manualslib.com/manual/3925252/Yamaha-Xsr700-2022.html?page=90#manual"
+  },
+  "247": {
+    "grade": "SAE 5W-40",
+    "spec": "API SL · JASO MA2",
+    "note": "Do not use oil additives.",
+    "scope": "K 1600 GT · US, September 2014 edition",
+    "ref": "ManualsLib p. 157",
+    "url": "https://www.manualslib.com/manual/1159788/Bmw-K-1600-Gt.html?page=157#manual"
+  },
+  "249": {
+    "grade": "SAE 15W-50",
+    "scope": "Panigale V4 · 2024 · standard wet clutch",
+    "ref": "ManualsLib pp. 308–309, 324",
+    "url": "https://www.manualslib.com/manual/3722998/Ducati-Panigale-V4-2024.html?page=308#manual",
+    "spec": "API SN · JASO MA2",
+    "note": "Shell Advance 4T Ultra or, for the UK, Shell Advance Ducati 15W-50 Fully Synthetic. Never use Ducati Corse Performance Oil by Shell with the standard wet clutch."
+  },
+  "252": {
+    "grade": "SAE 10W-40",
+    "spec": "API SH or higher · JASO MA",
+    "note": "Semi-synthetic or fully synthetic motorcycle oil. Only 10W-40 appears in all three sections. The handbook gives conflicting alternatives of 10W-50 and 15W-50. Check with Triumph before using another grade.",
+    "scope": "Tiger Sport 1050 · Feb 2016 handbook",
+    "ref": "PDF pp. 95, 94, 142",
+    "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Tiger-Sport_EN_01.pdf?v=1587544428#page=95"
+  },
+  "254": {
+    "grade": "SAE 10W-30",
+    "spec": "API SJ or higher · JASO T 903 MA",
+    "note": "Honda four-stroke motorcycle oil or equivalent. Avoid oils labelled “Energy Conserving” or “Resource Conserving”.",
+    "scope": "CBR600R3 · 2024",
+    "ref": "ManualsLib pp. 123, 124, 186",
+    "url": "https://www.manualslib.com/manual/3456222/Honda-Cbr600r3-2024.html?page=186#manual"
+  },
+  "256": {
+    "grade": "SAE 10W-40 or 20W-50",
+    "spec": "Harley-Davidson H-D 360 multigrade",
+    "note": "Use the lowest temperature expected before the next oil change. Choose 10W-40 below 4 °C or 20W-50 above 4 °C. Table 1 also lists SAE 50 above 16 °C and SAE 60 above 27 °C.",
+    "scope": "Touring Electra Glide (International) · 2005",
+    "ref": "Engine Lubrication, Table 1",
+    "url": "https://serviceinfo.harley-davidson.com/sip/service/procedure/2193776455017943760/BLAISE/369667/en_US?uid=369667&nid=5729"
+  },
+  "257": {
+    "grade": "SAE 10W-40 or 15W-40",
+    "spec": "API SH · JASO MA",
+    "note": "Semi-synthetic or fully synthetic motorcycle oil. Both sections list API SH. The lubrication section also lists SG and SJ. Avoid 0W and 5W oils, and any 10W grade above 10W-40.",
+    "scope": "Tiger 955i · Feb 2001 service manual",
+    "ref": "PDF pp. 119, 22",
+    "url": "https://www.moto4.ru/downloads/Triumph_Tiger_955i_Service_Repair_Manual_MANUA.pdf#page=119"
+  },
+  "259": {
+    "grade": "SAE 10W-40",
+    "spec": "API SG, SH, SJ, SL or SM · JASO MA, MA1 or MA2",
+    "note": "Kawasaki lists four-stroke motorcycle oils, including semi-synthetic and fully synthetic options. Do not mix in additives. See the temperature chart for other viscosities.",
+    "scope": "Vulcan 900 Custom, VN900F · US 2024",
+    "ref": "Printed pp. 88–89, Engine Oil",
+    "url": "https://pws.ktivs.net/dispeBook?file=99803-0413&lang_code=EN"
+  },
+  "268": {
+    "grade": "SAE 10W-40 or 15W-50",
+    "spec": "API SH or higher · JASO MA",
+    "note": "Semi-synthetic or fully synthetic motorcycle oil. Do not use oil additives.",
+    "scope": "Thruxton 865 · Bonneville family · US 2008 handbook",
+    "ref": "ManualsLib pp. 66, 110",
+    "url": "https://www.manualslib.com/manual/538499/Triumph-Bonneville.html?page=66#manual"
+  },
+  "271": {
+    "grade": "SAE 10W-30",
+    "spec": "API SG or higher · JASO T 903 MA",
+    "note": "Pro Honda GN4 four-stroke oil or equivalent. Avoid oils labelled “Energy Conserving” or “Resource Conserving”.",
+    "scope": "CB650F · US and Canada · 2018",
+    "ref": "ManualsLib pp. 56, 131",
+    "url": "https://www.manualslib.com/manual/3321527/Honda-Cb650f-2018.html?page=131#manual"
+  },
+  "274": {
+    "grade": "SAE 20W-50 or 15W-50",
+    "spec": "API SF–SH or CCMC G4–G5",
+    "note": "Use HD oil without additives. 20W-50 from −10 °C or 15W-50 from −15 °C. See the temperature chart for other grades.",
+    "scope": "R 1150 RT · April 2003 GB maintenance instructions",
+    "ref": "PDF p. 71 (printed p. 69)",
+    "url": "https://manuals.bmw-motorrad.com/manuals/BA-Extern/IN/BA-INTERNET-COM/PDF/R_0417_WA_0902_R850-1150RT_01.pdf#page=71"
+  },
+  "275": {
+    "grade": "SAE 10W-30",
+    "spec": "API SJ or higher · JASO T 903 MA",
+    "note": "Honda four-stroke motorcycle oil or equivalent. Avoid oils labelled “Energy Conserving” or “Resource Conserving”.",
+    "scope": "CB750A Hornet · 2025",
+    "ref": "PDF pp. 112, 185",
+    "url": "https://2rom-prd-data.hondamotopub.com/om/HMEE/CB750A/2025/CB750_OM_32MLB610_eng_WEB.pdf#page=185"
+  },
+  "276": {
+    "grade": "SAE 10W-40 or 10W-50",
+    "spec": "API SH or higher · JASO MA",
+    "note": "Semi-synthetic or fully synthetic motorcycle oil. The chart shows 10W-40 from −10 to 40 °C and 10W-50 from −10 °C to above 40 °C. Do not use oil additives.",
+    "scope": "Thruxton RS 1200 · Aug 2019 handbook",
+    "ref": "PDF pp. 104, 188",
+    "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Modern_Classics_Owners_Handbook_English.pdf?v=1587544424#page=104"
+  },
+  "277": {
+    "grade": "SAE 10W-30",
+    "spec": "API SG or higher · JASO T 903 MA",
+    "note": "Pro Honda GN4 four-stroke oil or equivalent. Avoid oils labelled “Energy Conserving”.",
+    "scope": "VFR1200F / FD · US and Canada",
+    "ref": "ManualsLib pp. 56, 136",
+    "url": "https://www.manualslib.com/manual/1265461/Honda-Vfr1200f.html?page=136#manual"
+  },
+  "278": {
+    "grade": "SAE 10W-40",
+    "note": "10W-40 is one option for −10 to 40 °C. Check the ambient temperature chart for 10W-50, 15W-40, 20W-40 or 20W-50. Avoid additives, diesel ratings of CD or higher and “Energy Conserving II” or higher.",
+    "ref": "ManualsLib pp. 103, 72",
+    "scope": "TMAX 530 (XP500G) · 2015",
+    "spec": "API SG or higher · JASO MA",
+    "url": "https://www.manualslib.com/manual/4050109/Yamaha-Xp500-2015.html?page=103#manual"
+  },
+  "279": {
+    "grade": "SAE 5W-40 or 10W-50",
+    "spec": "API SJ or higher · JASO MA or higher",
+    "note": "BMW revised the original oil grades. The May 2009 US edition lists both from −20 °C. For earlier bikes, check the correction for your edition.",
+    "scope": "K 1300 S · US, May 2009 second edition",
+    "ref": "PDF p. 142 (printed p. 140)",
+    "url": "https://manuals.bmw-motorrad.com/manuals/BA-Extern/IN/BA-INTERNET-COM/PDF/K_0509_RM_0509_K1300S_07.pdf#page=142"
+  },
+  "281": {
+    "grade": "SAE 5W-40",
+    "spec": "API SL · JASO MA2",
+    "note": "BMW recommends ADVANTEC Ultimate. Do not use oil additives.",
+    "scope": "F 900 XR · November 2019 edition",
+    "ref": "PDF p. 219 (printed p. 217)",
+    "url": "https://manuals.bmw-motorrad.com/manuals/BA-Extern/IN/BA-INTERNET-COM/PDF/F_0K21_RM_1119_01.pdf#page=219"
+  },
+  "287": {
+    "grade": "SAE 10W-40",
+    "note": "If unavailable, select an alternative from the manual’s temperature chart.",
+    "ref": "ManualsLib p. 12",
+    "scope": "2004 VL800",
+    "spec": "API SF or SG",
+    "url": "https://www.manualslib.com/manual/1048817/Suzuki-2004-Vl800.html?page=12#manual"
+  },
+  "289": {
+    "grade": "SAE 15W-50",
+    "spec": "API SH or higher · JASO MA",
+    "note": "Semi-synthetic or fully synthetic motorcycle oil. Do not use oil additives.",
+    "scope": "Rocket 3 R and GT · May 2019 handbook",
+    "ref": "PDF pp. 123, 170",
+    "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Rocket_3_R_and_Rocket_3_GT_Owners_Handbook_English.pdf?v=1587544430#page=123"
+  },
+  "290": {
+    "grade": "SAE 10W-40",
+    "note": "Avoid oils labelled “Energy Conserving” or “Resource Conserving”. If unavailable, select an alternative from the manual’s temperature chart.",
+    "ref": "ManualsLib pp. 44–45",
+    "scope": "GSX1250FA",
+    "spec": "API SG or higher · JASO MA",
+    "url": "https://www.manualslib.com/manual/1058960/Suzuki-Gsx1250fa.html?page=44#manual"
+  },
+  "291": {
+    "grade": "SAE 10W-40",
+    "note": "Avoid oils labelled “Energy Conserving” or “Resource Conserving”. If unavailable, select an alternative from the manual’s temperature chart.",
+    "ref": "PDF pp. 46–47",
+    "scope": "GSR750/A, manual 99011-08J64-01A (June 2014)",
+    "spec": "API SG or higher · JASO MA",
+    "url": "https://ownersmanual.eu/downloads/send/784-suzuki-gsr750-2011-2016/2328-suzuki-gsr750-owners-manual-en#page=46"
+  },
+  "293": {
+    "grade": "SAE 10W-40 or 15W-50",
+    "spec": "API SH or higher · JASO MA",
+    "note": "Semi-synthetic or fully synthetic motorcycle oil. Do not use oil additives.",
+    "scope": "Sprint ST · US handbook · Apr 2010",
+    "ref": "ManualsLib pp. 78, 127",
+    "url": "https://www.manualslib.com/manual/1058609/Triumph-Sprint-St.html?page=78#manual"
+  },
+  "295": {
+    "grade": "SAE 10W-40",
+    "note": "10W-40 is one option for about −10 to 45 °C. Check the ambient temperature chart for 10W-30, 15W-40, 20W-40 or 20W-50. Avoid additives, diesel ratings of CD or higher and “Energy Conserving II” or higher.",
+    "ref": "ManualsLib pp. 86, 51",
+    "scope": "TDM900, July 2003 edition",
+    "spec": "API SE or higher",
+    "url": "https://www.manualslib.com/manual/1161590/Yamaha-Tdm900.html?page=86#manual"
+  },
+  "297": {
+    "grade": "SAE 10W-30",
+    "spec": "API SG or higher · JASO T 903 MA",
+    "note": "Honda four-stroke motorcycle oil or equivalent. Avoid oils labelled “Energy Conserving” or “Resource Conserving”.",
+    "scope": "NC750SA / SD · Europe · 2016 Spanish handbook",
+    "ref": "PDF pp. 81, 157",
+    "url": "https://motos.honda.es/wp-content/uploads/manuales/NC750S.pdf#page=157"
+  },
+  "298": {
+    "grade": "SAE 10W-30",
+    "spec": "API SJ or higher · JASO T 903 MA",
+    "note": "Honda four-stroke motorcycle oil or equivalent. Avoid oils labelled “Energy Conserving” or “Resource Conserving”.",
+    "scope": "NT1100 · 2025",
+    "ref": "ManualsLib pp. 247, 340",
+    "url": "https://www.manualslib.com/manual/3943873/Honda-Nt1100-2025.html?page=340#manual"
+  },
+  "300": {
+    "grade": "SAE 10W-40 or 20W-50",
+    "spec": "Harley-Davidson H-D 360 multigrade",
+    "note": "Use the lowest temperature expected before the next oil change. Choose 10W-40 below 4 °C or 20W-50 above 4 °C. Table 1 also lists SAE 50 above 16 °C and SAE 60 above 27 °C.",
+    "scope": "Dyna Super Glide (US) · 2009",
+    "ref": "Engine Lubrication, Table 1",
+    "url": "https://serviceinfo.harley-davidson.com/sip/service/procedure/2190537138068913871/BLAISE/369240/en_US?uid=369240&nid=5729"
+  },
+  "304": {
+    "grade": "SAE 5W-40",
+    "spec": "API SL · JASO MA2",
+    "note": "BMW recommends ADVANTEC Ultimate. Do not use oil additives.",
+    "scope": "R 1250 RS · US, January 2019 edition",
+    "ref": "PDF p. 215 (printed p. 213)",
+    "url": "https://manuals.bmw-motorrad.com/manuals/BA-Extern/IN/BA-INTERNET-COM/PDF/R_0J83_RM_0119_07.pdf#page=215"
+  },
+  "305": {
+    "grade": "SAE 15W-50",
+    "scope": "Diavel ABS and Diavel Carbon ABS · 2014",
+    "ref": "ManualsLib pp. 221–222",
+    "url": "https://www.manualslib.com/manual/1861627/Ducati-Diavel-2014.html?page=221#manual",
+    "spec": "API SN · JASO MA2",
+    "note": "Ducati recommends Shell Advance 4T Ultra."
+  },
+  "307": {
+    "grade": "SAE 10W-40",
+    "spec": "High-detergent oil · Meets or exceeds API SE, SF or SG",
+    "note": "The chart shows 10W-40 from about −10 °C to above 40 °C. Check the ambient temperature chart for other grades.",
+    "scope": "XL650V Transalp · handbook 32MCB600",
+    "ref": "ManualsLib p. 79",
+    "url": "https://www.manualslib.com/manual/1840827/Honda-Xl650v.html?page=79#manual"
+  },
+  "308": {
+    "grade": "SAE 5W-40",
+    "spec": "API SL · JASO MA2",
+    "note": "BMW recommends ADVANTEC Ultimate. Do not use oil additives.",
+    "scope": "R 1200 RS 2016",
+    "ref": "PDF p. 178 (printed p. 176)",
+    "url": "https://manuals.bmw-motorrad.com/manuals/BA-Extern/IN/BA-INTERNET-COM/PDF/R_0A05_RM_0416_01.pdf#page=178"
+  },
+  "312": {
+    "grade": "SAE 10W-40",
+    "note": "10W-40 is one option for about −10 to 45 °C. Check the ambient temperature chart for 10W-30, 15W-40, 20W-40 or 20W-50. Avoid additives, diesel ratings of CD or higher and “Energy Conserving II” or higher.",
+    "ref": "ManualsLib pp. 77, 46",
+    "scope": "XVS650A, August 2003 edition",
+    "spec": "API SE or higher",
+    "url": "https://www.manualslib.com/manual/612296/Yamaha-Xvs650a.html?page=77#manual"
+  },
+  "320": {
+    "grade": "SAE 10W-40",
+    "note": "Avoid oils labelled “Energy Conserving”. If unavailable, select an alternative from the manual’s temperature chart.",
+    "ref": "ManualsLib pp. 16–17",
+    "scope": "BURGMAN 650 2008",
+    "spec": "API SF or SG, or API SH or SJ with JASO MA",
+    "url": "https://www.manualslib.com/manual/3752358/Suzuki-Burgman-650-2008.html?page=16#manual"
+  },
+  "321": {
+    "grade": "SAE 5W-40",
+    "spec": "API SL · JASO MA2",
+    "note": "BMW recommends ADVANTEC Ultimate. Do not use oil additives.",
+    "scope": "R 1200 R, US model · 2015",
+    "ref": "ManualsLib p. 169",
+    "url": "https://www.manualslib.com/manual/1345679/Bmw-R-1200r-2015.html?page=169#manual"
+  },
+  "322": {
+    "grade": "SAE 15W-50",
+    "spec": "API SJ · JASO MA2",
+    "note": "BMW recommends ADVANTEC Pro. Do not use oil additives.",
+    "scope": "F 800 GT, US model · 2015",
+    "ref": "PDF p. 135 (printed p. 133)",
+    "url": "https://manuals.bmw-motorrad.com/manuals/BA-Extern/IN/BA-INTERNET-COM/PDF/F_0B13_RM_0815_07.pdf#page=135"
+  },
+  "324": {
+    "grade": "SAE 10W-30",
+    "spec": "API SG or higher · JASO T 903 MA",
+    "note": "Pro Honda GN4 four-stroke oil or equivalent. Avoid oils labelled “Energy Conserving” or “Resource Conserving”.",
+    "scope": "CMX1100A / D · US and Canada · 2021",
+    "ref": "ManualsLib pp. 98, 169",
+    "url": "https://www.manualslib.com/manual/3882301/Honda-Cmx1100a-2021.html?page=169#manual"
+  },
+  "330": {
+    "grade": "SAE 15W-40 or 10W-40",
+    "spec": "Mineral · API SF–SH",
+    "note": "Use 15W-40 from −10 °C or 10W-40 from −20 °C for low temperatures. BMW advises against oil additives.",
+    "scope": "F 800 ST 2007",
+    "ref": "ManualsLib pp. 127–128",
+    "url": "https://www.manualslib.com/manual/2123015/Bmw-F-800-St-2007.html?page=127#manual"
+  },
+  "331": {
+    "grade": "SAE 10W-30",
+    "spec": "API SJ or higher · JASO T 903 MA",
+    "note": "Honda four-stroke motorcycle oil or equivalent. Avoid oils labelled “Energy Conserving” or “Resource Conserving”.",
+    "scope": "XL750 Transalp · 2023",
+    "ref": "ManualsLib pp. 117, 180",
+    "url": "https://www.manualslib.com/manual/3610167/Honda-Xl750-2023.html?page=180#manual"
+  },
+  "335": {
+    "grade": "SAE 10W-60",
+    "spec": "JASO T903 MA",
+    "note": "Synthetic. KTM recommends Motorex Cross Power 4T.",
+    "scope": "690 SMC, 2008, EU and AUS/UK",
+    "ref": "ManualsLib pp. 168–169",
+    "url": "https://www.manualslib.com/manual/757157/Ktm-690-Smc-Eu.html?page=168#manual"
+  },
+  "337": {
+    "grade": "SAE 10W-40",
+    "note": "The Brazilian handbook recommends semi-synthetic Motul 5100 or fully synthetic Motul 7100. Avoid oils labelled “Energy Conserving”.",
+    "ref": "PDF pp. 17–18",
+    "scope": "GSX-S750 · Brazilian handbook",
+    "spec": "API SH, SJ or SL · JASO MA",
+    "url": "https://assets.suzukimotos.com.br/storage/manual-proprietario/MANUAL-DO-PROPRIETARIO-SUZUKI-GSX-S750-v1.pdf#page=17"
+  },
+  "339": {
+    "grade": "SAE 20W-50",
+    "spec": "Harley-Davidson H-D 360",
+    "note": "Preferred for normal riding when the lowest expected temperature is above 4 °C. Table 1 also lists SYN3 full synthetic 15W-50 or 20W-50 above −1 °C and other options for hot weather.",
+    "scope": "Sport Glide (FLSB) (International) · 2024",
+    "ref": "Engine Lubrication, Table 1",
+    "url": "https://serviceinfo.harley-davidson.com/sip/service/procedure/2239516353231396657/BLAISE/480830/en_US?uid=480830&nid=5729"
+  },
+  "341": {
+    "grade": "SAE 15W-50",
+    "scope": "RSV4 Factory · English/French handbook",
+    "ref": "ManualsLib p. 232",
+    "url": "https://www.manualslib.com/manual/802869/Aprilia-Rsv4-Factory.html?page=232#manual",
+    "spec": "CCMC G-4 · API SG or higher",
+    "note": "Aprilia recommends AGIP TEC 4T. Use oil meeting or exceeding both standards."
+  },
+  "342": {
+    "grade": "SAE 10W-40",
+    "spec": "API SE, SF or SG · Alternatively, API SH, SJ or SL with JASO MA",
+    "note": "Use the handbook’s temperature chart to check which viscosity suits your riding conditions.",
+    "scope": "Concours 14 and 14 ABS · US 2008, handbook 99987-1515",
+    "ref": "Printed pp. 160–161, Engine Oil",
+    "url": "https://pws.ktivs.net/dispeBook?file=99987-1515&lang_code=EN"
+  },
+  "343": {
+    "grade": "SAE 5W-40",
+    "spec": "API SL · JASO MA2",
+    "note": "BMW recommends ADVANTEC Ultimate. Do not use oil additives.",
+    "scope": "F 900 R 2019",
+    "ref": "PDF p. 213 (printed p. 211)",
+    "url": "https://manuals.bmw-motorrad.com/manuals/BA-Extern/IN/BA-INTERNET-COM/PDF/F_0K11_RM_1119_01.pdf#page=213"
+  },
+  "344": {
+    "grade": "SAE 10W-30",
+    "spec": "API SG or higher · JASO T 903 MA",
+    "note": "Honda four-stroke motorcycle oil or equivalent. Avoid oils labelled “Energy Conserving”.",
+    "scope": "VFR1200X Crosstourer · 2012",
+    "ref": "ManualsLib pp. 60, 129",
+    "url": "https://www.manualslib.com/manual/3051222/Honda-Vfr1200x-2012.html?page=129#manual"
+  },
+  "345": {
+    "grade": "SAE 10W-30",
+    "spec": "API SG or higher · JASO T 903 MA",
+    "note": "The chart also lists 10W-40 from about −10 °C upwards. Use four-stroke motorcycle oil without graphite or molybdenum additives. Avoid oils labelled “Energy Conserving”.",
+    "scope": "CB900F Hornet · 919 cc · Honda España · 2006 handbook",
+    "ref": "PDF pp. 93–94",
+    "url": "https://motos.honda.es/wp-content/uploads/manuales/CB900F-02-0835MCZ640.pdf#page=93"
+  },
+  "346": {
+    "grade": "SAE 10W-40",
+    "note": "10W-40 is one option for about −10 to 45 °C. Check the ambient temperature chart for 10W-30, 15W-40, 20W-40 or 20W-50. Avoid additives, diesel ratings of CD or higher and “Energy Conserving II” or higher.",
+    "ref": "ManualsLib pp. 82, 49",
+    "scope": "XT660X only, January 2004 edition",
+    "spec": "API SE or higher",
+    "url": "https://www.manualslib.com/manual/2737194/Yamaha-Xt660xs.html?page=82#manual"
+  },
+  "350": {
+    "grade": "SAE 5W-40",
+    "spec": "API SJ · JASO MA2",
+    "note": "The technical data lists API SJ. For top-ups BMW recommends ADVANTEC Ultimate, API SL, in the same grade. Do not use oil additives.",
+    "scope": "F 850 GS Adventure · August 2019 edition",
+    "ref": "PDF pp. 201, 258 (printed pp. 199, 256)",
+    "url": "https://manuals.bmw-motorrad.com/manuals/BA-Extern/IN/BA-INTERNET-COM/PDF/F_0K01_RM_0819_01.pdf#page=258"
+  },
+  "351": {
+    "grade": "SAE 10W-50 or 5W-40",
+    "spec": "JASO T903 MA2",
+    "note": "Use fully synthetic 10W-50 at 0 °C and above or fully synthetic 5W-40 below 0 °C. KTM recommends Motorex Power Synt 4T.",
+    "scope": "1290 Super Duke GT · 2024",
+    "ref": "ManualsLib pp. 155, 165–166",
+    "url": "https://www.manualslib.com/manual/4119543/Ktm-1290-Super-Duke-Gt-2024.html?page=165#manual"
+  },
+  "352": {
+    "grade": "SAE 10W-40",
+    "spec": "API SG or higher · JASO T 903 MA",
+    "note": "The chart also lists 10W-30 from about −10 °C upwards. Use four-stroke motorcycle oil without graphite or molybdenum additives. Avoid oils labelled “Energy Conserving”.",
+    "scope": "FJS600 D/A Silver Wing",
+    "ref": "ManualsLib pp. 109–110",
+    "url": "https://www.manualslib.com/manual/1005975/Honda-Fjs600-A-Silver-Wing.html?page=109#manual"
+  },
+  "353": {
+    "grade": "SAE 15W-50",
+    "scope": "Tuono 1000 · US 2006",
+    "ref": "ManualsLib p. 141",
+    "url": "https://www.manualslib.com/manual/363738/Aprilia-Tuono-1000-2006.html?page=141#manual",
+    "spec": "CCMC G-4 · API SG or higher",
+    "note": "Aprilia recommends Extra Raid 4 or TEC 4T. Alternatives must meet or exceed both standards."
+  },
+  "359": {
+    "grade": "SAE 10W-30",
+    "spec": "API SG or higher · JASO T 903 MA",
+    "note": "Honda four-stroke motorcycle oil or equivalent. Avoid oils labelled “Energy Conserving” or “Resource Conserving”.",
+    "scope": "X-ADV 750 · ADV750",
+    "ref": "ManualsLib pp. 79, 162",
+    "url": "https://www.manualslib.com/manual/1307967/Honda-X-Adv-750.html?page=162#manual"
+  },
+  "360": {
+    "grade": "SAE 10W-40 or 15W-50",
+    "spec": "API SH or higher · JASO MA",
+    "note": "Semi-synthetic or fully synthetic motorcycle oil. Do not use oil additives.",
+    "scope": "Sprint GT 1050 · Apr 2010 handbook",
+    "ref": "PDF pp. 74, 123",
+    "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Sprint_GT_EN.pdf?v=1587544425#page=74"
+  },
+  "361": {
+    "grade": "SAE 10W-30",
+    "spec": "API SG or higher · JASO T 903 MA",
+    "note": "Honda four-stroke motorcycle oil or equivalent. Avoid oils labelled “Energy Conserving” or “Resource Conserving”.",
+    "scope": "VFR800X Crossrunner · 2015 handbook",
+    "ref": "ManualsLib pp. 63, 134",
+    "url": "https://www.manualslib.com/manual/1101165/Honda-Vfr800x.html?page=134#manual"
+  },
+  "364": {
+    "grade": "SAE 10W-50",
+    "spec": "API SL or higher · JASO MA2",
+    "note": "The handbook gives fully synthetic ELF MOTO4 TECH 10W-50 as an example.",
+    "scope": "Continental GT 650 · Europe and UK · Apr 2023 handbook",
+    "ref": "PDF p. 21",
+    "url": "https://www.royalenfield.com/content/dam/royal-enfield/united-kingdom/support/owners-manual/pdf/new/royal-enfield-continental-gt-650-owners-manual-english.pdf#page=21"
+  },
+  "367": {
+    "grade": "SAE 10W-40",
+    "note": "10W-40 is one option for −10 to 40 °C. Check the ambient temperature chart for 10W-30, 10W-50, 15W-40, 20W-40 or 20W-50. See the clutch warning on additives, diesel CD and “Energy Conserving II” on p. 48.",
+    "ref": "ManualsLib pp. 76, 48",
+    "scope": "XVS950A, September 2008 edition",
+    "spec": "API SG or higher · JASO MA",
+    "url": "https://www.manualslib.com/manual/1353431/Yamaha-Xvs950a-Midnight-Star.html?page=76#manual"
+  },
+  "368": {
+    "grade": "SAE 10W-40",
+    "spec": "API SG, SH, SJ, SL or SM · JASO MA, MA1 or MA2",
+    "note": "Kawasaki lists four-stroke motorcycle oils, including semi-synthetic and fully synthetic options. Do not mix in additives. See the temperature chart for other viscosities.",
+    "scope": "Z800 (ZR800BGF) (US) · 2016",
+    "ref": "Printed pp. 110–111, Engine Oil",
+    "url": "https://pws.ktivs.net/dispeBook?file=99987-1879&lang_code=EN"
+  },
+  "370": {
+    "grade": "SAE 10W-40",
+    "note": "10W-40 is one option for −10 to 40 °C. Check the ambient temperature chart for 10W-30, 10W-50, 15W-40, 20W-40 or 20W-50. Avoid additives, diesel ratings of CD or higher and “Energy Conserving II” or higher.",
+    "ref": "ManualsLib pp. 89, 59",
+    "scope": "XVS1100A and XVS1100AA · 2011",
+    "spec": "API SG or higher · JASO MA",
+    "url": "https://www.manualslib.com/manual/1191839/Yamaha-2011-Xvs1100aa.html?page=89#manual"
+  },
+  "372": {
+    "grade": "SAE 10W-50",
+    "spec": "API SL or higher · JASO MA2",
+    "note": "The handbook gives fully synthetic ELF MOTO4 TECH 10W-50 as an example.",
+    "scope": "Super Meteor 650 · US 2024 handbook",
+    "ref": "ManualsLib pp. 148, 150",
+    "url": "https://www.manualslib.com/manual/4394706/Royal-Enfield-Super-Meteor-650-2024.html?page=148#manual"
+  },
+  "376": {
+    "grade": "SAE 10W-40 or 15W-40",
+    "spec": "Mineral · API SF–SH",
+    "note": "Use 10W-40 from −20 °C or 15W-40 from −10 °C. BMW lists Castrol GPS 10W-40 (API SG, JASO MA) and advises against additives.",
+    "scope": "K 1200 S, US model · 2007",
+    "ref": "PDF p. 139 (printed p. 137)",
+    "url": "https://manuals.bmw-motorrad.com/manuals/BA-Extern/IN/BA-INTERNET-COM/PDF/K_0591_RM_0707_K1200S_07.pdf#page=139"
+  },
+  "378": {
+    "grade": "SAE 10W-50",
+    "spec": "JASO T903 MA2",
+    "note": "Fully synthetic. KTM recommends Motorex Power Synt 4T.",
+    "scope": "790 Adventure · 2019",
+    "ref": "ManualsLib p. 336",
+    "url": "https://www.manualslib.com/manual/1613410/Ktm-790-Adventure-2019.html?page=336#manual"
+  },
+  "379": {
+    "grade": "SAE 15W-50",
+    "scope": "848 EVO · 2013",
+    "ref": "Handbook p. 108 · PDF p. 109",
+    "url": "https://assets.ctfassets.net/oifkva25gsx4/7a90krsi8IFGx0mAfyJdcV/cbf2ee204409935148097452e141ee66/OM_-_848_Evo_-_EN_-_MY13.pdf#page=109",
+    "spec": "Shell Advance 4T Ultra",
+    "note": "Use a different viscosity only if the manual’s chart allows it for your local average temperature."
+  },
+  "380": {
+    "grade": "SAE 10W-30",
+    "spec": "API SJ or higher · JASO T 903 MA",
+    "note": "Pro Honda GN4 four-stroke oil or equivalent. Avoid oils labelled “Energy Conserving” or “Resource Conserving”.",
+    "scope": "CB750 · US and Canada · 2025",
+    "ref": "ManualsLib pp. 112, 184",
+    "url": "https://www.manualslib.com/manual/3721854/Honda-Cb750-2025.html?page=184#manual"
+  },
+  "383": {
+    "grade": "SAE 10W-40",
+    "spec": "API SE, SF or SG · Alternatively, API SH or SJ with JASO MA",
+    "note": "Use the handbook’s temperature chart to check which viscosity suits your riding conditions.",
+    "scope": "ZRX1200R (ZR1200A4) (US) · 2004",
+    "ref": "Printed pp. 89–90, Engine Oil",
+    "url": "https://pws.ktivs.net/dispeBook?file=99987-1215&lang_code=EN"
+  },
+  "386": {
+    "grade": "SAE 10W-50",
+    "spec": "JASO T903 MA2",
+    "note": "Fully synthetic. KTM recommends Motorex Power Synt 4T.",
+    "scope": "890 Adventure · 2024",
+    "ref": "ManualsLib p. 165",
+    "url": "https://www.manualslib.com/manual/4218644/Ktm-890-Adventure-2024.html?page=165#manual"
+  },
+  "388": {
+    "grade": "SAE 10W-40",
+    "note": "If unavailable, select an alternative from the manual’s temperature chart.",
+    "ref": "ManualsLib p. 12",
+    "scope": "GSR600K6 · 2006",
+    "spec": "API SF/SG or SH/SJ with JASO MA",
+    "url": "https://www.manualslib.com/manual/860672/Suzuki-Gsr600.html?page=12#manual"
+  },
+  "389": {
+    "grade": "SAE 10W-40",
+    "scope": "1098 and 1098S · 2007",
+    "ref": "ManualsLib p. 39 · section C2",
+    "url": "https://www.manualslib.com/manual/3358500/Ducati-1098-2007.html?page=39#manual",
+    "spec": "High-detergent oil · SE, SF, SG or higher",
+    "note": "Shell Advance Ultra 4. Use a different viscosity only if the manual’s chart allows it for your local average temperature."
+  },
+  "394": {
+    "grade": "SAE 10W-40",
+    "note": "10W-40 is one option for about −10 to 45 °C. Check the ambient temperature chart for 10W-30, 15W-40, 20W-40 or 20W-50. Avoid additives, diesel ratings of CD or higher and “Energy Conserving II” or higher.",
+    "ref": "ManualsLib pp. 26, 95",
+    "scope": "XT660Z · 2008, European model 11D1",
+    "spec": "API SG or higher · JASO MA",
+    "url": "https://www.manualslib.com/manual/814158/Yamaha-Xt660z-2008.html?page=26#manual"
+  },
+  "396": {
+    "grade": "SAE 10W-40",
+    "scope": "749 and 749S · 2005",
+    "ref": "Handbook p. 80 · ManualsLib p. 177",
+    "url": "https://www.manualslib.com/manual/3152715/Ducati-749s-2005.html?page=177#manual",
+    "spec": "Shell Advance Ultra 4",
+    "note": "Use a different viscosity only if the manual’s chart allows it for your local average temperature."
+  },
+  "398": {
+    "grade": "SAE 10W-40",
+    "scope": "999R only",
+    "ref": "Handbook p. 76 · ManualsLib p. 169",
+    "url": "https://www.manualslib.com/manual/2393743/Ducati-999r.html?page=169#manual",
+    "spec": "Shell Advance Ultra 4",
+    "note": "Use a different viscosity only if the manual’s chart allows it for your local average temperature."
+  },
+  "401": {
+    "grade": "SAE 10W-40",
+    "note": "10W-40 is one option for about −10 to 45 °C. Check the ambient temperature chart for 10W-30, 15W-40, 20W-40 or 20W-50. Avoid additives, diesel ratings of CD or higher and “Energy Conserving II” or higher.",
+    "ref": "ManualsLib pp. 90, 55",
+    "scope": "MT-03, 660 cc single-cylinder, 2007",
+    "spec": "API SE or higher",
+    "url": "https://www.manualslib.com/manual/4503598/Yamaha-Mt-03-2007.html?page=90#manual"
+  }
+}

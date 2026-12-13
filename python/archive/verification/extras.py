@@ -1,0 +1,56 @@
+from pathlib import Path
+from playwright.sync_api import sync_playwright,expect
+from manuals import BASE,check_ui
+here=Path(__file__).absolute().parent
+with sync_playwright() as pw:
+    b=pw.chromium.launch(executable_path='/usr/bin/chromium',chromium_sandbox=True)
+    p=b.new_page()
+    p.set_default_timeout(3500)
+    p.goto(BASE+'#inspections')
+    e=p.locator
+    e('.chosen-bike').click()
+    p.wait_for_timeout(400)
+    e('.picker input').fill('PCX125')
+    print('Picker results',e('.picker').inner_text()[:250],flush=True)
+    e('.picker input').press('Enter')
+    e('.choose-pass').first.click()
+    p.evaluate("""()=>{
+    const k='tclocs.inspectionLog.v1'
+    const l=JSON.parse(localStorage.getItem(k))
+    l.records[0].started-=172800000
+    localStorage.setItem(k,JSON.stringify(l))
+    localStorage.setItem('tclocs.saved',JSON.stringify([1,2,3,4,5,6,7,8,9,10]))
+    }""")
+    p.reload()
+    expect(e('.earlier-draft')).to_be_visible()
+    e('.earlier-draft button').click()
+    expect(e('.chosen-bike')).to_contain_text('PCX 125')
+    expect(e('.progress-block progress')).to_have_attribute('value','0')
+    assert not e('.earlier-draft').count()
+    e('.inspection-tools .outline').click()
+    expect(e('.journal-name')).to_have_count(2)
+    e('.drawer .close').click()
+    e('.steps-nav button').nth(1).click()
+    e('.choose-issue').last.click()
+    e('.inspection-note').fill('Custom private note for test only')
+    for w in [320,351,360,375,381,390,420,461,515,615,710,716,760,840,841,925,985,986,1024,1080,1141,1280,1440]:
+        p.set_viewport_size({'width':w,'height':850})
+        p.evaluate('window.scrollTo(0,0)')
+        check_ui(p)
+        overflow=p.evaluate("""() => [...document.querySelectorAll('.navbar, .inspection-tools, .step-link, .check-row, .bike-bar, .inspection-grid')].filter(el=>el.scrollWidth>el.clientWidth+2).map(el=>el.className)""")
+        if overflow:print(w,'overflow',overflow)
+        if e('h1').bounding_box()['height']>55:print(w,'title wraps')
+        if w in (390,716):p.screenshot(path=here/f'extra{w}.png')
+    with p.expect_download() as event:e('footer a').click()
+    assert b'Custom private note for test only' not in event.value.path().read_bytes()
+    p.close()
+    p=b.new_page()
+    p.add_init_script("""Object.defineProperty(window, 'localStorage', {get:()=>{throw new DOMException('unavailable','SecurityError')}})""")
+    p.goto(BASE+'#inspections')
+    p.locator('.choose-pass').first.click()
+    expect(p.locator('.storage-warning')).to_be_visible()
+    p.locator('.review-link').click()
+    with p.expect_download() as event:p.locator('.report .checks-heading .outline').click()
+    assert b'Pass' in event.value.path().read_bytes()
+    print('Fresh start from old draft, private data exclusion and storage unavailable fallback verified')
+    b.close()

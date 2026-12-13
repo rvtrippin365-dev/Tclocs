@@ -1,0 +1,4578 @@
+{
+  "2": {
+    "p": [
+      [
+        "Cold",
+        "36.3 psi (2.5 bar)",
+        "42.1 psi (2.9 bar)"
+      ]
+    ],
+    "wear": "Check the main tread grooves. A tyre is worn out when its tread is level with the wear indicators.",
+    "scope": "R 1200 GS, US model, 2016",
+    "ref": "ManualsLib pp. 142, 143, 198",
+    "url": "https://www.manualslib.com/manual/2191508/Bmw-R-1200gs-2016.html?page=198#manual",
+    "reason": "No numeric tread limit was verified."
+  },
+  "4": {
+    "p": [
+      [
+        "Cold",
+        "2.34 bar (34 psi)",
+        "2.9 bar (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum under 80 mph (130 km/h)",
+        "2 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum over 80 mph (130 km/h)",
+        "2 mm",
+        "3 mm"
+      ]
+    ],
+    "scope": "Street Triple RS, S (660 cc), R and R LRH",
+    "wear": "Triumph recommends replacing tyres before they reach the minimum depth.",
+    "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Street_Triple_Owners_Handbook_3855672EN.pdf?v=1587544429#page=209",
+    "ref": "PDF pp. 175, 176, 201, 205, 209"
+  },
+  "7": {
+    "p": [
+      [
+        "Cold, solo or with passenger",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Replace below",
+        "1.6 mm",
+        "2.0 mm"
+      ]
+    ],
+    "wear": "The tread depth limits are reached before the wear bars touch the road.",
+    "url": "https://www.manualslib.com/manual/3506908/Suzuki-Gsx-R-1000-2024.html?page=242#manual",
+    "ref": "ManualsLib pp. 242, 243"
+  },
+  "8": {
+    "ref": "ManualsLib p. 100",
+    "p": [
+      [
+        "Cold",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.0 mm",
+        "1.0 mm"
+      ]
+    ],
+    "wear": "Replace the tyre immediately if a wear indicator shows.",
+    "scope": "US edition, YZFR1R1, YZFR1R1C, YZFR1MR and YZFR1MRC · 2024",
+    "url": "https://www.manualslib.com/manual/3538917/Yamaha-Yzfr1-2024.html?page=100#manual"
+  },
+  "11": {
+    "p": [
+      [
+        "Cold, solo or with passenger",
+        "225 kPa (33 psi)",
+        "250 kPa (36 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Replace below",
+        "1.6 mm",
+        "2.0 mm"
+      ]
+    ],
+    "wear": "The tread depth limits are reached before the wear bars touch the road.",
+    "url": "https://www.manualslib.com/manual/1005788/Suzuki-Sv650.html?page=43#manual",
+    "ref": "ManualsLib p. 43"
+  },
+  "13": {
+    "p": [
+      [
+        "Cold, solo or with passenger",
+        "250 kPa (36 psi)",
+        "250 kPa (36 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Replace below",
+        "1.6 mm",
+        "2.0 mm"
+      ]
+    ],
+    "wear": "The tread depth limits are reached before the wear bars touch the road.",
+    "url": "https://www.manualslib.com/manual/1215217/Suzuki-Gsx-R600-2003.html?page=35#manual",
+    "ref": "ManualsLib p. 35"
+  },
+  "14": {
+    "p": [
+      [
+        "Solo, cold",
+        "2.5 bar",
+        "2.9 bar"
+      ],
+      [
+        "Passenger and luggage, cold",
+        "2.5 bar",
+        "2.9 bar"
+      ]
+    ],
+    "wear": "Check the main tread grooves. A tyre is worn out when its tread is level with the wear indicators.",
+    "ref": "PDF pp. 194, 195",
+    "url": "https://manuals.bmw-motorrad.com/manuals/BA-Extern/IN/BA-INTERNET-COM/PDF/R_0M01_RM_0620_R1250GS_01.pdf#page=194",
+    "reason": "No numeric tread limit was verified."
+  },
+  "15": {
+    "ref": "ManualsLib pp. 76, 77",
+    "p": [
+      [
+        "Cold",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.0 mm",
+        "1.0 mm"
+      ]
+    ],
+    "wear": "Replace the tyre immediately if a wear indicator shows.",
+    "scope": "US edition, YZFR6J and YZFR6JC · 2017",
+    "url": "https://www.manualslib.com/manual/3303770/Yamaha-Yzf-R6-2017.html?page=76#manual"
+  },
+  "19": {
+    "p": [
+      [
+        "Cold • rider only",
+        "30 psi (206 kPa)",
+        "36 psi (248 kPa)"
+      ],
+      [
+        "Cold • with passenger",
+        "30 psi (206 kPa)",
+        "40 psi (275 kPa)"
+      ]
+    ],
+    "t": [
+      [
+        "Replace immediately at",
+        "1 mm",
+        "1 mm"
+      ]
+    ],
+    "wear": "Replace before the wear bars appear. Replace immediately if they are visible.",
+    "ref": "Specifications, Tire Pressures and Tire Replacement",
+    "url": "https://serviceinfo.harley-davidson.com/sip/content/document/view?groupId=2518&id=2190695378551866064&viewLatest=true"
+  },
+  "20": {
+    "p": [
+      [
+        "100/90-19 front, solo or fully laden, cold",
+        "2.27 bar (33 psi)",
+        "2.62 bar (38 psi)"
+      ],
+      [
+        "110/70-R17 front, Bonneville/SE supplement",
+        "2.27 bar (33 psi)",
+        "2.82 bar (41 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum under 80 mph (130 km/h)",
+        "2 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum over 80 mph (130 km/h)",
+        "2 mm",
+        "3 mm"
+      ]
+    ],
+    "wear": "Triumph recommends replacing tyres before they reach the minimum depth.",
+    "note": "Match the front wheel and tyre to the base handbook or the 17-inch wheel supplement.",
+    "url": "https://www.manualslib.com/manual/538499/Triumph-Bonneville.html?page=107#manual",
+    "ref": "ManualsLib pp. 107, 118, 85"
+  },
+  "21": {
+    "p": [
+      [
+        "Cold",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.5 mm",
+        "2.0 mm"
+      ]
+    ],
+    "ref": "ManualsLib pp. 119, 120, 185",
+    "url": "https://www.manualslib.com/manual/3782177/Honda-Cbr1000rr-2024.html?page=185#manual",
+    "scope": "US and Canadian edition · 2024",
+    "wear": "Replace the tyre immediately if a tread wear indicator becomes visible."
+  },
+  "24": {
+    "p": [
+      [
+        "Cold, solo or with passenger",
+        "250 kPa (36 psi)",
+        "250 kPa (36 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Service limit",
+        "1.6 mm",
+        "2.0 mm"
+      ]
+    ],
+    "scope": "GSX-R750X, 1999 supplement",
+    "url": "https://www.manualslib.com/manual/1024381/Suzuki-1996-Gsx-R750.html?page=548#manual",
+    "ref": "ManualsLib pp. 548, 547"
+  },
+  "25": {
+    "ref": "ManualsLib p. 70",
+    "p": [
+      [
+        "Cold",
+        "225 kPa (33 psi)",
+        "250 kPa (36 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.0 mm",
+        "1.0 mm"
+      ]
+    ],
+    "wear": "Replace the tyre immediately if a wear indicator shows.",
+    "scope": "US edition, MT07P and MT07PC · 2023",
+    "url": "https://www.manualslib.com/manual/3544510/Yamaha-Mt-07-2023.html?page=70#manual"
+  },
+  "26": {
+    "p": [
+      [
+        "Cold",
+        "2.5 bar (36 psi)",
+        "2.9 bar (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum under 80 mph (130 km/h)",
+        "2 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum over 80 mph (130 km/h)",
+        "2 mm",
+        "3 mm"
+      ]
+    ],
+    "scope": "Tiger 800 XR and XC ranges",
+    "wear": "Triumph recommends replacing tyres before they reach the minimum depth.",
+    "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Tiger_800_Series_Owners_Handbook_English.pdf?v=1587544426#page=198",
+    "ref": "PDF pp. 169, 170, 198"
+  },
+  "27": {
+    "p": [
+      [
+        "Cold • rider only",
+        "30 psi (206 kPa)",
+        "36 psi (248 kPa)"
+      ],
+      [
+        "Cold • with passenger",
+        "30 psi (206 kPa)",
+        "40 psi (275 kPa)"
+      ]
+    ],
+    "t": [
+      [
+        "Replace immediately at",
+        "1 mm",
+        "1 mm"
+      ]
+    ],
+    "wear": "Replace before the wear bars appear. Replace immediately if they are visible.",
+    "ref": "Specifications, Tire Pressures and Tire Replacement",
+    "url": "https://serviceinfo.harley-davidson.com/sip/content/document/view?groupId=2518&id=2190695378551866064&viewLatest=true"
+  },
+  "28": {
+    "p": [
+      [
+        "Cold",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.5 mm",
+        "2.0 mm"
+      ]
+    ],
+    "wear": "Replace before the centre tread reaches the minimum depth. Replace the tyre immediately if a tread wear indicator becomes visible.",
+    "ref": "ManualsLib pp. 159, 228",
+    "url": "https://www.manualslib.com/manual/744509/Honda-Vfr800a-2005.html?page=228#manual",
+    "scope": "VFR800/A Interceptor, 2005"
+  },
+  "30": {
+    "p": [
+      [
+        "Cold",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.5 mm",
+        "2.0 mm"
+      ]
+    ],
+    "ref": "ManualsLib pp. 52, 53, 119",
+    "url": "https://www.manualslib.com/manual/3579867/Honda-Cbr600rr-2024.html?page=119#manual",
+    "scope": "US edition · 2024",
+    "wear": "Replace the tyre immediately if a tread wear indicator becomes visible."
+  },
+  "31": {
+    "p": [
+      [
+        "Cold",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.5 mm",
+        "2.0 mm"
+      ]
+    ],
+    "wear": "Replace before the centre tread reaches the minimum depth.",
+    "ref": "ManualsLib pp. 52, 53",
+    "url": "https://www.manualslib.com/manual/3586037/Honda-Cbr600f-2005.html?page=52#manual"
+  },
+  "32": {
+    "p": [
+      [
+        "Cold",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum • under 130 km/h",
+        "1 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum • over 130 km/h",
+        "1 mm",
+        "3 mm"
+      ]
+    ],
+    "url": "https://pws.ktivs.net/dispeBook?file=99803-0360&lang_code=EN",
+    "ref": "Printed pp. 166–167 • Wheels"
+  },
+  "34": {
+    "ref": "ManualsLib pp. 108, 109",
+    "p": [
+      [
+        "Cold, 1 person",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ],
+      [
+        "Cold, 2 people",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.5 mm",
+        "1.5 mm"
+      ]
+    ],
+    "wear": "Replace the tyre as soon as the centre tread reaches the specified minimum.",
+    "scope": "MTN890R · 2024",
+    "url": "https://www.manualslib.com/manual/3515340/Yamaha-Mt-09-2024.html?page=108#manual"
+  },
+  "35": {
+    "p": [
+      [
+        "Cold",
+        "2.5 bar",
+        "2.9 bar"
+      ]
+    ],
+    "wear": "Check the main tread grooves. A tyre is worn out when its tread is level with the wear indicators.",
+    "ref": "ManualsLib pp. 206, 257",
+    "url": "https://www.manualslib.com/manual/2999959/Bmw-S-1000-Rr-2021.html?page=257#manual",
+    "reason": "No numeric tread limit was verified."
+  },
+  "36": {
+    "p": [
+      [
+        "Cold",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.5 mm",
+        "2.0 mm"
+      ]
+    ],
+    "ref": "ManualsLib pp. 119, 121, 186",
+    "url": "https://www.manualslib.com/manual/3782890/Honda-Nc750x-2024.html?page=186#manual",
+    "scope": "US and Canadian edition · 2024",
+    "wear": "Replace the tyre immediately if a tread wear indicator becomes visible."
+  },
+  "41": {
+    "p": [
+      [
+        "Rider only",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ],
+      [
+        "With passenger",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.5 mm",
+        "2.0 mm"
+      ]
+    ],
+    "wear": "Replace before the centre tread reaches the minimum depth.",
+    "ref": "ManualsLib pp. 35, 36",
+    "url": "https://www.manualslib.com/manual/922653/Honda-Cb600f.html?page=35#manual",
+    "scope": "CB600F with 130/70ZR16 front and 180/55ZR17 rear tyres"
+  },
+  "42": {
+    "p": [
+      [
+        "Cold",
+        "36.3 psi (2.5 bar)",
+        "42.1 psi (2.9 bar)"
+      ]
+    ],
+    "wear": "Check the main tread grooves. A tyre is worn out when its tread is level with the wear indicators.",
+    "scope": "R 1200 RT, US model · 2017",
+    "ref": "ManualsLib pp. 138, 190",
+    "url": "https://www.manualslib.com/manual/3525182/Bmw-R-1200rt-2017.html?page=190#manual",
+    "reason": "No numeric tread limit was verified."
+  },
+  "45": {
+    "p": [
+      [
+        "Cold",
+        "2.2 bar (32 psi)",
+        "2.5 bar (36 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum under 80 mph (130 km/h)",
+        "2 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum over 80 mph (130 km/h)",
+        "2 mm",
+        "3 mm"
+      ]
+    ],
+    "scope": "Bonneville T100 and T100 Bud Ekins",
+    "wear": "Triumph recommends replacing tyres before they reach the minimum depth.",
+    "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Modern_Classics_Owners_Handbook_English.pdf?v=1587544424#page=171",
+    "ref": "PDF pp. 136, 163, 171"
+  },
+  "46": {
+    "p": [
+      [
+        "Cold",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum • under 130 km/h",
+        "1 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum • over 130 km/h",
+        "1 mm",
+        "3 mm"
+      ]
+    ],
+    "url": "https://pws.ktivs.net/dispeBook?file=99987-1444&lang_code=EN",
+    "ref": "Printed pp. 153–154 • Wheels"
+  },
+  "47": {
+    "ref": "ManualsLib pp. 61, 62",
+    "p": [
+      [
+        "Cold, 0–90 kg",
+        "225 kPa (33 psi)",
+        "250 kPa (36 psi)"
+      ],
+      [
+        "Cold, FZ6-NAHG 90–191 kg",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ],
+      [
+        "Cold, FZ6-NHG 90–196 kg",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ],
+      [
+        "Cold, high speed",
+        "225 kPa (33 psi)",
+        "250 kPa (36 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.6 mm",
+        "1.6 mm"
+      ]
+    ],
+    "wear": "Replace the tyre as soon as the centre tread reaches the specified minimum.",
+    "scope": "FZ6-NHG and FZ6-NAHG · 2009",
+    "note": "Load includes rider, passenger, luggage and accessories.",
+    "url": "https://www.manualslib.com/manual/4503214/Yamaha-Fz6-2009.html?page=61#manual"
+  },
+  "48": {
+    "p": [
+      [
+        "Cold, solo",
+        "225 kPa (33 psi)",
+        "250 kPa (36 psi)"
+      ],
+      [
+        "Cold, with passenger",
+        "225 kPa (33 psi)",
+        "280 kPa (41 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Replace below",
+        "1.6 mm",
+        "2.0 mm"
+      ]
+    ],
+    "wear": "The wear limit is reached when the wear bars contact the road.",
+    "url": "https://www.manualslib.com/manual/1090593/Suzuki-Dl650.html?page=63#manual",
+    "ref": "ManualsLib pp. 63, 64"
+  },
+  "50": {
+    "p": [
+      [
+        "Tiger 900 and GT range, cold",
+        "2.48 bar (36 psi)",
+        "2.89 bar (42 psi)"
+      ],
+      [
+        "Rally and Rally Pro, cold",
+        "2.34 bar (34 psi)",
+        "2.89 bar (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum under 80 mph (130 km/h)",
+        "2 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum over 80 mph (130 km/h)",
+        "2 mm",
+        "3 mm"
+      ]
+    ],
+    "wear": "Triumph recommends replacing tyres before they reach the minimum depth.",
+    "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Tiger_900_Series_Owners_Handbook_3855668_English.pdf?v=1587544422#page=193",
+    "ref": "PDF pp. 156, 187, 193"
+  },
+  "52": {
+    "p": [
+      [
+        "Cold, solo or with passenger",
+        "225 kPa (33 psi)",
+        "250 kPa (36 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Recommended limit",
+        "1.6 mm",
+        "2.0 mm"
+      ]
+    ],
+    "scope": "2002 GSF600K2 and GSF600SK2",
+    "url": "https://www.manualslib.com/manual/1235913/Suzuki-Gsf600y-2000.html?page=369#manual",
+    "ref": "ManualsLib p. 369"
+  },
+  "53": {
+    "p": [
+      [
+        "Cold • up to 182 kg load",
+        "250 kPa (36 psi)",
+        "290 kPa (41 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum • under 130 km/h",
+        "1 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum • over 130 km/h",
+        "1 mm",
+        "3 mm"
+      ]
+    ],
+    "scope": "Ninja ZX-6R ZX600-J3 · US 2002",
+    "ref": "Printed pp. 116–117 • Wheels",
+    "url": "https://pws.ktivs.net/dispeBook?file=99987-1091&lang_code=EN",
+    "note": "Load includes rider, passenger, baggage and accessories. Check cold after riding no more than one mile in the last three hours. The rear figures printed in the handbook differ by about 1 psi after conversion. Check the pressure label on your bike."
+  },
+  "56": {
+    "p": [
+      [
+        "Cold",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum • under 130 km/h",
+        "1 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum • over 130 km/h",
+        "1 mm",
+        "3 mm"
+      ]
+    ],
+    "url": "https://pws.ktivs.net/dispeBook?file=99987-0017&lang_code=EN",
+    "ref": "Printed pp. 154–155 • Wheels"
+  },
+  "57": {
+    "p": [
+      [
+        "Cold, solo or with passenger",
+        "290 kPa (42 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Replace below",
+        "1.6 mm",
+        "2.0 mm"
+      ]
+    ],
+    "wear": "The wear limit is reached when the wear bars contact the road.",
+    "url": "https://www.manualslib.com/manual/2760502/Suzuki-Gsx1300r.html?page=99#manual",
+    "ref": "ManualsLib pp. 99, 100"
+  },
+  "58": {
+    "p": [
+      [
+        "Cold, solo",
+        "250 kPa (36 psi)",
+        "250 kPa (36 psi)"
+      ],
+      [
+        "Cold, with passenger",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Service limit",
+        "1.6 mm",
+        "2.0 mm"
+      ]
+    ],
+    "url": "https://www.manualslib.com/manual/832713/Suzuki-Gsf650a.html?page=53#manual",
+    "ref": "ManualsLib p. 53"
+  },
+  "59": {
+    "p": [
+      [
+        "Cold • ambient ≤20 °C",
+        "36 psi (248 kPa)",
+        "42 psi (290 kPa)"
+      ]
+    ],
+    "t": [
+      [
+        "Replace immediately at",
+        "1 mm",
+        "1 mm"
+      ]
+    ],
+    "wear": "Replace before the wear bars appear. Replace immediately if they are visible.",
+    "note": "Above 20 °C or after riding, use the temperature adjustments in Table 2. Recheck cold after at least two hours.",
+    "ref": "Checking Tire Pressure and Inspecting Tires, Tables 1–2 and Inspecting Tires",
+    "url": "https://serviceinfo.harley-davidson.com/sip/content/document/view?id=2002619434022838739"
+  },
+  "60": {
+    "p": [
+      [
+        "Solo, cold",
+        "33.4 psi (2.3 bar)",
+        "36.3 psi (2.5 bar)"
+      ],
+      [
+        "Passenger and luggage, cold",
+        "36.3 psi (2.5 bar)",
+        "42.1 psi (2.9 bar)"
+      ]
+    ],
+    "wear": "Check the main tread grooves. A tyre is worn out when its tread is level with the wear indicators.",
+    "scope": "S 1000 XR, US model · 2023",
+    "ref": "ManualsLib pp. 177, 231",
+    "url": "https://www.manualslib.com/manual/3404269/Bmw-S-1000-Xr-2023.html?page=231#manual",
+    "reason": "No numeric tread limit was verified."
+  },
+  "61": {
+    "p": [
+      [
+        "Cold",
+        "225 kPa (32 psi)",
+        "250 kPa (36 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum • under 130 km/h",
+        "1 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum • over 130 km/h",
+        "1 mm",
+        "3 mm"
+      ]
+    ],
+    "url": "https://pws.ktivs.net/dispeBook?file=99987-1333&lang_code=EN",
+    "ref": "Printed pp. 122–123 • Wheels"
+  },
+  "62": {
+    "p": [
+      [
+        "Cold",
+        "250 kPa (36 psi)",
+        "290 kPa (41 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum • under 130 km/h",
+        "1 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum • over 130 km/h",
+        "1 mm",
+        "3 mm"
+      ]
+    ],
+    "url": "https://pws.ktivs.net/dispeBook?file=99987-1214&lang_code=EN",
+    "ref": "Printed p. 140 • Wheels",
+    "scope": "Z1000 ZR1000A • US 2004, handbook 99987-1214"
+  },
+  "63": {
+    "p": [
+      [
+        "Cold",
+        "250 kPa (36 psi)",
+        "290 kPa (41 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum • under 130 km/h",
+        "1 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum • over 130 km/h",
+        "1 mm",
+        "3 mm"
+      ]
+    ],
+    "url": "https://pws.ktivs.net/dispeBook?file=99986-1199&lang_code=EN",
+    "ref": "Printed p. 110 • Wheels",
+    "scope": "Z750 ZR750-J1H • handbook 99986-1199"
+  },
+  "66": {
+    "p": [
+      [
+        "Cold",
+        "36.3 psi (2.5 bar)",
+        "42.1 psi (2.9 bar)"
+      ]
+    ],
+    "wear": "Check the main tread grooves. A tyre is worn out when its tread is level with the wear indicators.",
+    "scope": "R 1300 GS, US model",
+    "ref": "PDF p. 211",
+    "url": "https://manuals.bmw-motorrad.com/manuals/BA-Extern/IN/BA-INTERNET-COM/PDF/R_0M23_RM_0223_07.pdf#page=211",
+    "reason": "No numeric tread limit was verified."
+  },
+  "68": {
+    "p": [
+      [
+        "Cold, solo or with passenger",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Replace below",
+        "1.6 mm",
+        "2.0 mm"
+      ]
+    ],
+    "wear": "The tread depth limits are reached before the wear bars touch the road.",
+    "url": "https://www.manualslib.com/manual/1063571/Suzuki-Gsx-S1000.html?page=117#manual",
+    "ref": "ManualsLib pp. 117, 118"
+  },
+  "73": {
+    "ref": "ManualsLib pp. 55, 56",
+    "p": [
+      [
+        "Cold, 0–90 kg",
+        "250 kPa (36 psi)",
+        "250 kPa (36 psi)"
+      ],
+      [
+        "Cold, 90–203 kg",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ],
+      [
+        "Cold, high speed",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.0 mm",
+        "1.0 mm"
+      ]
+    ],
+    "wear": "Replace the tyre immediately if a wear indicator shows.",
+    "scope": "XJR1300T · 2004",
+    "note": "Load includes rider, passenger, luggage and accessories.",
+    "url": "https://www.manualslib.com/manual/3033399/Yamaha-Xjr1300t-2004.html?page=55#manual"
+  },
+  "74": {
+    "p": [
+      [
+        "Cold",
+        "290 kPa (42 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum • under 130 km/h",
+        "1 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum • over 130 km/h",
+        "1 mm",
+        "3 mm"
+      ]
+    ],
+    "url": "https://pws.ktivs.net/dispeBook?file=99987-1710&lang_code=EN",
+    "ref": "Printed pp. 172–173 • Wheels"
+  },
+  "77": {
+    "p": [
+      [
+        "Cold • up to 150 kg load",
+        "225 kPa (33 psi)",
+        "250 kPa (36 psi)"
+      ],
+      [
+        "Cold • 150–210 kg load",
+        "225 kPa (33 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum • under 130 km/h",
+        "1 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum • over 130 km/h",
+        "1 mm",
+        "3 mm"
+      ]
+    ],
+    "scope": "Versys 650 KLE650H • US 2024",
+    "url": "https://pws.ktivs.net/dispeBook?file=99803-0404&lang_code=EN",
+    "ref": "Printed pp. 167–168 • Wheels"
+  },
+  "80": {
+    "ref": "ManualsLib supplement pp. 3, 10 and base manual 5DM1-AE1 p. 97",
+    "p": [
+      [
+        "0–90 kg",
+        "225 kPa",
+        "250 kPa"
+      ],
+      [
+        "90–187 kg",
+        "225 kPa",
+        "290 kPa"
+      ],
+      [
+        "High speed",
+        "225 kPa",
+        "290 kPa"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.6 mm",
+        "1.6 mm"
+      ]
+    ],
+    "wear": "Replace a tyre immediately at the wear limit.",
+    "scope": "FZS600 5DM7, 5DM8 and 5DM9 · 2000",
+    "note": "Pressures follow the 2000 supplement, which supersedes the base manual. Load includes rider, passenger, luggage and accessories.",
+    "url": "https://www.manualslib.com/manual/849926/Yamaha-Fzs600-2000.html?page=10#manual"
+  },
+  "81": {
+    "ref": "CarManualsOnline pp. 77–78",
+    "p": [
+      [
+        "Cold, 1 person",
+        "225 kPa (33 psi)",
+        "250 kPa (36 psi)"
+      ],
+      [
+        "Cold, 2 people",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.6 mm",
+        "1.6 mm"
+      ]
+    ],
+    "wear": "Replace the tyre as soon as the centre tread reaches the specified minimum.",
+    "url": "https://www.carmanualsonline.info/yamaha-tracer-900-2018-owners-manual/8"
+  },
+  "83": {
+    "ref": "ManualsLib pp. 90, 91",
+    "p": [
+      [
+        "Cold, 1 person",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ],
+      [
+        "Cold, 2 people",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.6 mm",
+        "1.6 mm"
+      ]
+    ],
+    "wear": "Replace the tyre as soon as the centre tread reaches the specified minimum.",
+    "scope": "FJR1300-AE",
+    "url": "https://www.manualslib.com/manual/1161795/Yamaha-Fjr1300-Ae.html?page=90#manual"
+  },
+  "85": {
+    "p": [
+      [
+        "Cold, solo or with passenger",
+        "250 kPa (36 psi)",
+        "250 kPa (36 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Service limit",
+        "1.6 mm",
+        "2.0 mm"
+      ]
+    ],
+    "url": "https://www.manualslib.com/manual/3835847/Suzuki-Gsf1200-2001.html?page=33#manual",
+    "ref": "ManualsLib pp. 33, 32"
+  },
+  "87": {
+    "p": [
+      [
+        "Solo",
+        "32 psi",
+        "36 psi"
+      ],
+      [
+        "With passenger",
+        "32 psi",
+        "39 psi"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1 mm",
+        "2 mm"
+      ]
+    ],
+    "url": "https://www.royalenfield.com/content/dam/open-pdf/royal-enfield_interceptor-650-owners-manual-english.pdf#page=62",
+    "ref": "PDF p. 62"
+  },
+  "89": {
+    "p": [
+      [
+        "Cold",
+        "2.2 bar (32 psi)",
+        "2.5 bar (36 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum under 80 mph (130 km/h)",
+        "2 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum over 80 mph (130 km/h)",
+        "2 mm",
+        "3 mm"
+      ]
+    ],
+    "scope": "T120, Ace, Diamond and Bud Ekins",
+    "wear": "Triumph recommends replacing tyres before they reach the minimum depth.",
+    "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Modern_Classics_Owners_Handbook_English.pdf?v=1587544424#page=171",
+    "ref": "PDF pp. 136, 163, 167, 171"
+  },
+  "90": {
+    "p": [
+      [
+        "Cold",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.5 mm",
+        "2.0 mm"
+      ]
+    ],
+    "ref": "ManualsLib pp. 113, 114, 184",
+    "url": "https://www.manualslib.com/manual/3791818/Honda-Cb1000r-2024.html?page=184#manual",
+    "scope": "US and Canadian edition · 2024",
+    "wear": "Replace the tyre immediately if a tread wear indicator becomes visible."
+  },
+  "92": {
+    "ref": "ManualsLib pp. 92, 93",
+    "p": [
+      [
+        "Cold",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.0 mm",
+        "1.0 mm"
+      ]
+    ],
+    "wear": "Replace the tyre immediately if a wear indicator shows.",
+    "scope": "US edition, MT10P and MT10PC · 2023",
+    "url": "https://www.manualslib.com/manual/3369933/Yamaha-Mt-10-2023.html?page=92#manual"
+  },
+  "93": {
+    "p": [
+      [
+        "CRF1000A/D · rider only",
+        "200 kPa (29 psi)",
+        "250 kPa (36 psi)"
+      ],
+      [
+        "CRF1000A II/D II · rider only",
+        "225 kPa (33 psi)",
+        "280 kPa (41 psi)"
+      ],
+      [
+        "With passenger · both versions",
+        "225 kPa (33 psi)",
+        "280 kPa (41 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum · standard tyres",
+        "1.5 mm",
+        "2.0 mm"
+      ],
+      [
+        "Minimum · M+S tyres on ED types",
+        "3.0 mm",
+        "3.0 mm"
+      ]
+    ],
+    "wear": "Replace the tyre immediately if a tread wear indicator becomes visible.",
+    "ref": "ManualsLib pp. 17, 111, 197",
+    "url": "https://www.manualslib.com/manual/3270477/Honda-Crf1000l.html?page=197#manual",
+    "scope": "CRF1000A/D and CRF1000A II/D II",
+    "note": "The M+S figures apply to ED, II ED, III ED and IV ED versions with M+S tyres."
+  },
+  "94": {
+    "p": [
+      [
+        "Rider only",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ],
+      [
+        "With passenger",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.5 mm",
+        "2.0 mm"
+      ]
+    ],
+    "wear": "Replace before the centre tread reaches the minimum depth.",
+    "ref": "ManualsLib pp. 48, 49, 128, 129",
+    "url": "https://www.manualslib.com/manual/3918032/Honda-Cbr900rr-1999.html?page=48#manual",
+    "scope": "CBR900RR Fire Blade, 929 cc, manual 3CMCJ600",
+    "note": "Check for 929 cc and the listed 120/70 ZR17 front and 190/50 ZR17 rear tyres. The year on the hosting page is unconfirmed."
+  },
+  "95": {
+    "p": [
+      [
+        "Cold",
+        "36.3 psi (2.5 bar)",
+        "42.1 psi (2.9 bar)"
+      ]
+    ],
+    "wear": "Check the main tread grooves. A tyre is worn out when its tread is level with the wear indicators.",
+    "scope": "S 1000 R, US model · 2018",
+    "ref": "ManualsLib pp. 145, 188",
+    "url": "https://www.manualslib.com/manual/2511282/Bmw-S-1000r-2018.html?page=188#manual",
+    "reason": "No numeric tread limit was verified."
+  },
+  "98": {
+    "p": [
+      [
+        "Cold",
+        "2.35 bar (34 psi)",
+        "2.90 bar (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum under 80 mph (130 km/h)",
+        "2 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum over 80 mph (130 km/h)",
+        "2 mm",
+        "3 mm"
+      ]
+    ],
+    "scope": "Speed Triple S and RS, 1050 cc",
+    "wear": "Triumph recommends replacing tyres before they reach the minimum depth.",
+    "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Speed_Triple_S_and_Speed_Triple_RS_Owners_Handbook_English.pdf?v=1587544430#page=154",
+    "ref": "PDF pp. 128, 129, 154"
+  },
+  "100": {
+    "ref": "ManualsLib p. 66",
+    "p": [
+      [
+        "Cold, 0–90 kg",
+        "225 kPa (33 psi)",
+        "250 kPa (36 psi)"
+      ],
+      [
+        "Cold, XJ6F 90–185 kg",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ],
+      [
+        "Cold, XJ6FA 90–180 kg",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ],
+      [
+        "Cold, high speed",
+        "225 kPa (33 psi)",
+        "250 kPa (36 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.6 mm",
+        "1.6 mm"
+      ]
+    ],
+    "wear": "Replace the tyre as soon as the centre tread reaches the specified minimum.",
+    "scope": "XJ6F and XJ6FA · 2010",
+    "note": "Load includes rider, passenger, luggage and accessories.",
+    "url": "https://www.manualslib.com/manual/3919944/Yamaha-Xj6f-2010.html?page=66#manual"
+  },
+  "101": {
+    "p": [
+      [
+        "Solo, cold",
+        "2.5 bar",
+        "2.7 bar"
+      ],
+      [
+        "Passenger and luggage, cold",
+        "2.5 bar",
+        "2.9 bar"
+      ]
+    ],
+    "wear": "Check the main tread grooves. A tyre is worn out when its tread is level with the wear indicators.",
+    "ref": "ManualsLib pp. 126, 173",
+    "url": "https://www.manualslib.com/manual/2380760/Bmw-R-Ninet-2020.html?page=173#manual",
+    "reason": "No numeric tread limit was verified."
+  },
+  "103": {
+    "p": [
+      [
+        "Rider only",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ],
+      [
+        "With passenger",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.5 mm",
+        "2.0 mm"
+      ]
+    ],
+    "ref": "ManualsLib pp. 14, 154, 231",
+    "url": "https://www.manualslib.com/manual/3454772/Honda-Cbr1000sp-2024.html?page=231#manual",
+    "scope": "CBR1000SP / CBR1000ST · 2024",
+    "wear": "Replace the tyre immediately if a tread wear indicator becomes visible."
+  },
+  "104": {
+    "p": [
+      [
+        "Cold",
+        "2.35 bar (34 psi)",
+        "2.50 bar (36 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum under 80 mph (130 km/h)",
+        "0.08 in",
+        "0.08 in"
+      ],
+      [
+        "Minimum over 80 mph (130 km/h)",
+        "0.08 in",
+        "0.12 in"
+      ]
+    ],
+    "url": "https://www.manualslib.com/manual/461455/Triumph-Daytona-675.html?page=113#manual",
+    "ref": "ManualsLib pp. 113, 95"
+  },
+  "106": {
+    "ref": "ManualsLib p. 87",
+    "p": [
+      [
+        "Cold",
+        "220 kPa (32 psi)",
+        "250 kPa (36 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.0 mm",
+        "1.0 mm"
+      ]
+    ],
+    "wear": "Replace the tyre as soon as the centre tread reaches the specified minimum.",
+    "scope": "XTZ07AS, Canadian edition · 2025",
+    "url": "https://www.manualslib.com/manual/3683413/Yamaha-Tenere-700-2025.html?page=87#manual"
+  },
+  "107": {
+    "p": [
+      [
+        "Cold",
+        "36 psi (2.5 bar)",
+        "42 psi (2.9 bar)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum under 80 mph (130 km/h)",
+        "2 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum over 80 mph (130 km/h)",
+        "2 mm",
+        "3 mm"
+      ]
+    ],
+    "scope": "Sprint ST 1050 cc, joint Sprint ST and GT handbook",
+    "wear": "Triumph recommends replacing tyres before they reach the minimum depth.",
+    "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Sprint_GT_EN.pdf?v=1587544425#page=120",
+    "ref": "PDF pp. 96, 117, 120"
+  },
+  "109": {
+    "p": [
+      [
+        "Cold",
+        "250 kPa",
+        "290 kPa"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.5 mm",
+        "2.0 mm"
+      ]
+    ],
+    "wear": "Replace before the centre tread reaches the minimum depth.",
+    "ref": "ManualsLib pp. 49, 50",
+    "url": "https://www.manualslib.com/manual/3850266/Honda-Cbf600n-2006.html?page=49#manual"
+  },
+  "110": {
+    "p": [
+      [
+        "Cold • ambient ≤20 °C",
+        "36 psi (248 kPa)",
+        "40 psi (276 kPa)"
+      ]
+    ],
+    "t": [
+      [
+        "Replace immediately at",
+        "1 mm",
+        "1 mm"
+      ]
+    ],
+    "wear": "Replace before the wear bars appear. Replace immediately if they are visible.",
+    "note": "Above 20 °C or after riding, use the temperature adjustments in Table 2. Recheck cold after at least two hours.",
+    "ref": "Checking Tire Pressure and Inspecting Tires, Tables 1–2 and Inspecting Tires",
+    "url": "https://serviceinfo.harley-davidson.com/sip/content/document/view?id=2002619434022838739"
+  },
+  "111": {
+    "p": [
+      [
+        "Cold, solo",
+        "250 kPa (36 psi)",
+        "250 kPa (36 psi)"
+      ],
+      [
+        "Cold, with passenger",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Replace below",
+        "1.6 mm",
+        "2.0 mm"
+      ]
+    ],
+    "scope": "GSX1400 owner’s manual, 2001 publication",
+    "wear": "The wear limit is reached when the wear bars contact the road.",
+    "url": "https://www.manualslib.com/manual/1147389/Suzuki-Gsx1400.html?page=30#manual",
+    "ref": "ManualsLib p. 30"
+  },
+  "113": {
+    "p": [
+      [
+        "Cold",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.5 mm",
+        "2.0 mm"
+      ]
+    ],
+    "wear": "Replace before the centre tread reaches the minimum depth.",
+    "ref": "ManualsLib pp. 42, 43",
+    "url": "https://www.manualslib.com/manual/1054834/Honda-2006-Cbf1000-A.html?page=42#manual"
+  },
+  "114": {
+    "p": [
+      [
+        "Cold",
+        "2.2 bar (32 psi)",
+        "2.7 bar (39 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum under 80 mph (130 km/h)",
+        "2 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum over 80 mph (130 km/h)",
+        "2 mm",
+        "3 mm"
+      ]
+    ],
+    "scope": "Explorer XR and XC ranges, handbook 3851524-EN",
+    "wear": "Triumph recommends replacing tyres before they reach the minimum depth.",
+    "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Tiger_Explorer_Owner_Manual-EN.pdf?v=1587544434#page=182",
+    "ref": "PDF pp. 156, 157, 182"
+  },
+  "115": {
+    "p": [
+      [
+        "Cold • rider only",
+        "36 psi (248 kPa)",
+        "36 psi (248 kPa)"
+      ],
+      [
+        "Cold • with passenger",
+        "36 psi (248 kPa)",
+        "40 psi (276 kPa)"
+      ]
+    ],
+    "t": [
+      [
+        "Replace immediately at",
+        "1 mm",
+        "1 mm"
+      ]
+    ],
+    "wear": "Replace before the wear bars appear. Replace immediately if they are visible.",
+    "ref": "Specifications, Tire Pressures and Tire Replacement",
+    "url": "https://serviceinfo.harley-davidson.com/sip/content/document/view?id=1952428324334697901"
+  },
+  "116": {
+    "p": [
+      [
+        "Cold",
+        "225 kPa (32 psi)",
+        "250 kPa (36 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum • under 130 km/h",
+        "1 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum • over 130 km/h",
+        "1 mm",
+        "3 mm"
+      ]
+    ],
+    "url": "https://pws.ktivs.net/dispeBook?file=99987-1499&lang_code=EN",
+    "ref": "Printed pp. 132–133 • Wheels"
+  },
+  "117": {
+    "p": [
+      [
+        "Cold • rider only",
+        "36 psi (248 kPa)",
+        "38 psi (262 kPa)"
+      ],
+      [
+        "Cold • with passenger",
+        "36 psi (248 kPa)",
+        "40 psi (276 kPa)"
+      ]
+    ],
+    "t": [
+      [
+        "Replace immediately at",
+        "1 mm",
+        "1 mm"
+      ]
+    ],
+    "wear": "Replace before the wear bars appear. Replace immediately if they are visible.",
+    "ref": "Specifications, Tire Pressures and Tire Replacement",
+    "scope": "2006 VRSCA, VRSCD and VRSCR",
+    "url": "https://serviceinfo.harley-davidson.com/sip/content/document/view?id=2190625472011446989&viewLatest=true"
+  },
+  "118": {
+    "p": [
+      [
+        "Cold",
+        "2.35 bar (34 psi)",
+        "2.90 bar (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum under 80 mph (130 km/h)",
+        "2 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum over 80 mph (130 km/h)",
+        "2 mm",
+        "3 mm"
+      ]
+    ],
+    "scope": "Speed Triple S and RS, 1050 cc",
+    "wear": "Triumph recommends replacing tyres before they reach the minimum depth.",
+    "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Speed_Triple_S_and_Speed_Triple_RS_Owners_Handbook_English.pdf?v=1587544430#page=154",
+    "ref": "PDF pp. 128, 129, 154"
+  },
+  "119": {
+    "p": [
+      [
+        "Cold",
+        "2.2 bar (32 psi)",
+        "2.7 bar (39 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum under 80 mph (130 km/h)",
+        "2 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum over 80 mph (130 km/h)",
+        "2 mm",
+        "3 mm"
+      ]
+    ],
+    "scope": "Tiger 1200 XR, XRX, XRX-LRH, XCX, XRT and XCA",
+    "wear": "Triumph recommends replacing tyres before they reach the minimum depth.",
+    "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Tiger_1200_Series_Owners_Handbook_English.pdf?v=1587544419#page=225",
+    "ref": "PDF pp. 196, 225"
+  },
+  "120": {
+    "p": [
+      [
+        "Cold",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum • under 130 km/h",
+        "1 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum • over 130 km/h",
+        "1 mm",
+        "3 mm"
+      ]
+    ],
+    "url": "https://pws.ktivs.net/dispeBook?file=99814-0046&lang_code=EN",
+    "ref": "Printed pp. 152–153 • Wheels"
+  },
+  "122": {
+    "p": [
+      [
+        "Cold, solo or with passenger",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Replace below",
+        "1.6 mm",
+        "2.0 mm"
+      ]
+    ],
+    "wear": "The wear limit is reached when the wear bars contact the road.",
+    "url": "https://www.manualslib.com/manual/1964615/Suzuki-Gsf1250.html?page=42#manual",
+    "ref": "ManualsLib p. 42"
+  },
+  "124": {
+    "p": [
+      [
+        "Cold • rider only",
+        "30 psi (206 kPa)",
+        "36 psi (248 kPa)"
+      ],
+      [
+        "Cold • with passenger",
+        "30 psi (206 kPa)",
+        "40 psi (275 kPa)"
+      ]
+    ],
+    "t": [
+      [
+        "Replace immediately at",
+        "1 mm",
+        "1 mm"
+      ]
+    ],
+    "wear": "Replace before the wear bars appear. Replace immediately if they are visible.",
+    "ref": "Specifications, Tire Pressures and Tire Replacement",
+    "scope": "2009 Dyna excluding FXDF",
+    "url": "https://serviceinfo.harley-davidson.com/sip/content/document/view?groupId=2518&id=2190537138068913871&viewLatest=true"
+  },
+  "126": {
+    "p": [
+      [
+        "Cold",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum • under 130 km/h",
+        "1 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum • over 130 km/h",
+        "1 mm",
+        "3 mm"
+      ]
+    ],
+    "url": "https://pws.ktivs.net/dispeBook?file=99803-0422&lang_code=EN",
+    "ref": "Printed pp. 189–190 • Wheels"
+  },
+  "127": {
+    "p": [
+      [
+        "Cold",
+        "2.3 bar (33 psi)",
+        "2.5 bar (36 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum under 80 mph (130 km/h)",
+        "2 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum over 80 mph (130 km/h)",
+        "2 mm",
+        "3 mm"
+      ]
+    ],
+    "scope": "Bonneville Speedmaster",
+    "wear": "Triumph recommends replacing tyres before they reach the minimum depth.",
+    "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Bonneville_Bobber_Bobber_Black_Bonneville_Speedmaster_Owners_Handbook_English_1.pdf?v=1587486952#page=132",
+    "ref": "PDF pp. 103, 104, 132"
+  },
+  "129": {
+    "p": [
+      [
+        "Cold • rider only",
+        "36 psi (248 kPa)",
+        "36 psi (248 kPa)"
+      ],
+      [
+        "Cold • with passenger",
+        "36 psi (248 kPa)",
+        "40 psi (275 kPa)"
+      ]
+    ],
+    "t": [
+      [
+        "Replace immediately at",
+        "1 mm",
+        "1 mm"
+      ]
+    ],
+    "wear": "Replace before the wear bars appear. Replace immediately if they are visible.",
+    "ref": "Specifications, Tire Pressures and Tire Replacement",
+    "scope": "2009 Dyna FXDF only",
+    "url": "https://serviceinfo.harley-davidson.com/sip/content/document/view?groupId=2518&id=2190537138068913871&viewLatest=true"
+  },
+  "130": {
+    "p": [
+      [
+        "Solo, cold",
+        "2.50 bar",
+        "2.50 bar"
+      ],
+      [
+        "Passenger and/or luggage, cold",
+        "2.5 bar",
+        "2.9 bar"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum at most worn point",
+        "2 mm",
+        "2 mm"
+      ]
+    ],
+    "ref": "ManualsLib pp. 317, 319",
+    "url": "https://www.manualslib.com/manual/1310867/Ducati-Multistrada-1200-2016.html?page=317#manual",
+    "note": "The manual specifies an increase of 0.2–0.3 bar on bumpy roads to protect the front rim."
+  },
+  "131": {
+    "ref": "ManualsLib pp. 74, 75",
+    "p": [
+      [
+        "Cold, up to 90 kg",
+        "250 kPa (36 psi)",
+        "270 kPa (39 psi)"
+      ],
+      [
+        "Cold, 90 kg to maximum",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ],
+      [
+        "Cold, high speed",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.0 mm",
+        "1.0 mm"
+      ]
+    ],
+    "wear": "Replace the tyre immediately if a wear indicator shows.",
+    "scope": "US edition, FZS1000N and FZS1000NC",
+    "note": "Maximum total load is 189 kg for FZS1000 or 188 kg for FZS1000C. Load includes rider, passenger, luggage and accessories.",
+    "url": "https://www.manualslib.com/manual/559992/Yamaha-Fzs1000n.html?page=74#manual"
+  },
+  "132": {
+    "p": [
+      [
+        "Cold",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum • under 130 km/h",
+        "1 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum • over 130 km/h",
+        "1 mm",
+        "3 mm"
+      ]
+    ],
+    "url": "https://pws.ktivs.net/dispeBook?file=99814-0076&lang_code=EN",
+    "ref": "Printed pp. 199–200 • Wheels"
+  },
+  "136": {
+    "p": [
+      [
+        "Cold",
+        "2.2 bar (32 psi)",
+        "2.5 bar (36 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum under 80 mph (130 km/h)",
+        "2 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum over 80 mph (130 km/h)",
+        "2 mm",
+        "3 mm"
+      ]
+    ],
+    "scope": "Street Twin 900 cc",
+    "wear": "Triumph recommends replacing tyres before they reach the minimum depth.",
+    "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Modern_Classics_Owners_Handbook_English.pdf?v=1587544424#page=183",
+    "ref": "PDF pp. 136, 183"
+  },
+  "140": {
+    "p": [
+      [
+        "Solo, cold",
+        "1.9 bar (27.56 psi)",
+        "2.1 bar (30.46 psi)"
+      ],
+      [
+        "Passenger and luggage, cold",
+        "2.1 bar (30.46 psi)",
+        "2.3 bar (33.36 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Recommended minimum at centre",
+        "2 mm (0.08 in)",
+        "3 mm (0.12 in)"
+      ]
+    ],
+    "scope": "F 650 GS and F 650 GS Dakar, October 2003 GB handbook",
+    "ref": "ManualsLib pp. 43, 44, 86",
+    "url": "https://www.manualslib.com/manual/3063035/Bmw-F-650-Gs.html?page=43#manual",
+    "note": "Use only for the generation covered by this 2003 handbook."
+  },
+  "141": {
+    "p": [
+      [
+        "Solo, passenger or full payload, cold",
+        "2.4 bar (35 psi)",
+        "2.9 bar (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "2 mm (0.08 in)",
+        "2 mm (0.08 in)"
+      ]
+    ],
+    "scope": "1290 Super Adventure, 2016",
+    "ref": "ManualsLib pp. 178, 179",
+    "url": "https://www.manualslib.com/manual/1150032/Ktm-1290-Super-Adventure.html?page=179#manual"
+  },
+  "142": {
+    "p": [
+      [
+        "Solo, cold",
+        "2.5 bar (36 psi)",
+        "2.5 bar (36 psi)"
+      ],
+      [
+        "Passenger or full payload, cold",
+        "2.5 bar (36 psi)",
+        "2.9 bar (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "2 mm (0.08 in)",
+        "2 mm (0.08 in)"
+      ]
+    ],
+    "scope": "1290 Super Duke R, 2021",
+    "ref": "ManualsLib pp. 131, 132",
+    "url": "https://www.manualslib.com/manual/2777647/Ktm-1290-Super-Duke-R-2021.html?page=132#manual"
+  },
+  "143": {
+    "ref": "ManualsLib pp. 64, 65",
+    "p": [
+      [
+        "Cold, 1 person",
+        "225 kPa (33 psi)",
+        "250 kPa (36 psi)"
+      ],
+      [
+        "Cold, 2 people",
+        "225 kPa (33 psi)",
+        "250 kPa (36 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.6 mm",
+        "1.6 mm"
+      ]
+    ],
+    "wear": "Replace the tyre as soon as the centre tread reaches the specified minimum.",
+    "scope": "MTT690 and MTT690-U · 2020",
+    "url": "https://www.manualslib.com/manual/2171521/Yamaha-Tracer-700-2020.html?page=64#manual"
+  },
+  "144": {
+    "ref": "ManualsLib pp. 75, 76",
+    "p": [
+      [
+        "Cold, up to 90 kg",
+        "250 kPa (36 psi)",
+        "270 kPa (39 psi)"
+      ],
+      [
+        "Cold, 90 kg to maximum",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ],
+      [
+        "Cold, high speed",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.0 mm",
+        "1.0 mm"
+      ]
+    ],
+    "wear": "Replace the tyre immediately if a wear indicator shows.",
+    "scope": "US edition, FZS1000R, FZS1000RC, FZS1000SR and FZS1000SRC",
+    "note": "Maximum total load is 189 kg for FZS1000 and FZS1000S or 188 kg for FZS1000C and FZS1000SC. Load includes rider, passenger, luggage and accessories.",
+    "url": "https://www.manualslib.com/manual/659465/Yamaha-Fz1.html?page=75#manual"
+  },
+  "151": {
+    "p": [
+      [
+        "Solo, cold",
+        "2.2 bar",
+        "2.4 bar"
+      ],
+      [
+        "Passenger and/or luggage, cold",
+        "2.4 bar",
+        "2.8 bar"
+      ]
+    ],
+    "wear": "Check the main tread grooves. A tyre is worn out when its tread is level with the wear indicators.",
+    "ref": "ManualsLib pp. 103, 141",
+    "url": "https://www.manualslib.com/manual/2129681/Bmw-F-800-Gs-2012.html?page=141#manual",
+    "reason": "No numeric tread limit was verified."
+  },
+  "156": {
+    "p": [
+      [
+        "Cold, solo",
+        "250 kPa (36 psi)",
+        "250 kPa (36 psi)"
+      ],
+      [
+        "Cold, with passenger",
+        "250 kPa (36 psi)",
+        "280 kPa (41 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Replace below",
+        "1.6 mm",
+        "2.0 mm"
+      ]
+    ],
+    "url": "https://www.manualslib.com/manual/759936/Suzuki-Dl1000.html?page=82#manual",
+    "ref": "ManualsLib p. 82"
+  },
+  "159": {
+    "p": [
+      [
+        "Cold",
+        "225 kPa (32 psi)",
+        "250 kPa (36 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum • under 130 km/h",
+        "1 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum • over 130 km/h",
+        "1 mm",
+        "3 mm"
+      ]
+    ],
+    "url": "https://pws.ktivs.net/dispeBook?file=99803-0396&lang_code=EN",
+    "ref": "Printed pp. 156–157 • Wheels"
+  },
+  "160": {
+    "p": [
+      [
+        "Cold",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum • under 130 km/h",
+        "1 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum • over 130 km/h",
+        "1 mm",
+        "3 mm"
+      ]
+    ],
+    "url": "https://pws.ktivs.net/dispeBook?file=99803-0317&lang_code=EN",
+    "ref": "Printed pp. 195–196 • Wheels"
+  },
+  "161": {
+    "p": [
+      [
+        "Rider only",
+        "225 kPa (33 psi)",
+        "250 kPa (36 psi)"
+      ],
+      [
+        "With passenger",
+        "225 kPa (33 psi)",
+        "280 kPa (41 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.5 mm",
+        "2.0 mm"
+      ]
+    ],
+    "ref": "ManualsLib pp. 3, 13, 252, 364",
+    "url": "https://www.manualslib.com/manual/3297929/Honda-Crf1100al-2019.html?page=364#manual",
+    "scope": "CRF1100AL / DL series, handbook for Malaysia, Indonesia and Taiwan · 2019",
+    "wear": "Replace the tyre immediately if a tread wear indicator becomes visible."
+  },
+  "163": {
+    "p": [
+      [
+        "Cold",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.5 mm",
+        "2.0 mm"
+      ]
+    ],
+    "ref": "ManualsLib pp. 116, 117, 177",
+    "url": "https://www.manualslib.com/manual/3749377/Honda-Cb650r-2025.html?page=177#manual",
+    "scope": "US and Canadian edition · 2025",
+    "wear": "Replace the tyre immediately if a tread wear indicator becomes visible."
+  },
+  "164": {
+    "p": [
+      [
+        "Solo, cold",
+        "2.2 bar (31.9 psi)",
+        "2.5 bar (36 psi)"
+      ],
+      [
+        "Two-up, cold",
+        "2.5 bar (36 psi)",
+        "2.7 bar (39 psi)"
+      ],
+      [
+        "Passenger and luggage, cold",
+        "2.5 bar (36 psi)",
+        "2.9 bar (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Recommended minimum at centre",
+        "2 mm (0.08 in)",
+        "3 mm (0.12 in)"
+      ]
+    ],
+    "scope": "R 1150 GS and Adventure, road or massive-bar tyres",
+    "ref": "ManualsLib pp. 56, 57",
+    "url": "https://www.manualslib.com/manual/3131846/Bmw-R-1150-Gs.html?page=56#manual"
+  },
+  "165": {
+    "p": [
+      [
+        "Cold",
+        "2.2 bar (32 psi)",
+        "2.9 bar (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum under 80 mph (130 km/h)",
+        "2 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum over 80 mph (130 km/h)",
+        "2 mm",
+        "3 mm"
+      ]
+    ],
+    "scope": "2018 Bonneville Bobber, 100/90-19 front",
+    "note": "These figures do not apply to the Bobber Black.",
+    "url": "https://www.manualslib.com/manual/1489286/Triumph-Bonneville-Bobber-2018.html?page=128#manual",
+    "ref": "ManualsLib pp. 128, 104"
+  },
+  "166": {
+    "p": [
+      [
+        "Cold",
+        "225 kPa (32 psi)",
+        "250 kPa (36 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum • under 130 km/h",
+        "1 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum • over 130 km/h",
+        "1 mm",
+        "3 mm"
+      ]
+    ],
+    "url": "https://pws.ktivs.net/dispeBook?file=99814-0038&lang_code=EN",
+    "ref": "Printed pp. 127–128 • Wheels"
+  },
+  "170": {
+    "p": [
+      [
+        "Cold",
+        "225 kPa (32 psi)",
+        "250 kPa (36 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum • under 130 km/h",
+        "1 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum • over 130 km/h",
+        "1 mm",
+        "3 mm"
+      ]
+    ],
+    "url": "https://pws.ktivs.net/dispeBook?file=99803-0393&lang_code=EN",
+    "ref": "Printed pp. 156–157 • Wheels"
+  },
+  "172": {
+    "p": [
+      [
+        "Cold",
+        "2.34 bar (34 psi)",
+        "2.90 bar (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum under 80 mph (130 km/h)",
+        "2 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum over 80 mph (130 km/h)",
+        "2 mm",
+        "3 mm"
+      ]
+    ],
+    "wear": "Triumph recommends replacing tyres before they reach the minimum depth.",
+    "url": "https://www.manualslib.com/manual/1354024/Triumph-Tiger-1050-2008.html?page=108#manual",
+    "ref": "ManualsLib pp. 108, 87"
+  },
+  "174": {
+    "p": [
+      [
+        "Rider only",
+        "250 kPa (36 psi)",
+        "280 kPa (41 psi)"
+      ],
+      [
+        "With passenger",
+        "250 kPa (36 psi)",
+        "280 kPa (41 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.5 mm",
+        "2.0 mm"
+      ]
+    ],
+    "ref": "ManualsLib pp. 13, 172, 173, 262, 264, 265, 266",
+    "url": "https://www.manualslib.com/manual/3969087/Honda-Goldwing-Gl1800-2025.html?page=262#manual",
+    "wear": "Replace the tyre immediately if a tread wear indicator becomes visible.",
+    "note": "Check cold tyres with a separate gauge. The display can lag behind the actual pressure."
+  },
+  "175": {
+    "ref": "ManualsLib p. 124",
+    "p": [
+      [
+        "Cold, 1 person",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ],
+      [
+        "Cold, 2 people",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.6 mm",
+        "1.6 mm"
+      ]
+    ],
+    "wear": "Replace the tyre as soon as the centre tread reaches the specified minimum.",
+    "url": "https://www.manualslib.com/manual/3490743/Yamaha-Tracer-9-GtPlus-2023.html?page=124#manual"
+  },
+  "176": {
+    "ref": "ManualsLib p. 39",
+    "url": "https://www.manualslib.com/manual/1050909/Benelli-Tornado-Tre1130.html?page=39#manual",
+    "p": [
+      [
+        "Cold, standard",
+        "250 kPa (36.25 psi)",
+        "—"
+      ]
+    ],
+    "wear": "Follow the applicable Highway Code minimum.",
+    "scope": "Tornado Tre 1130 only",
+    "note": "Check after parking for at least three hours. The rear pressure is inconsistent across units. Confirm with Benelli before inflating or adjusting for long trips.",
+    "reason": "Rear pressure and numerical tread limit unverified."
+  },
+  "177": {
+    "p": [
+      [
+        "Cold • ambient ≤20 °C",
+        "36 psi (248 kPa)",
+        "42 psi (290 kPa)"
+      ]
+    ],
+    "t": [
+      [
+        "Replace immediately at",
+        "1 mm",
+        "1 mm"
+      ]
+    ],
+    "wear": "Replace before the wear bars appear. Replace immediately if they are visible.",
+    "note": "Above 20 °C or after riding, use the temperature adjustments in Table 2. Recheck cold after at least two hours.",
+    "ref": "Checking Tire Pressure and Inspecting Tires, Tables 1–2 and Inspecting Tires",
+    "url": "https://serviceinfo.harley-davidson.com/sip/content/document/view?id=2002619434022838739"
+  },
+  "181": {
+    "p": [
+      [
+        "Cold",
+        "290 kPa (42 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.5 mm",
+        "2.0 mm"
+      ]
+    ],
+    "wear": "Replace before the centre tread reaches the minimum depth.",
+    "ref": "ManualsLib pp. 50, 51",
+    "url": "https://www.manualslib.com/manual/1005990/Honda-2006-Cbr1100xx.html?page=50#manual"
+  },
+  "183": {
+    "p": [
+      [
+        "Cold",
+        "2.5 bar (36 psi)",
+        "2.9 bar (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum under 80 mph (130 km/h)",
+        "2 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum over 80 mph (130 km/h)",
+        "2 mm",
+        "3 mm"
+      ]
+    ],
+    "scope": "Speed Twin 1200 cc",
+    "wear": "Triumph recommends replacing tyres before they reach the minimum depth.",
+    "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Modern_Classics_Owners_Handbook_English.pdf?v=1587544424#page=179",
+    "ref": "PDF pp. 136, 179"
+  },
+  "184": {
+    "p": [
+      [
+        "Cold",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.5 mm",
+        "2.0 mm"
+      ]
+    ],
+    "ref": "ManualsLib pp. 80, 81, 139",
+    "url": "https://www.manualslib.com/manual/3460221/Honda-Cbr650r-2023.html?page=139#manual",
+    "scope": "US and Canadian edition · 2023",
+    "wear": "Replace the tyre immediately if a tread wear indicator becomes visible."
+  },
+  "185": {
+    "p": [
+      [
+        "Cold",
+        "36.3 psi (2.5 bar)",
+        "42.1 psi (2.9 bar)"
+      ]
+    ],
+    "wear": "Check the main tread grooves. A tyre is worn out when its tread is level with the wear indicators.",
+    "scope": "R 1250 RT, US model",
+    "ref": "PDF p. 175",
+    "url": "https://manuals.bmw-motorrad.com/manuals/BA-Extern/IN/BA-INTERNET-COM/PDF/R_0J63_RM_0819_07.pdf#page=175",
+    "reason": "No numeric tread limit was verified."
+  },
+  "187": {
+    "p": [
+      [
+        "Scorpion Trail II, solo, cold",
+        "2.4 bar (34.8 psi)",
+        "2.5 bar (36.2 psi)"
+      ],
+      [
+        "Scorpion Trail II, passenger and/or bags + top case, cold",
+        "2.4 bar (34.8 psi)",
+        "2.9 bar (42.0 psi)"
+      ],
+      [
+        "Scorpion Rally, solo, cold",
+        "1.6 bar (23.2 psi)",
+        "1.6 bar (23.2 psi)"
+      ],
+      [
+        "Scorpion Rally, passenger and/or bags + top case, cold",
+        "1.8 bar (26.1 psi)",
+        "2.2 bar (31.9 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum at most worn point",
+        "2 mm (0.08 in)",
+        "2 mm (0.08 in)"
+      ]
+    ],
+    "scope": "Multistrada V4 S Essential, manual 91375161EN, printed November 2020",
+    "ref": "ManualsLib pp. 27, 300, 301, 324, 365",
+    "url": "https://www.manualslib.com/manual/2107822/Ducati-Multistrada-V45.html?page=324#manual",
+    "note": "Match the V4 S handbook and Pirelli tyre before use. The manual specifies an increase of 0.2–0.3 bar on bumpy roads to protect the front rim."
+  },
+  "191": {
+    "p": [
+      [
+        "Cold • ambient ≤20 °C",
+        "36 psi (248 kPa)",
+        "40 psi (276 kPa)"
+      ]
+    ],
+    "t": [
+      [
+        "Replace immediately at",
+        "1 mm",
+        "1 mm"
+      ]
+    ],
+    "wear": "Replace before the wear bars appear. Replace immediately if they are visible.",
+    "note": "Above 20 °C or after riding, use the temperature adjustments in Table 2. Recheck cold after at least two hours.",
+    "ref": "Checking Tire Pressure and Inspecting Tires, Tables 1–2 and Inspecting Tires",
+    "url": "https://serviceinfo.harley-davidson.com/sip/content/document/view?id=1803520085111421299"
+  },
+  "192": {
+    "p": [
+      [
+        "Rider only",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ],
+      [
+        "With passenger",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.5 mm",
+        "2.0 mm"
+      ]
+    ],
+    "wear": "Replace before the centre tread reaches the minimum depth.",
+    "ref": "ManualsLib pp. 76, 77",
+    "url": "https://www.manualslib.com/manual/1005601/Honda-Cb1300.html?page=76#manual"
+  },
+  "193": {
+    "p": [
+      [
+        "Cold",
+        "2.34 bar (34 psi)",
+        "2.90 bar (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum under 80 mph (130 km/h)",
+        "2 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum over 80 mph (130 km/h)",
+        "2 mm",
+        "3 mm"
+      ]
+    ],
+    "wear": "Triumph recommends replacing tyres before they reach the minimum depth.",
+    "url": "https://www.manualslib.com/manual/3466311/Triumph-Trident-2023.html?page=221#manual",
+    "ref": "ManualsLib pp. 221, 169"
+  },
+  "195": {
+    "p": [
+      [
+        "Cold, solo",
+        "250 kPa (36 psi)",
+        "250 kPa (36 psi)"
+      ],
+      [
+        "Cold, with passenger",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Service limit",
+        "1.6 mm",
+        "2.0 mm"
+      ]
+    ],
+    "scope": "2003 SV1000S, 120/70 ZR17 front and 180/55 ZR17 rear",
+    "note": "Check both tyre sizes before using these figures. The linked directory copy includes a conflicting table for different tyre sizes.",
+    "url": "https://www.manualslib.com/manual/1238612/Suzuki-Sv1000s.html?page=46#manual",
+    "ref": "ManualsLib p. 46"
+  },
+  "199": {
+    "p": [
+      [
+        "Cold",
+        "290 kPa (42 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum • under 130 km/h",
+        "1 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum • over 130 km/h",
+        "1 mm",
+        "3 mm"
+      ]
+    ],
+    "url": "https://pws.ktivs.net/dispeBook?file=99987-1218&lang_code=EN",
+    "ref": "Printed p. 147 • Wheels"
+  },
+  "202": {
+    "p": [
+      [
+        "Solo, room temperature",
+        "230 kPa (2.3 bar)",
+        "250 kPa (2.5 bar)"
+      ],
+      [
+        "With passenger, room temperature",
+        "250 kPa (2.5 bar)",
+        "280 kPa (2.8 bar)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "2 mm",
+        "2 mm"
+      ],
+      [
+        "US minimum in manual",
+        "3 mm",
+        "3 mm"
+      ]
+    ],
+    "scope": "RSV Mille and Mille R, 2002 Australian handbook",
+    "ref": "ManualsLib pp. 2, 42, 43, 112",
+    "url": "https://www.manualslib.com/manual/363610/Aprilia-Rsv-Mille-2002.html?page=112#manual",
+    "note": "For the road tyres listed on page 112 only."
+  },
+  "203": {
+    "p": [
+      [
+        "Cold",
+        "250 kPa",
+        "290 kPa"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.5 mm",
+        "2.0 mm"
+      ]
+    ],
+    "scope": "NT650V 2004–05, Finnish handbook",
+    "ref": "PDF p. 21",
+    "url": "https://www.hondabikes.fi/content/download/6963/43352/file/NT650V%202004-05%20k%C3%A4sikirja.pdf#page=21"
+  },
+  "204": {
+    "p": [
+      [
+        "Rider only",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ],
+      [
+        "With passenger",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.5 mm",
+        "2.0 mm"
+      ]
+    ],
+    "wear": "Replace before the centre tread reaches the minimum depth.",
+    "ref": "ManualsLib pp. 21, 57, 58",
+    "url": "https://www.manualslib.com/manual/581589/Honda-Nt700v.html?page=57#manual"
+  },
+  "205": {
+    "p": [
+      [
+        "Cold",
+        "2.48 bar (36 psi)",
+        "2.62 bar (38 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum under 80 mph (130 km/h)",
+        "2 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum over 80 mph (130 km/h)",
+        "2 mm",
+        "3 mm"
+      ]
+    ],
+    "scope": "Thunderbird",
+    "wear": "Triumph recommends replacing tyres before they reach the minimum depth.",
+    "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Thunderbird_EN.pdf?v=1587544432#page=107",
+    "ref": "PDF pp. 86, 87, 107"
+  },
+  "208": {
+    "p": [
+      [
+        "Cold",
+        "2.48 bar (36 psi)",
+        "2.83 bar (41 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum under 80 mph (130 km/h)",
+        "2 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum over 80 mph (130 km/h)",
+        "2 mm",
+        "3 mm"
+      ]
+    ],
+    "scope": "Rocket III, 150/80 R16 front and 180/70 R16 rear · 2010",
+    "url": "https://www.manualslib.com/manual/1074609/Triumph-2010-Rocket-Iii.html?page=103#manual",
+    "ref": "ManualsLib pp. 103, 81"
+  },
+  "212": {
+    "p": [
+      [
+        "Cold",
+        "2.5 bar (36 psi)",
+        "2.9 bar (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum under 80 mph (130 km/h)",
+        "2 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum over 80 mph (130 km/h)",
+        "2 mm",
+        "3 mm"
+      ]
+    ],
+    "scope": "Scrambler 1200 XC and XE",
+    "wear": "Triumph recommends replacing tyres before they reach the minimum depth.",
+    "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Scrambler_1200_XC_and_Scrambler_1200_XE_Owners_Handbook_English.pdf?v=1587544415#page=169",
+    "ref": "PDF pp. 145, 146, 169"
+  },
+  "214": {
+    "p": [
+      [
+        "One person, ambient temperature",
+        "2.3 bar (230 kPa, 33.36 psi)",
+        "2.5 bar (250 kPa, 36.26 psi)"
+      ],
+      [
+        "Two people, ambient temperature",
+        "2.5 bar (250 kPa, 36.26 psi)",
+        "2.8 bar (280 kPa, 40.61 psi)"
+      ]
+    ],
+    "wear": "The US, Latin American and Asia-Pacific schedules call for a tyre wear check before every ride.",
+    "scope": "Tuono V4 1100 Factory, 2021",
+    "ref": "ManualsLib pp. 11, 21, 32, 33, 34",
+    "url": "https://www.manualslib.com/manual/2864422/Aprilia-Tuono-V4-1100-Factory-2021.html?page=21#manual",
+    "note": "For the 200/55 ZR17 rear size, the manual specifies Pirelli Diablo Supercorsa SP only.",
+    "reason": "No numeric tread limit was verified."
+  },
+  "215": {
+    "p": [
+      [
+        "Cold, solo",
+        "250 kPa (36 psi)",
+        "250 kPa (36 psi)"
+      ],
+      [
+        "Cold, with passenger",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Service limit",
+        "1.6 mm",
+        "2.0 mm"
+      ]
+    ],
+    "scope": "GSX650FK8, combined GSX650F and GSF650 service manual",
+    "url": "https://www.manualslib.com/manual/832713/Suzuki-Gsf650a.html?page=53#manual",
+    "ref": "ManualsLib pp. 53, 36"
+  },
+  "218": {
+    "scope": "2025 Scout Classic, Bobber, Super Scout, Sport Scout and 101 Scout",
+    "p": [
+      [
+        "Cold · both load bands",
+        "36 psi (248 kPa)",
+        "40 psi (276 kPa)"
+      ]
+    ],
+    "t": [
+      [
+        "Replace below",
+        "1.6 mm",
+        "1.6 mm"
+      ]
+    ],
+    "wear": "Measure near the centre of each tyre. The wear bars appear at around 1/16 inch.",
+    "ref": "PDF pp. 144–145",
+    "url": "https://cdn.polarisportal.com/servicemanagement-public/OwnerManuals/IND/9941836r02_web.pdf#page=144"
+  },
+  "222": {
+    "p": [
+      [
+        "Cold • ambient ≤20 °C",
+        "36 psi (248 kPa)",
+        "40 psi (276 kPa)"
+      ]
+    ],
+    "t": [
+      [
+        "Replace immediately at",
+        "1 mm",
+        "1 mm"
+      ]
+    ],
+    "wear": "Replace before the wear bars appear. Replace immediately if they are visible.",
+    "note": "Above 20 °C or after riding, use the temperature adjustments in Table 2. Recheck cold after at least two hours.",
+    "ref": "Checking Tire Pressure and Inspecting Tires, Tables 1–2 and Inspecting Tires",
+    "url": "https://serviceinfo.harley-davidson.com/sip/content/document/view?id=2002619434022838739"
+  },
+  "223": {
+    "p": [
+      [
+        "Cold",
+        "250 kPa (36 psi)",
+        "280 kPa (41 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.5 mm",
+        "2.0 mm"
+      ]
+    ],
+    "wear": "Replace before the centre tread reaches the minimum depth.",
+    "ref": "ManualsLib pp. 52, 53",
+    "url": "https://www.manualslib.com/manual/1332055/Honda-Xl1000v-Varadero.html?page=52#manual"
+  },
+  "225": {
+    "p": [
+      [
+        "Cold",
+        "2.1 bar (30 psi)",
+        "2.5 bar (36 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum under 80 mph (130 km/h)",
+        "2 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum over 80 mph (130 km/h)",
+        "2 mm",
+        "3 mm"
+      ]
+    ],
+    "scope": "Street Scrambler 900 cc",
+    "wear": "Triumph recommends replacing tyres before they reach the minimum depth.",
+    "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Modern_Classics_Owners_Handbook_English.pdf?v=1587544424#page=175",
+    "ref": "PDF pp. 136, 175"
+  },
+  "226": {
+    "p": [
+      [
+        "Rider only",
+        "200 kPa (29 psi)",
+        "200 kPa (29 psi)"
+      ],
+      [
+        "With passenger",
+        "200 kPa (29 psi)",
+        "250 kPa (36 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.5 mm",
+        "2.0 mm"
+      ]
+    ],
+    "wear": "Replace before the centre tread reaches the minimum depth.",
+    "ref": "ManualsLib pp. 42, 43",
+    "url": "https://www.manualslib.com/manual/610177/Honda-Vt750c.html?page=42#manual"
+  },
+  "234": {
+    "p": [
+      [
+        "Cold",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.5 mm",
+        "2.0 mm"
+      ]
+    ],
+    "ref": "ManualsLib pp. 58, 59, 129",
+    "url": "https://www.manualslib.com/manual/3640280/Honda-Cbr650f-2018.html?page=129#manual",
+    "scope": "US and Canadian edition · 2018",
+    "wear": "Replace the tyre immediately if a tread wear indicator becomes visible."
+  },
+  "235": {
+    "p": [
+      [
+        "Cold",
+        "2.50 bar (36 psi)",
+        "2.90 bar (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum under 80 mph (130 km/h)",
+        "2 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum over 80 mph (130 km/h)",
+        "2 mm",
+        "3 mm"
+      ]
+    ],
+    "wear": "Triumph recommends replacing tyres before they reach the minimum depth.",
+    "url": "https://www.manualslib.com/manual/538481/Triumph-Daytona-955i.html?page=111#manual",
+    "ref": "ManualsLib pp. 111, 87"
+  },
+  "236": {
+    "p": [
+      [
+        "Cold",
+        "2.28 bar (33 psi)",
+        "2.48 bar (36 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum under 80 mph (130 km/h)",
+        "2 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum over 80 mph (130 km/h)",
+        "2 mm",
+        "3 mm"
+      ]
+    ],
+    "scope": "Tiger Sport 660 cc only",
+    "wear": "Triumph recommends replacing tyres before they reach the minimum depth.",
+    "url": "https://korlas.com.tr/wp-content/uploads/2025/04/Trident-Tiger-Sport-Tiger-Sport-800-Daytona-660-ENG.pdf#page=252",
+    "ref": "PDF pp. 195, 196, 252"
+  },
+  "237": {
+    "p": [
+      [
+        "Cold • rider only",
+        "30 psi (206 kPa)",
+        "36 psi (248 kPa)"
+      ],
+      [
+        "Cold • with passenger",
+        "30 psi (206 kPa)",
+        "40 psi (275 kPa)"
+      ]
+    ],
+    "t": [
+      [
+        "Replace immediately at",
+        "1 mm",
+        "1 mm"
+      ]
+    ],
+    "wear": "Replace before the wear bars appear. Replace immediately if they are visible.",
+    "ref": "Specifications, Tire Pressures and Tire Replacement",
+    "scope": "2009 Dyna excluding FXDF",
+    "url": "https://serviceinfo.harley-davidson.com/sip/content/document/view?groupId=2518&id=2190537138068913871&viewLatest=true"
+  },
+  "238": {
+    "ref": "ManualsLib p. 82",
+    "p": [
+      [
+        "Cold, 0–90 kg",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ],
+      [
+        "Cold, 90–221 kg",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.0 mm",
+        "1.0 mm"
+      ]
+    ],
+    "wear": "Replace the tyre immediately if a wear indicator shows.",
+    "scope": "US edition, XSR900N and XSR900NC · 2022",
+    "note": "Load includes rider, passenger, luggage and accessories.",
+    "url": "https://www.manualslib.com/manual/3271619/Yamaha-Xsr900-2022.html?page=82#manual"
+  },
+  "242": {
+    "p": [
+      [
+        "Cold",
+        "250 kPa (36 psi)",
+        "290 kPa (41 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum • under 130 km/h",
+        "1 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum • over 130 km/h",
+        "1 mm",
+        "3 mm"
+      ]
+    ],
+    "url": "https://pws.ktivs.net/dispeBook?file=99987-1082&lang_code=EN",
+    "ref": "Printed pp. 125–126 • Wheels"
+  },
+  "243": {
+    "p": [
+      [
+        "Solo, cold",
+        "2.3 bar (33 psi)",
+        "2.6 bar (38 psi)"
+      ],
+      [
+        "Passenger or full payload, cold",
+        "2.3 bar (33 psi)",
+        "2.6 bar (38 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "2 mm (0.08 in)",
+        "2 mm (0.08 in)"
+      ]
+    ],
+    "ref": "ManualsLib pp. 88, 89",
+    "url": "https://www.manualslib.com/manual/4119536/Ktm-790-Duke-2024.html?page=89#manual"
+  },
+  "244": {
+    "ref": "ManualsLib p. 65",
+    "p": [
+      [
+        "Cold, 1 person",
+        "225 kPa (33 psi)",
+        "250 kPa (36 psi)"
+      ],
+      [
+        "Cold, 2 people",
+        "225 kPa (33 psi)",
+        "250 kPa (36 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.0 mm",
+        "1.0 mm"
+      ]
+    ],
+    "wear": "Replace the tyre immediately if a wear indicator shows.",
+    "scope": "MTM690 · 2022",
+    "url": "https://www.manualslib.com/manual/3925252/Yamaha-Xsr700-2022.html?page=65#manual"
+  },
+  "247": {
+    "p": [
+      [
+        "Cold",
+        "42.1 psi (2.9 bar)",
+        "42.1 psi (2.9 bar)"
+      ]
+    ],
+    "wear": "Check the main tread grooves. A tyre is worn out when its tread is level with the wear indicators.",
+    "scope": "K 1600 GT, US model",
+    "ref": "ManualsLib pp. 132, 195",
+    "url": "https://www.manualslib.com/manual/1159788/Bmw-K-1600-Gt.html?page=195#manual",
+    "reason": "No numeric tread limit was verified."
+  },
+  "249": {
+    "p": [
+      [
+        "Road, solo, cold",
+        "2.3 bar (33.36 psi)",
+        "2.1 bar (30.46 psi)"
+      ],
+      [
+        "Road, passenger and bags, cold",
+        "2.5 bar (36.26 psi)",
+        "2.9 bar (42.06 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum at most worn point",
+        "2 mm (0.08 in)",
+        "2 mm (0.08 in)"
+      ]
+    ],
+    "ref": "ManualsLib pp. 307, 332",
+    "url": "https://www.manualslib.com/manual/3722998/Ducati-Panigale-V4-2024.html?page=332#manual",
+    "note": "The manual specifies an increase of 0.2–0.3 bar on bumpy roads to protect the front rim."
+  },
+  "252": {
+    "p": [
+      [
+        "Cold",
+        "2.34 bar (34 psi)",
+        "2.90 bar (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum under 80 mph (130 km/h)",
+        "2 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum over 80 mph (130 km/h)",
+        "2 mm",
+        "3 mm"
+      ]
+    ],
+    "scope": "Tiger Sport 1050 cc",
+    "wear": "Triumph recommends replacing tyres before they reach the minimum depth.",
+    "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Tiger-Sport_EN_01.pdf?v=1587544428#page=140",
+    "ref": "PDF pp. 115, 140"
+  },
+  "254": {
+    "p": [
+      [
+        "Rider only",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ],
+      [
+        "With passenger",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.5 mm",
+        "2.0 mm"
+      ]
+    ],
+    "ref": "ManualsLib pp. 15, 128, 186",
+    "url": "https://www.manualslib.com/manual/3456222/Honda-Cbr600r3-2024.html?page=186#manual",
+    "scope": "CBR600R3 · 2024",
+    "wear": "Replace the tyre immediately if a tread wear indicator becomes visible."
+  },
+  "256": {
+    "p": [
+      [
+        "Cold • rider only",
+        "36 psi (248 kPa)",
+        "36 psi (248 kPa)"
+      ],
+      [
+        "Cold • with passenger",
+        "36 psi (248 kPa)",
+        "40 psi (276 kPa)"
+      ]
+    ],
+    "t": [
+      [
+        "Replace immediately at",
+        "1 mm",
+        "1 mm"
+      ]
+    ],
+    "wear": "Replace before the wear bars appear. Replace immediately if they are visible.",
+    "ref": "Specifications, Tire Pressures and Tire Replacement",
+    "url": "https://serviceinfo.harley-davidson.com/sip/content/document/view?id=1952428324334697901"
+  },
+  "257": {
+    "p": [
+      [
+        "Cold",
+        "2.5 kg/cm²",
+        "2.9 kg/cm²"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum up to 80 mph (130 km/h)",
+        "2.0 mm",
+        "2.0 mm"
+      ],
+      [
+        "Minimum over 80 mph (130 km/h)",
+        "2.0 mm",
+        "3.0 mm"
+      ]
+    ],
+    "scope": "Tiger 955 cc, service manual 3857017 issue 1",
+    "url": "https://www.moto4.ru/downloads/Triumph_Tiger_955i_Service_Repair_Manual_MANUA.pdf#page=24",
+    "ref": "PDF p. 24"
+  },
+  "259": {
+    "p": [
+      [
+        "Cold • up to 97.5 kg load",
+        "280 kPa (40 psi)",
+        "200 kPa (28 psi)"
+      ],
+      [
+        "Cold • 97.5–180 kg load",
+        "280 kPa (40 psi)",
+        "225 kPa (32 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum • under 130 km/h",
+        "1 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum • over 130 km/h",
+        "1 mm",
+        "3 mm"
+      ]
+    ],
+    "ref": "Printed pp. 117–120 • Wheels",
+    "scope": "Vulcan 900 Custom, VN900F • US 2024",
+    "url": "https://pws.ktivs.net/dispeBook?file=99803-0413&lang_code=EN",
+    "note": "Load includes rider, passenger, baggage and accessories."
+  },
+  "268": {
+    "p": [
+      [
+        "Cold, solo",
+        "2.27 bar (33 psi)",
+        "2.27 bar (33 psi)"
+      ],
+      [
+        "Cold, fully laden",
+        "2.62 bar (38 psi)",
+        "2.62 bar (38 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum under 80 mph (130 km/h)",
+        "2 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum over 80 mph (130 km/h)",
+        "2 mm",
+        "3 mm"
+      ]
+    ],
+    "scope": "865 cc Thruxton in the Bonneville family handbook",
+    "wear": "Triumph recommends replacing tyres before they reach the minimum depth.",
+    "note": "Use only the 865 cc Thruxton specifications in this multi-model handbook.",
+    "url": "https://www.manualslib.com/manual/538499/Triumph-Bonneville.html?page=108#manual",
+    "ref": "ManualsLib pp. 108, 104, 85"
+  },
+  "271": {
+    "p": [
+      [
+        "Cold",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.5 mm",
+        "2.0 mm"
+      ]
+    ],
+    "ref": "ManualsLib pp. 60, 61, 131",
+    "url": "https://www.manualslib.com/manual/3321527/Honda-Cb650f-2018.html?page=131#manual",
+    "scope": "US and Canadian edition · 2018",
+    "wear": "Replace the tyre immediately if a tread wear indicator becomes visible."
+  },
+  "274": {
+    "p": [
+      [
+        "Solo, cold",
+        "2.2 bar (31.3 psi)",
+        "2.5 bar (35.5 psi)"
+      ],
+      [
+        "Two-up, cold",
+        "2.5 bar (35.5 psi)",
+        "2.7 bar (38.4 psi)"
+      ],
+      [
+        "Passenger and luggage, cold",
+        "2.5 bar (35.5 psi)",
+        "2.9 bar (41.2 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Recommended minimum at centre",
+        "2 mm (0.08 in)",
+        "3 mm (0.12 in)"
+      ]
+    ],
+    "ref": "ManualsLib pp. 40, 41",
+    "url": "https://www.manualslib.com/manual/2539006/Bmw-R-1150-Rt-2003.html?page=41#manual"
+  },
+  "275": {
+    "p": [
+      [
+        "Rider only",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ],
+      [
+        "With passenger",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.5 mm",
+        "2.0 mm"
+      ]
+    ],
+    "wear": "Replace the tyre immediately if a tread wear indicator becomes visible.",
+    "ref": "PDF pp. 15, 117, 185",
+    "url": "https://2rom-prd-data.hondamotopub.com/om/HMEE/CB750A/2025/CB750_OM_32MLB610_eng_WEB.pdf#page=185"
+  },
+  "276": {
+    "p": [
+      [
+        "Cold",
+        "2.5 bar (36 psi)",
+        "2.5 bar (36 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum under 80 mph (130 km/h)",
+        "2 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum over 80 mph (130 km/h)",
+        "2 mm",
+        "3 mm"
+      ]
+    ],
+    "scope": "Thruxton RS 1200 cc",
+    "wear": "Triumph recommends replacing tyres before they reach the minimum depth.",
+    "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Modern_Classics_Owners_Handbook_English.pdf?v=1587544424#page=187",
+    "ref": "PDF pp. 136, 187"
+  },
+  "277": {
+    "p": [
+      [
+        "Cold",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.5 mm",
+        "2.0 mm"
+      ]
+    ],
+    "ref": "ManualsLib pp. 57, 58, 136",
+    "url": "https://www.manualslib.com/manual/1265461/Honda-Vfr1200f.html?page=136#manual",
+    "scope": "US and Canadian edition",
+    "wear": "Replace the tyre immediately if a tread wear indicator becomes visible."
+  },
+  "278": {
+    "ref": "ManualsLib p. 77",
+    "p": [
+      [
+        "Cold, 0–90 kg",
+        "225 kPa (33 psi)",
+        "250 kPa (36 psi)"
+      ],
+      [
+        "Cold, 90–195 kg",
+        "225 kPa (33 psi)",
+        "280 kPa (41 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.0 mm",
+        "1.0 mm"
+      ]
+    ],
+    "wear": "Replace the tyre immediately if a wear indicator shows.",
+    "scope": "TMAX 530 (XP500G) · 2015",
+    "note": "Load includes rider, passenger, luggage and accessories.",
+    "url": "https://www.manualslib.com/manual/4050109/Yamaha-Xp500-2015.html?page=77#manual"
+  },
+  "279": {
+    "p": [
+      [
+        "Cold",
+        "36.3 psi (2.5 bar)",
+        "42.1 psi (2.9 bar)"
+      ]
+    ],
+    "wear": "Check the main tread grooves. A tyre is worn out when its tread is level with the wear indicators.",
+    "scope": "K 1300 S · US, May 2009 edition",
+    "ref": "PDF pp. 109–110, 147",
+    "url": "https://manuals.bmw-motorrad.com/manuals/BA-Extern/IN/BA-INTERNET-COM/PDF/K_0509_RM_0509_K1300S_07.pdf#page=147",
+    "reason": "No numeric tread limit was verified."
+  },
+  "281": {
+    "p": [
+      [
+        "Cold",
+        "2.5 bar",
+        "2.9 bar"
+      ]
+    ],
+    "wear": "Check the main tread grooves. A tyre is worn out when its tread is level with the wear indicators.",
+    "ref": "ManualsLib p. 169",
+    "url": "https://www.manualslib.com/manual/1779515/Bmw-F-900-Xr.html?page=169#manual",
+    "reason": "No numeric tread limit was verified."
+  },
+  "287": {
+    "p": [
+      [
+        "Cold, solo or with passenger",
+        "200 kPa (29 psi)",
+        "250 kPa (36 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Replace below",
+        "1.6 mm",
+        "2.0 mm"
+      ]
+    ],
+    "wear": "The tread depth limits are reached before the wear bars touch the road.",
+    "url": "https://www.manualslib.com/manual/1048817/Suzuki-2004-Vl800.html?page=68#manual",
+    "ref": "ManualsLib pp. 68, 69"
+  },
+  "289": {
+    "p": [
+      [
+        "Cold",
+        "2.9 bar (42 psi)",
+        "2.9 bar (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum under 80 mph (130 km/h)",
+        "2 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum over 80 mph (130 km/h)",
+        "2 mm",
+        "3 mm"
+      ]
+    ],
+    "scope": "Rocket 3 R and GT",
+    "wear": "Triumph recommends replacing tyres before they reach the minimum depth.",
+    "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Rocket_3_R_and_Rocket_3_GT_Owners_Handbook_English.pdf?v=1587544430#page=169",
+    "ref": "PDF pp. 144, 169"
+  },
+  "290": {
+    "p": [
+      [
+        "Cold, solo or with passenger",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Replace below",
+        "1.6 mm",
+        "2.0 mm"
+      ]
+    ],
+    "wear": "The wear limit is reached when the wear bars contact the road.",
+    "url": "https://www.manualslib.com/manual/1058960/Suzuki-Gsx1250fa.html?page=99#manual",
+    "ref": "ManualsLib pp. 99, 100"
+  },
+  "291": {
+    "p": [
+      [
+        "Cold, solo or with passenger",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Replace below",
+        "1.6 mm",
+        "2.0 mm"
+      ]
+    ],
+    "scope": "GSR750/A, manual 99011-08J64-01A (June 2014)",
+    "wear": "The tread depth limits are reached before the wear bars touch the road.",
+    "url": "https://ownersmanual.eu/downloads/send/784-suzuki-gsr750-2011-2016/2328-suzuki-gsr750-owners-manual-en#page=91",
+    "ref": "PDF p. 91"
+  },
+  "293": {
+    "p": [
+      [
+        "Cold",
+        "36 psi (2.5 bar)",
+        "42 psi (2.9 bar)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum under 80 mph (130 km/h)",
+        "2 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum over 80 mph (130 km/h)",
+        "2 mm",
+        "3 mm"
+      ]
+    ],
+    "wear": "Triumph recommends replacing tyres before they reach the minimum depth.",
+    "url": "https://www.manualslib.com/manual/1058609/Triumph-Sprint-St.html?page=124#manual",
+    "ref": "ManualsLib pp. 124, 100"
+  },
+  "295": {
+    "ref": "ManualsLib p. 58",
+    "p": [
+      [
+        "Cold, 0–90 kg",
+        "225 kPa (33 psi)",
+        "250 kPa (36 psi)"
+      ],
+      [
+        "Cold, 90–203 kg",
+        "225 kPa (33 psi)",
+        "290 kPa (42 psi)"
+      ],
+      [
+        "Cold, high speed",
+        "225 kPa (33 psi)",
+        "250 kPa (36 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.6 mm",
+        "1.6 mm"
+      ]
+    ],
+    "wear": "Replace the tyre as soon as the centre tread reaches the specified minimum.",
+    "scope": "TDM900, July 2003 edition",
+    "note": "Load includes rider, passenger, luggage and accessories.",
+    "url": "https://www.manualslib.com/manual/1161590/Yamaha-Tdm900.html?page=58#manual"
+  },
+  "297": {
+    "p": [
+      [
+        "Rider only",
+        "250 kPa",
+        "290 kPa"
+      ],
+      [
+        "With passenger",
+        "250 kPa",
+        "290 kPa"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.5 mm",
+        "2.0 mm"
+      ]
+    ],
+    "wear": "Replace the tyre immediately if a tread wear indicator becomes visible.",
+    "scope": "NC750SA / NC750SD, Honda España, manual 45MKA6000",
+    "ref": "PDF pp. 12, 85, 157",
+    "url": "https://motos.honda.es/wp-content/uploads/manuales/NC750S.pdf#page=157"
+  },
+  "298": {
+    "p": [
+      [
+        "Rider only",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ],
+      [
+        "With passenger",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.5 mm",
+        "2.0 mm"
+      ]
+    ],
+    "ref": "ManualsLib pp. 17, 252, 340",
+    "url": "https://www.manualslib.com/manual/3943873/Honda-Nt1100-2025.html?page=340#manual",
+    "wear": "Replace the tyre immediately if a tread wear indicator becomes visible."
+  },
+  "300": {
+    "p": [
+      [
+        "Cold • rider only",
+        "30 psi (206 kPa)",
+        "36 psi (248 kPa)"
+      ],
+      [
+        "Cold • with passenger",
+        "30 psi (206 kPa)",
+        "40 psi (275 kPa)"
+      ]
+    ],
+    "t": [
+      [
+        "Replace immediately at",
+        "1 mm",
+        "1 mm"
+      ]
+    ],
+    "wear": "Replace before the wear bars appear. Replace immediately if they are visible.",
+    "ref": "Specifications, Tire Pressures and Tire Replacement",
+    "scope": "2009 Dyna excluding FXDF",
+    "url": "https://serviceinfo.harley-davidson.com/sip/content/document/view?groupId=2518&id=2190537138068913871&viewLatest=true"
+  },
+  "304": {
+    "p": [
+      [
+        "Solo, cold",
+        "36.3 psi (2.5 bar)",
+        "42.1 psi (2.9 bar)"
+      ],
+      [
+        "Passenger and luggage, cold",
+        "36.3 psi (2.5 bar)",
+        "42.1 psi (2.9 bar)"
+      ],
+      [
+        "Sporting use",
+        "36.3 psi (2.5 bar)",
+        "42.1 psi (2.9 bar)"
+      ]
+    ],
+    "wear": "Check the main tread grooves. A tyre is worn out when its tread is level with the wear indicators.",
+    "scope": "R 1250 RS, US model",
+    "ref": "ManualsLib pp. 167, 220",
+    "url": "https://www.manualslib.com/manual/1623923/Bmw-R-1250rs.html?page=220#manual",
+    "reason": "No numeric tread limit was verified."
+  },
+  "305": {
+    "p": [
+      [
+        "Solo, cold",
+        "2.50 bar (36.26 psi)",
+        "2.50 bar (36.26 psi)"
+      ],
+      [
+        "Passenger and/or luggage, cold",
+        "2.6 bar (37.70 psi)",
+        "2.9 bar (42.06 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum at most worn point",
+        "2 mm (0.08 in)",
+        "2 mm (0.08 in)"
+      ]
+    ],
+    "scope": "Diavel ABS and Diavel Carbon ABS, manual 913.7.353.1A · 2014",
+    "ref": "ManualsLib pp. 219, 220, 252, 253",
+    "url": "https://www.manualslib.com/manual/1861627/Ducati-Diavel-2014.html?page=219#manual",
+    "note": "ManualsLib labels this edition 2014. The manual specifies an increase of 0.2–0.3 bar on bumpy roads to protect the front rim."
+  },
+  "307": {
+    "p": [
+      [
+        "Rider only",
+        "200 kPa (29 psi)",
+        "200 kPa (29 psi)"
+      ],
+      [
+        "With passenger",
+        "200 kPa (29 psi)",
+        "225 kPa (32 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.5 mm",
+        "2.0 mm"
+      ]
+    ],
+    "wear": "Replace before the centre tread reaches the minimum depth.",
+    "ref": "ManualsLib pp. 41, 42",
+    "url": "https://www.manualslib.com/manual/1840827/Honda-Xl650v.html?page=41#manual"
+  },
+  "308": {
+    "p": [
+      [
+        "Cold",
+        "2.5 bar",
+        "2.9 bar"
+      ]
+    ],
+    "wear": "Check the main tread grooves. A tyre is worn out when its tread is level with the wear indicators.",
+    "ref": "ManualsLib p. 130",
+    "url": "https://www.manualslib.com/manual/3173723/Bmw-R-1200-Rs-2016.html?page=130#manual",
+    "reason": "No numeric tread limit was verified."
+  },
+  "312": {
+    "ref": "ManualsLib pp. 51, 52",
+    "p": [
+      [
+        "Cold, 0–90 kg",
+        "225 kPa (33 psi)",
+        "225 kPa (33 psi)"
+      ],
+      [
+        "Cold, 90–198 kg",
+        "225 kPa (33 psi)",
+        "250 kPa (36 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.6 mm",
+        "1.6 mm"
+      ]
+    ],
+    "wear": "Replace the tyre as soon as the centre tread reaches the specified minimum.",
+    "scope": "XVS650A, August 2003 edition",
+    "note": "Load includes rider, passenger, luggage and accessories.",
+    "url": "https://www.manualslib.com/manual/612296/Yamaha-Xvs650a.html?page=51#manual"
+  },
+  "320": {
+    "p": [
+      [
+        "Cold, solo or with passenger",
+        "225 kPa (33 psi)",
+        "280 kPa (41 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Replace below",
+        "1.6 mm",
+        "2.0 mm"
+      ]
+    ],
+    "wear": "The tread depth limits are reached before the wear bars touch the road.",
+    "url": "https://www.manualslib.com/manual/3752358/Suzuki-Burgman-650-2008.html?page=84#manual",
+    "ref": "ManualsLib p. 84"
+  },
+  "321": {
+    "p": [
+      [
+        "Cold",
+        "36.3 psi (2.5 bar)",
+        "42.1 psi (2.9 bar)"
+      ]
+    ],
+    "wear": "Check the main tread grooves. A tyre is worn out when its tread is level with the wear indicators.",
+    "scope": "R 1200 R, US model · 2015",
+    "ref": "ManualsLib pp. 122, 173",
+    "url": "https://www.manualslib.com/manual/1345679/Bmw-R-1200r-2015.html?page=173#manual",
+    "reason": "No numeric tread limit was verified."
+  },
+  "322": {
+    "p": [
+      [
+        "Cold",
+        "36.3 psi (2.5 bar)",
+        "42.1 psi (2.9 bar)"
+      ]
+    ],
+    "wear": "Check the main tread grooves. A tyre is worn out when its tread is level with the wear indicators.",
+    "scope": "F 800 GT, US model · 2015",
+    "ref": "ManualsLib pp. 98, 139",
+    "url": "https://www.manualslib.com/manual/2129244/Bmw-F-800-Gt-2015.html?page=139#manual",
+    "reason": "No numeric tread limit was verified."
+  },
+  "324": {
+    "p": [
+      [
+        "Cold",
+        "225 kPa (33 psi)",
+        "225 kPa (33 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.5 mm",
+        "2.0 mm"
+      ]
+    ],
+    "ref": "ManualsLib pp. 102, 103, 169",
+    "url": "https://www.manualslib.com/manual/3882301/Honda-Cmx1100a-2021.html?page=169#manual",
+    "scope": "US and Canadian edition · 2021",
+    "wear": "Replace the tyre immediately if a tread wear indicator becomes visible."
+  },
+  "330": {
+    "p": [
+      [
+        "Solo, cold",
+        "2.5 bar",
+        "2.8 bar"
+      ],
+      [
+        "Passenger and/or luggage, cold",
+        "2.5 bar",
+        "2.8 bar"
+      ]
+    ],
+    "wear": "Check the main tread grooves. A tyre is worn out when its tread is level with the wear indicators.",
+    "ref": "ManualsLib pp. 95, 131",
+    "url": "https://www.manualslib.com/manual/2123015/Bmw-F-800-St-2007.html?page=131#manual",
+    "reason": "No numeric tread limit was verified."
+  },
+  "331": {
+    "p": [
+      [
+        "Rider only",
+        "225 kPa (33 psi)",
+        "250 kPa (36 psi)"
+      ],
+      [
+        "With passenger",
+        "225 kPa (33 psi)",
+        "280 kPa (41 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "3.0 mm",
+        "3.0 mm"
+      ]
+    ],
+    "ref": "ManualsLib pp. 14, 122, 180",
+    "url": "https://www.manualslib.com/manual/3610167/Honda-Xl750-2023.html?page=180#manual",
+    "wear": "Replace the tyre immediately if a tread wear indicator becomes visible."
+  },
+  "335": {
+    "p": [
+      [
+        "Solo, cold",
+        "2.0 bar (29 psi)",
+        "2.0 bar (29 psi)"
+      ],
+      [
+        "Passenger or full payload, cold",
+        "2.0 bar (29 psi)",
+        "2.2 bar (32 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "2 mm (0.08 in)",
+        "2 mm (0.08 in)"
+      ]
+    ],
+    "scope": "690 SMC, 2008, EU and AUS/UK",
+    "ref": "ManualsLib pp. 103, 104",
+    "url": "https://www.manualslib.com/manual/757157/Ktm-690-Smc-Eu.html?page=104#manual"
+  },
+  "337": {
+    "p": [
+      [
+        "Cold, solo or with passenger",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Replace below",
+        "1.6 mm",
+        "2.0 mm"
+      ]
+    ],
+    "scope": "Brazilian handbook",
+    "wear": "The wear limit is reached when the wear bars contact the road.",
+    "note": "Measure the groove nearest the centre of the tyre.",
+    "url": "https://assets.suzukimotos.com.br/storage/manual-proprietario/MANUAL-DO-PROPRIETARIO-SUZUKI-GSX-S750-v1.pdf#page=31",
+    "ref": "PDF p. 31"
+  },
+  "339": {
+    "p": [
+      [
+        "Cold • ambient ≤20 °C",
+        "36 psi (248 kPa)",
+        "40 psi (276 kPa)"
+      ]
+    ],
+    "t": [
+      [
+        "Replace immediately at",
+        "1 mm",
+        "1 mm"
+      ]
+    ],
+    "wear": "Replace before the wear bars appear. Replace immediately if they are visible.",
+    "note": "Above 20 °C or after riding, use the temperature adjustments in Table 2. Recheck cold after at least two hours.",
+    "ref": "Checking Tire Pressure and Inspecting Tires, Tables 1–2 and Inspecting Tires",
+    "url": "https://serviceinfo.harley-davidson.com/sip/content/document/view?id=2002619434022838739"
+  },
+  "341": {
+    "p": [
+      [
+        "One person, room temperature",
+        "33.36 psi (230 kPa, 2.3 bar)",
+        "36.26 psi (250 kPa, 2.5 bar)"
+      ],
+      [
+        "Two people, room temperature",
+        "36.26 psi (250 kPa, 2.5 bar)",
+        "40.61 psi (280 kPa, 2.8 bar)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "0.079 in (2 mm)",
+        "0.079 in (2 mm)"
+      ],
+      [
+        "US minimum in manual",
+        "0.118 in (3 mm)",
+        "0.118 in (3 mm)"
+      ]
+    ],
+    "scope": "RSV4 Factory, English/French edition",
+    "ref": "ManualsLib pp. 167, 169, 220, 221",
+    "url": "https://www.manualslib.com/manual/802869/Aprilia-Rsv4-Factory.html?page=221#manual"
+  },
+  "342": {
+    "p": [
+      [
+        "Cold",
+        "290 kPa (42 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum • under 130 km/h",
+        "1 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum • over 130 km/h",
+        "1 mm",
+        "3 mm"
+      ]
+    ],
+    "url": "https://pws.ktivs.net/dispeBook?file=99987-1515&lang_code=EN",
+    "ref": "Printed pp. 200–201 • Wheels",
+    "scope": "Concours 14 and 14 ABS • US 2008, handbook 99987-1515"
+  },
+  "343": {
+    "p": [
+      [
+        "Cold",
+        "2.5 bar",
+        "2.9 bar"
+      ]
+    ],
+    "wear": "Check the main tread grooves. A tyre is worn out when its tread is level with the wear indicators.",
+    "ref": "ManualsLib p. 169",
+    "url": "https://www.manualslib.com/manual/3438690/Bmw-F-900-R-2019.html?page=169#manual",
+    "reason": "No numeric tread limit was verified."
+  },
+  "344": {
+    "p": [
+      [
+        "Rider only",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ],
+      [
+        "With passenger",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.5 mm",
+        "2.0 mm"
+      ]
+    ],
+    "ref": "ManualsLib pp. 12, 62, 129",
+    "url": "https://www.manualslib.com/manual/3051222/Honda-Vfr1200x-2012.html?page=129#manual",
+    "wear": "Replace the tyre immediately if a tread wear indicator becomes visible."
+  },
+  "345": {
+    "p": [
+      [
+        "Cold",
+        "250 kPa",
+        "290 kPa"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.5 mm",
+        "2.0 mm"
+      ]
+    ],
+    "wear": "Replace before the centre tread reaches the minimum depth.",
+    "scope": "CB900F, Honda España, 2006, manual 35MCZ640",
+    "url": "https://motos.honda.es/wp-content/uploads/manuales/CB900F-02-0835MCZ640.pdf#page=49",
+    "ref": "PDF pp. 49, 50"
+  },
+  "346": {
+    "ref": "ManualsLib pp. 55, 56",
+    "p": [
+      [
+        "Cold, 0–90 kg",
+        "210 kPa (30 psi)",
+        "210 kPa (30 psi)"
+      ],
+      [
+        "Cold, 90–186 kg",
+        "220 kPa (32 psi)",
+        "230 kPa (33 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.0 mm",
+        "1.0 mm"
+      ]
+    ],
+    "wear": "Replace the tyre immediately if a wear indicator shows.",
+    "scope": "XT660X only, January 2004 edition",
+    "note": "Load includes rider, passenger, luggage and accessories.",
+    "url": "https://www.manualslib.com/manual/2737194/Yamaha-Xt660xs.html?page=55#manual"
+  },
+  "350": {
+    "p": [
+      [
+        "Solo, cold",
+        "2.2 bar",
+        "2.5 bar"
+      ],
+      [
+        "Passenger and/or luggage, cold",
+        "2.5 bar",
+        "2.9 bar"
+      ]
+    ],
+    "wear": "Check the main tread grooves. A tyre is worn out when its tread is level with the wear indicators.",
+    "scope": "F 850 GS Adventure",
+    "ref": "ManualsLib pp. 211, 265",
+    "url": "https://www.manualslib.com/manual/3253634/Bmw-F-850-Gs-Adventure.html?page=265#manual",
+    "reason": "No numeric tread limit was verified."
+  },
+  "351": {
+    "p": [
+      [
+        "Solo, passenger or full payload, cold",
+        "2.5 bar (36 psi)",
+        "2.9 bar (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "2 mm (0.08 in)",
+        "2 mm (0.08 in)"
+      ]
+    ],
+    "ref": "ManualsLib p. 120",
+    "url": "https://www.manualslib.com/manual/4119543/Ktm-1290-Super-Duke-Gt-2024.html?page=120#manual"
+  },
+  "352": {
+    "p": [
+      [
+        "Rider only",
+        "200 kPa (29 psi)",
+        "225 kPa (33 psi)"
+      ],
+      [
+        "With passenger",
+        "200 kPa (29 psi)",
+        "250 kPa (36 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.5 mm",
+        "2.0 mm"
+      ]
+    ],
+    "wear": "Replace before the centre tread reaches the minimum depth.",
+    "ref": "ManualsLib pp. 53, 54",
+    "url": "https://www.manualslib.com/manual/1005975/Honda-Fjs600-A-Silver-Wing.html?page=53#manual"
+  },
+  "353": {
+    "p": [
+      [
+        "Original equipment, cold",
+        "250 kPa (36 psi)",
+        "280 kPa (41 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "0.12 in (3 mm)",
+        "0.12 in (3 mm)"
+      ]
+    ],
+    "scope": "Tuono 1000, 2006 US model",
+    "ref": "ManualsLib pp. 7, 62, 63, 139",
+    "url": "https://www.manualslib.com/manual/363738/Aprilia-Tuono-1000-2006.html?page=139#manual",
+    "note": "The original equipment sizes on page 139 are 120/70 ZR17 front and 190/50 ZR17 rear."
+  },
+  "359": {
+    "p": [
+      [
+        "Rider only",
+        "250 kPa (36 psi)",
+        "280 kPa (41 psi)"
+      ],
+      [
+        "With passenger",
+        "250 kPa (36 psi)",
+        "280 kPa (41 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.5 mm",
+        "2.0 mm"
+      ]
+    ],
+    "ref": "ManualsLib pp. 12, 84, 162",
+    "url": "https://www.manualslib.com/manual/1307967/Honda-X-Adv-750.html?page=162#manual",
+    "wear": "Replace the tyre immediately if a tread wear indicator becomes visible."
+  },
+  "360": {
+    "p": [
+      [
+        "Cold",
+        "36 psi (2.5 bar)",
+        "42 psi (2.9 bar)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum under 80 mph (130 km/h)",
+        "2 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum over 80 mph (130 km/h)",
+        "2 mm",
+        "3 mm"
+      ]
+    ],
+    "scope": "Sprint GT 1050 cc",
+    "wear": "Triumph recommends replacing tyres before they reach the minimum depth.",
+    "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Sprint_GT_EN.pdf?v=1587544425#page=120",
+    "ref": "PDF pp. 96, 120"
+  },
+  "361": {
+    "p": [
+      [
+        "Rider only",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ],
+      [
+        "With passenger",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.5 mm",
+        "2.0 mm"
+      ]
+    ],
+    "ref": "ManualsLib pp. 12, 68, 134",
+    "url": "https://www.manualslib.com/manual/1101165/Honda-Vfr800x.html?page=134#manual",
+    "wear": "Replace the tyre immediately if a tread wear indicator becomes visible."
+  },
+  "364": {
+    "p": [
+      [
+        "Solo",
+        "32 psi",
+        "36 psi"
+      ],
+      [
+        "With passenger",
+        "32 psi",
+        "39 psi"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1 mm",
+        "2 mm"
+      ]
+    ],
+    "url": "https://www.royalenfield.com/content/dam/royal-enfield/united-kingdom/support/owners-manual/pdf/new/royal-enfield-continental-gt-650-owners-manual-english.pdf#page=62",
+    "ref": "PDF p. 62"
+  },
+  "367": {
+    "ref": "ManualsLib pp. 77, 51",
+    "p": [
+      [
+        "Cold, 0–90 kg",
+        "225 kPa (33 psi)",
+        "250 kPa (36 psi)"
+      ],
+      [
+        "Cold, 90–210 kg",
+        "225 kPa (33 psi)",
+        "250 kPa (36 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.6 mm",
+        "1.6 mm"
+      ]
+    ],
+    "wear": "Replace the tyre as soon as the centre tread reaches the specified minimum.",
+    "scope": "XVS950A, September 2008 edition",
+    "note": "Load includes rider, passenger, luggage and accessories.",
+    "url": "https://www.manualslib.com/manual/1353431/Yamaha-Xvs950a-Midnight-Star.html?page=77#manual"
+  },
+  "368": {
+    "p": [
+      [
+        "Cold",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum • under 130 km/h",
+        "1 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum • over 130 km/h",
+        "1 mm",
+        "3 mm"
+      ]
+    ],
+    "url": "https://pws.ktivs.net/dispeBook?file=99987-1879&lang_code=EN",
+    "ref": "Printed pp. 142–143 • Wheels"
+  },
+  "370": {
+    "ref": "ManualsLib pp. 63, 64",
+    "p": [
+      [
+        "Cold, 0–90 kg",
+        "200 kPa (29 psi)",
+        "225 kPa (33 psi)"
+      ],
+      [
+        "Cold, 90–200 kg",
+        "225 kPa (33 psi)",
+        "250 kPa (36 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.0 mm",
+        "1.0 mm"
+      ]
+    ],
+    "wear": "Replace the tyre immediately if a wear indicator shows.",
+    "scope": "XVS1100A only. The AA variant has separate settings on p. 66.",
+    "note": "Load includes rider, passenger, luggage and accessories.",
+    "url": "https://www.manualslib.com/manual/1191839/Yamaha-2011-Xvs1100aa.html?page=63#manual"
+  },
+  "372": {
+    "p": [
+      [
+        "Solo",
+        "41 psi",
+        "36 psi"
+      ],
+      [
+        "With passenger",
+        "41 psi",
+        "41 psi"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1 mm",
+        "2 mm"
+      ]
+    ],
+    "url": "https://www.manualslib.com/manual/4394706/Royal-Enfield-Super-Meteor-650-2024.html?page=145#manual",
+    "ref": "ManualsLib pp. 145, 199"
+  },
+  "376": {
+    "p": [
+      [
+        "Solo, cold",
+        "36.3 psi (2.5 bar)",
+        "42.1 psi (2.9 bar)"
+      ],
+      [
+        "Passenger and/or luggage, cold",
+        "36.3 psi (2.5 bar)",
+        "42.1 psi (2.9 bar)"
+      ]
+    ],
+    "wear": "Check the main tread grooves. A tyre is worn out when its tread is level with the wear indicators.",
+    "scope": "K 1200 S, US model · 2007",
+    "ref": "ManualsLib pp. 106, 144",
+    "url": "https://www.manualslib.com/manual/2123207/Bmw-K-1200-S-2007.html?page=144#manual",
+    "reason": "No numeric tread limit was verified."
+  },
+  "378": {
+    "p": [
+      [
+        "Solo or with passenger, cold",
+        "2.4 bar (35 psi)",
+        "2.4 bar (35 psi)"
+      ],
+      [
+        "Full payload, cold",
+        "2.6 bar (38 psi)",
+        "2.9 bar (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "2 mm (0.08 in)",
+        "2 mm (0.08 in)"
+      ]
+    ],
+    "ref": "ManualsLib pp. 251, 253",
+    "url": "https://www.manualslib.com/manual/1613410/Ktm-790-Adventure-2019.html?page=253#manual"
+  },
+  "379": {
+    "t": [
+      [
+        "Minimum at most worn point",
+        "2 mm",
+        "2 mm"
+      ]
+    ],
+    "ref": "PDF pp. 107, 108",
+    "url": "https://assets.ctfassets.net/oifkva25gsx4/7a90krsi8IFGx0mAfyJdcV/cbf2ee204409935148097452e141ee66/OM_-_848_Evo_-_EN_-_MY13.pdf#page=107",
+    "reason": "The printed bar and kg/cm² figures conflict. Confirm cold pressures with Ducati for your exact bike."
+  },
+  "380": {
+    "p": [
+      [
+        "Cold",
+        "250 kPa (36 psi)",
+        "290 kPa (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.5 mm",
+        "2.0 mm"
+      ]
+    ],
+    "ref": "ManualsLib pp. 116, 117, 184",
+    "url": "https://www.manualslib.com/manual/3721854/Honda-Cb750-2025.html?page=184#manual",
+    "scope": "US and Canadian edition · 2025",
+    "wear": "Replace the tyre immediately if a tread wear indicator becomes visible."
+  },
+  "383": {
+    "p": [
+      [
+        "Cold",
+        "250 kPa (36 psi)",
+        "250 kPa (36 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum • under 130 km/h",
+        "1 mm",
+        "2 mm"
+      ],
+      [
+        "Minimum • over 130 km/h",
+        "1 mm",
+        "3 mm"
+      ]
+    ],
+    "url": "https://pws.ktivs.net/dispeBook?file=99987-1215&lang_code=EN",
+    "ref": "Printed pp. 134–135 • Wheels"
+  },
+  "386": {
+    "p": [
+      [
+        "Solo or with passenger, cold",
+        "2.4 bar (35 psi)",
+        "2.4 bar (35 psi)"
+      ],
+      [
+        "Full payload, cold",
+        "2.6 bar (38 psi)",
+        "2.9 bar (42 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "2 mm (0.08 in)",
+        "2 mm (0.08 in)"
+      ]
+    ],
+    "ref": "ManualsLib pp. 124, 125",
+    "url": "https://www.manualslib.com/manual/4218644/Ktm-890-Adventure-2024.html?page=125#manual"
+  },
+  "388": {
+    "p": [
+      [
+        "Cold, solo",
+        "250 kPa",
+        "250 kPa"
+      ],
+      [
+        "Cold, with passenger",
+        "250 kPa",
+        "290 kPa"
+      ]
+    ],
+    "t": [
+      [
+        "Service limit",
+        "1.6 mm",
+        "2.0 mm"
+      ]
+    ],
+    "url": "https://www.manualslib.com/manual/860672/Suzuki-Gsr600.html?page=43#manual",
+    "ref": "ManualsLib p. 43"
+  },
+  "389": {
+    "t": [
+      [
+        "Minimum at most worn point",
+        "2 mm",
+        "2 mm"
+      ]
+    ],
+    "scope": "1098 and 1098S, 2007",
+    "ref": "ManualsLib pp. 34, 35",
+    "url": "https://www.manualslib.com/manual/3358500/Ducati-1098-2007.html?page=34#manual",
+    "reason": "The printed bar and kg/cm² figures conflict. Confirm cold pressures with Ducati for your exact bike."
+  },
+  "394": {
+    "ref": "ManualsLib pp. 112, 113",
+    "p": [
+      [
+        "Cold, 0–90 kg",
+        "210 kPa (30 psi)",
+        "230 kPa (33 psi)"
+      ],
+      [
+        "Cold, 90–190 kg",
+        "230 kPa (33 psi)",
+        "250 kPa (36 psi)"
+      ],
+      [
+        "Cold, high speed",
+        "210 kPa (30 psi)",
+        "230 kPa (33 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.6 mm",
+        "1.6 mm"
+      ]
+    ],
+    "wear": "Replace tyres as soon as they reach the wear limit.",
+    "note": "Load includes rider, passenger, luggage and accessories. Road settings only.",
+    "url": "https://www.manualslib.com/manual/814158/Yamaha-Xt660z-2008.html?page=112#manual"
+  },
+  "396": {
+    "t": [
+      [
+        "Minimum at most worn point",
+        "2 mm",
+        "2 mm"
+      ]
+    ],
+    "scope": "749 and 749S, 2005",
+    "ref": "ManualsLib pp. 175, 176",
+    "url": "https://www.manualslib.com/manual/3152715/Ducati-749s-2005.html?page=175#manual",
+    "reason": "The printed bar and kg/cm² figures conflict. Confirm cold pressures with Ducati for your exact bike."
+  },
+  "398": {
+    "t": [
+      [
+        "Minimum at most worn point",
+        "2 mm",
+        "2 mm"
+      ]
+    ],
+    "scope": "999R",
+    "ref": "ManualsLib pp. 167, 168",
+    "url": "https://www.manualslib.com/manual/2393743/Ducati-999r.html?page=167#manual",
+    "reason": "The printed bar and kg/cm² figures conflict. Confirm cold pressures with Ducati for your exact bike."
+  },
+  "401": {
+    "ref": "ManualsLib pp. 60–61, 90",
+    "p": [
+      [
+        "Cold, 0–90 kg",
+        "210 kPa (30 psi)",
+        "230 kPa (33 psi)"
+      ],
+      [
+        "Cold, 90–186 kg",
+        "230 kPa (33 psi)",
+        "250 kPa (36 psi)"
+      ],
+      [
+        "Cold, high speed",
+        "210 kPa (30 psi)",
+        "230 kPa (33 psi)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.6 mm",
+        "1.6 mm"
+      ]
+    ],
+    "wear": "Replace the tyre as soon as the centre tread reaches the specified minimum.",
+    "scope": "MT-03, 660 cc single-cylinder, 2007",
+    "note": "Load includes rider, passenger, luggage and accessories.",
+    "url": "https://www.manualslib.com/manual/4503598/Yamaha-Mt-03-2007.html?page=60#manual"
+  }
+}

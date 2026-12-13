@@ -21,3 +21,4 @@ __pycache__/
 python/archive/**/cache/
 python/archive/**/pages/
 python/archive/**/index/
+/motorcycles.json
