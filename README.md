@@ -10,7 +10,7 @@ Search 200 motorcycle model families from 13 makes and carry out a T-CLOCS pre-r
 - [Python tools](python/) include a current data reader and an archive of the research, preparation and verification scripts.
 - The `src/` directory contains the React components and inspection checklist.
 
-The app stores display preferences and inspection history in the rider’s browser. Those records stay on the device.
+The app stores display preferences and inspection records in the rider’s browser. Those records stay on the device.
 
 ## Using the app
 
@@ -26,11 +26,11 @@ Open `site/index.html` in a modern browser. The directory and inspections work o
 1. Choose **Scan VIN** in the directory, on an empty checklist or in the motorcycle picker. The live site needs camera permission for scanning. You can also upload a photo or type the 17 characters.
 2. Centre the VIN barcode in the camera frame and hold it still. For a printed VIN, fill the frame with a single line and tap **Read text**. Check the result against the bike and correct any misread characters.
 3. Choose **Find bike**. Confirm the model, year, trim and market before selecting a result. A possible match may point to a different handbook year or a related model. If none fits, use the directory search or choose a custom name in the inspection picker.
-4. Optionally tick **Remember this VIN on this device** before selecting the bike. Look up the same VIN again to use or forget the saved link. Inspection history remains tied to the selected catalogue entry.
+4. Optionally tick **Remember this VIN on this device** before selecting the bike. Look up the same VIN again to use or forget the saved link. Inspections stay linked to the selected catalogue entry.
 
 The app reads Code 39, Code 128 and QR codes on the device. Printed text recognition loads Tesseract software and language data from jsDelivr on demand, with file integrity checks. No image is uploaded. Use the HTTPS site or localhost for camera access.
 
-For new VINs, **Find bike** sends characters 1–8 and 10–11 to the [NHTSA vPIC decoder](https://vpic.nhtsa.dot.gov/decoder/). The check digit and last six serial digits are omitted. Partial VINs can return an uncertain model year. The decoder primarily covers US-market vehicles. Other markets may require manual selection. Saved links use a SHA-256 fingerprint and bike ID in this browser. Full VINs are excluded from app storage, inspection history and exports.
+For new VINs, **Find bike** sends characters 1–8 and 10–11 to the [NHTSA vPIC decoder](https://vpic.nhtsa.dot.gov/decoder/). The check digit and last six serial digits are omitted. Partial VINs can return an uncertain model year. The decoder primarily covers US-market vehicles. Other markets may require manual selection. Saved links use a SHA-256 fingerprint and bike ID in this browser. Full VINs are excluded from app storage, inspection records and exports.
 
 Barcode reading, typed entry and remembered links can work offline. New automatic lookups and initial text reader downloads need internet access.
 
@@ -55,7 +55,7 @@ The oil reference is also in each model’s details and under **Oil and other fl
 1. Select **Inspections** and choose your motorcycle or enter a custom name. You can also open a directory entry and select **Inspect this motorcycle** to start or resume a draft for that model. The odometer reading is optional. Manual links appear for a selected directory bike. Custom bikes have no assigned manual.
 2. Work through tyres and wheels, controls, lights and electrics, oil and other fluids, chassis, and stands. Mark each check **Pass** or **Issue**. Use **N/A** only where a part is not fitted. Select the same result again to clear it. Add notes for readings and faults.
 3. Choose **Review inspection** to find missed checks or revisit a section. Once each check has a result, choose **Finish inspection** to save a read-only report. Start a new inspection for each ride.
-4. Use **History** to resume drafts and review completed inspections. Records stay in that browser for that copy of TCLOCS. Clearing browser data can erase them. Export a CSV to keep a separate copy. The downloaded app does not include your records.
+4. Your current checklist reopens in this browser. To keep a copy of the report, select **Export CSV** before starting another inspection. The app keeps records on this device but does not list past reports.
 
 The 30 checks follow the Motorcycle Safety Foundation’s [T-CLOCS checklist](https://safety.army.mil/Portals/0/Documents/OFF-DUTY/PMV-2/Standard/TCLOCS_checklist.pdf), hosted by the U.S. Army Combat Readiness Center. Follow the correct manual for your motorcycle’s year, market and trim. A completed report does not certify that the bike is safe to ride. Resolve any issues and recheck the motorcycle before riding.
 
@@ -74,7 +74,7 @@ npm start
 
 The local server listens on port 3000 unless you set the PORT environment variable. It serves the app and its downloads without built-in authentication. Apply access controls if you host the app.
 
-The build creates a self-contained HTML file and a ZIP containing source files and the built app. The app uses `assets/data.json` for the directory. Keep existing IDs stable. Never reuse an ID from a removed model. Gaps are intentional so model links and inspection reports continue to refer to the same motorcycles. History retains reports for deleted models under their old IDs. Keep item IDs stable in `src/checklist.js` to preserve the association between checks and prior answers.
+The build creates a self-contained HTML file and a ZIP containing source files and the built app. The app uses `assets/data.json` for the directory. Keep existing IDs stable. Never reuse an ID from a removed model. Gaps are intentional so model links and inspection reports continue to refer to the same motorcycles. Keep item IDs stable in `src/checklist.js` to preserve the association between checks and prior answers.
 
 Manufacturer marks identify makes. Their source URLs are in `assets/logos-sources.json`. The hero image was generated for TCLOCS. See THIRD-PARTY-NOTICES.txt for software and font licences.
 

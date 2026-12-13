@@ -11,7 +11,7 @@ function load(){
 }
 export function useInspectionLog(){
   const [log,setLog]=useState(load)
-  const [idle,setIdle]=useState(blankInspection)
+  const [idle]=useState(blankInspection)
   const [storageError,setStorageError]=useState(false)
   useEffect(()=>{
     function sync(event) {
@@ -32,18 +32,10 @@ export function useInspectionLog(){
     if(!stored) value={...value,started:Date.now(),updated:Date.now()}
     commit(saveRecord(log,value))
   }
-  function select(id){
-    commit({...log,current:id})
-  }
   function start(bikeId=null,label='',resume=false){
     const previous=resume && log.records.find(item=>!item.completed && item.bikeId===bikeId && item.label===label)
-    if(previous) select(previous.id)
+    if(previous) commit({...log,current:previous.id})
     else commit(saveRecord(log,blankInspection(bikeId,label,record.unit)))
   }
-  function remove(id){
-    const records=log.records.filter(item=>item.id!==id)
-    if(record.id===id)setIdle(blankInspection())
-    commit({current:record.id===id?null:log.current,records})
-  }
-  return {record,records:log.records,storageError,stored:!!stored,update,start,select,remove}
+  return {record,storageError,stored:!!stored,update,start}
 }

@@ -1,5 +1,5 @@
 import {useRef,useState} from 'react'
-import {ArrowLeft,ArrowRight,ArrowUpRight,BookOpen,Check,ChevronDown,ChevronRight,CircleCheck,ClipboardCheck,Clock3,Copy,Download,History,Library,MessageSquarePlus,Motorbike,Plus,TriangleAlert} from 'lucide-react'
+import {ArrowLeft,ArrowRight,ArrowUpRight,BookOpen,Check,ChevronDown,ChevronRight,CircleCheck,ClipboardCheck,Clock3,Copy,Download,Library,MessageSquarePlus,Motorbike,Plus,TriangleAlert} from 'lucide-react'
 import {checklist,checklistSource} from './checklist'
 import {BikeDiagram} from './BikeDiagram'
 import {OilPanel} from './Oil'
@@ -7,7 +7,7 @@ import {TyrePanel} from './Tyres'
 import {Logo} from './ui'
 import {ScanButton,VinScanner} from './VinScanner'
 import {ext,linkAction,modelFor,yearLabel} from './data'
-import {BikePicker,InspectionHistory} from './InspectionDialogs'
+import {BikePicker} from './InspectionDialogs'
 import {amended,answer,counts,endStep,exportInspection,finish,items,recordBike,recordName,resultLabel} from './inspection'
 
 const date = new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'long',year:'numeric'})
@@ -212,7 +212,7 @@ function Report({record,progress,patch,jump,complete,openNew}){
 
 export function Inspections({log}){
   const [modal,setModal]=useState('')
-  const {record,records,update,start,select,stored,storageError}=log
+  const {record,update,start,stored,storageError}=log
   const progress=counts(record.answers)
   const close=()=>setModal('')
   const patch=changes=>update(amended(record,changes))
@@ -244,7 +244,6 @@ export function Inspections({log}){
     top()
   }
   const complete=()=>{if(!progress.remaining){update(finish(record));top()}}
-  const openHistory=()=>setModal('history')
   const openNew=()=>setModal('new')
   const done=!!record.completed
   const olderDraft=stored&&!done&&date.format(record.started)!==date.format(Date.now())
@@ -252,12 +251,11 @@ export function Inspections({log}){
     <div className="page-intro inspection-intro">
       <div><h1>Pre-ride inspection</h1>
         <p><Clock3 size={15}/>{date.format(record.completed||record.started)}<span>·</span>
-          {storageError?'Session only':done?'Saved in this browser':stored?'Draft saved in this browser':'Progress saves in this browser'}</p>
+          {storageError?'Session only':done?'Export CSV to keep a copy':stored?'Draft saved in this browser':'Progress saves in this browser'}</p>
       </div>
-      <div className="inspection-tools">
-        <button className="outline" onClick={openHistory} aria-label="Inspection history" title="Inspection history"><History size={17}/>History{records.length>0&&<span>{records.length}</span>}</button>
-        <button className="primary" onClick={openNew} aria-label="New inspection" title="New inspection"><Plus size={18}/><span>New<span> inspection</span></span></button>
-      </div>
+      <button className="primary" onClick={openNew} aria-label="New inspection" title="New inspection">
+        <Plus size={18}/><span>New<span> inspection</span></span>
+      </button>
     </div>
     {storageError&&<p className="storage-warning" role="alert">Browser storage is unavailable. Export your results before closing or reloading the app.</p>}
     {olderDraft&&<div className="earlier-draft panel">
@@ -277,7 +275,6 @@ export function Inspections({log}){
       </div>
     </div>
     {modal==='vin'&&<VinScanner context="inspection" choose={b=>choose(b.id,'')} close={close}/>}
-    {modal==='history'&&<InspectionHistory records={records} remove={log.remove} close={close} onSelect={id=>{select(id);close();top()}}/>}
-    {(modal==='choose'||modal==='new')&&<BikePicker {...{record,records,choose,close}} creating={modal==='new'}/>}
+    {(modal==='choose'||modal==='new')&&<BikePicker {...{record,choose,close}} creating={modal==='new'}/>}
   </div>
 }
