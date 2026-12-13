@@ -54,7 +54,6 @@
 @media(max-width:715px){
   .directory-mode button{height:31px;font-size:12.5px;gap:6px;padding:0 11px}
   .directory-mode{padding:3px;border-radius:9px}
-  .results-title{padding-right:80px}
   .tyre-entry{display:block;padding:16px}
   .tyre-name{margin-bottom:15px;gap:12px}
   .tyre-name strong{font-size:15.5px}
@@ -78,7 +77,7 @@
 }
 @media(max-width:380px){
   .directory-mode button{gap:5px;padding:0 8px}
-  .results-title{padding-right:75px;gap:5px}
+  .results-title{gap:5px}
   .tyre-panel{--space:10px}
   .tyre-entry{padding:14px 12px}
   .tyre-table th,.tyre-table td{padding-inline:4px}

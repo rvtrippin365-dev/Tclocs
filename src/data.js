@@ -1,6 +1,6 @@
 import data from '../assets/data.json'
-import {matchOil,oilCSV} from './oilData'
-import {matchTyres,tyreCSV} from './tyreData'
+import {matchOil} from './oilData'
+import {matchTyres} from './tyreData'
 export const {bikes}=data
 // IDs are stable across directory changes, including deletions.
 export const bikesById=new Map(bikes.map(b=>[b.id,b]))
@@ -71,24 +71,3 @@ export function storeLocal(key,value) {
   try { localStorage.setItem('tclocs.'+key,JSON.stringify(value)); return true }
   catch { return false }
 }
-export function downloadCSV(rows,filename) {
-  const escape = cell => {
-    const safe = typeof cell==='string' && /^[\s]*[=+\-@]/.test(cell) ? "'"+cell : String(cell??'')
-    return '"'+safe.replaceAll('"','""')+'"'
-  }
-  const content = rows.map(row=>row.map(escape).join(',')).join('\r\n')
-  const url = URL.createObjectURL(new Blob(['\ufeff',content],{type:'text/csv;charset=utf-8'}))
-  const a=document.createElement('a')
-  a.href=url
-  a.download=filename+'.csv'
-  a.click()
-  setTimeout(()=>URL.revokeObjectURL(url),2000)
-}
-export function exportModels(rows) {
-  downloadCSV([
-    ['Make','Model / family','Reference year','Manual model / edition'],
-    ...rows.map(b=>[b.make,b.model,yearLabel(b),b.edition])
-  ],'TCLOCS-models')
-}
-export const exportOil=rows=>downloadCSV(oilCSV(rows),'TCLOCS-engine-oil')
-export const exportTyres=rows=>downloadCSV(tyreCSV(rows),'TCLOCS-tyres')

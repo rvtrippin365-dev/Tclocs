@@ -1,5 +1,5 @@
 import {useRef,useState} from 'react'
-import {ArrowLeft,ArrowRight,ArrowUpRight,BookOpen,Check,ChevronDown,ChevronRight,CircleCheck,ClipboardCheck,Clock3,Copy,Download,Library,MessageSquarePlus,Motorbike,Plus,TriangleAlert} from 'lucide-react'
+import {ArrowLeft,ArrowRight,ArrowUpRight,BookOpen,Check,ChevronDown,ChevronRight,CircleCheck,ClipboardCheck,Clock3,Copy,Library,MessageSquarePlus,Motorbike,Plus,TriangleAlert} from 'lucide-react'
 import {checklist,checklistSource} from './checklist'
 import {BikeDiagram} from './BikeDiagram'
 import {OilPanel} from './Oil'
@@ -8,7 +8,7 @@ import {Logo} from './ui'
 import {ScanButton,VinScanner} from './VinScanner'
 import {ext,linkAction,modelFor,yearLabel} from './data'
 import {BikePicker} from './InspectionDialogs'
-import {amended,answer,counts,endStep,exportInspection,finish,items,recordBike,recordName,resultLabel} from './inspection'
+import {amended,answer,counts,endStep,finish,items,recordBike,recordName,resultLabel} from './inspection'
 
 const date = new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'long',year:'numeric'})
 const time = new Intl.DateTimeFormat('en-GB',{hour:'2-digit',minute:'2-digit'})
@@ -173,7 +173,6 @@ function Report({record,progress,patch,jump,complete,openNew}){
     <div className="checks-heading">
       <div><div className="kicker">{done?'Inspection complete':'T-CLOCS'}</div>
         <h2 tabIndex={-1}>{done?'Inspection report':'Review inspection'}</h2></div>
-      <button className="outline" onClick={()=>exportInspection(record)}><Download size={16}/>Export CSV</button>
     </div>
     <div className="review-stats">
       <strong className="passed">{progress.pass} passed</strong><strong className="flagged">{issueText(progress.issue)}</strong>
@@ -251,13 +250,13 @@ export function Inspections({log}){
     <div className="page-intro inspection-intro">
       <div><h1>Pre-ride inspection</h1>
         <p><Clock3 size={15}/>{date.format(record.completed||record.started)}<span>·</span>
-          {storageError?'Session only':done?'Export CSV to keep a copy':stored?'Draft saved in this browser':'Progress saves in this browser'}</p>
+          {storageError?'Session only':done?'Inspection complete':stored?'Draft saved in this browser':'Progress saves in this browser'}</p>
       </div>
       <button className="primary" onClick={openNew} aria-label="New inspection" title="New inspection">
         <Plus size={18}/><span>New<span> inspection</span></span>
       </button>
     </div>
-    {storageError&&<p className="storage-warning" role="alert">Browser storage is unavailable. Export your results before closing or reloading the app.</p>}
+    {storageError&&<p className="storage-warning" role="alert">Browser storage is unavailable. If you close or reload this page, your latest changes will be lost.</p>}
     {olderDraft&&<div className="earlier-draft panel">
       <p>This draft is from {date.format(record.started)}. Check the bike again before your next ride.</p>
       <button className="link" onClick={()=>{start(recordBike(record)?.id||null,record.label);top()}}>Start fresh<ArrowRight size={16}/></button>

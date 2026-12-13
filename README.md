@@ -19,7 +19,7 @@ Open `site/index.html` in a modern browser. The directory and inspections work o
 - Type a make or model into the search bar. Press `/` to focus the search.
 - Select a row to see tyre specifications and engine oil requirements. Check the motorcycle’s year, market, engine and trim against the manual.
 - Use the Make, Model and Year filters together in the directory and the inspection picker. Years marked “handbook” date the reference. They may differ from a motorcycle’s model year. Click a column header to sort on desktop or use the sort button on mobile.
-- Use Export to download a CSV of all matching models. Page references are included in tyre and oil exports. Open the inspection checklist to follow the manual links.
+- Open the inspection checklist to follow the manual links.
 
 ## Find a bike by VIN
 
@@ -30,13 +30,13 @@ Open `site/index.html` in a modern browser. The directory and inspections work o
 
 The app reads Code 39, Code 128 and QR codes on the device. Printed text recognition loads Tesseract software and language data from jsDelivr on demand, with file integrity checks. No image is uploaded. Use the HTTPS site or localhost for camera access.
 
-For new VINs, **Find bike** sends characters 1–8 and 10–11 to the [NHTSA vPIC decoder](https://vpic.nhtsa.dot.gov/decoder/). The check digit and last six serial digits are omitted. Partial VINs can return an uncertain model year. The decoder primarily covers US-market vehicles. Other markets may require manual selection. Saved links use a SHA-256 fingerprint and bike ID in this browser. Full VINs are excluded from app storage, inspection records and exports.
+For new VINs, **Find bike** sends characters 1–8 and 10–11 to the [NHTSA vPIC decoder](https://vpic.nhtsa.dot.gov/decoder/). The check digit and last six serial digits are omitted. Partial VINs can return an uncertain model year. The decoder primarily covers US-market vehicles. Other markets may require manual selection. Saved links use a SHA-256 fingerprint and bike ID in this browser. Full VINs are excluded from app storage and inspection records.
 
 Barcode reading, typed entry and remembered links can work offline. New automatic lookups and initial text reader downloads need internet access.
 
 ## Tyre reference
 
-Choose **Tyres** in the directory or open `#tyres`. Each entry identifies the model or manual edition, with separate front and rear columns. Select **All tyre data** to filter for pressures, numeric tread figures or missing values. **Export** includes all matching motorcycles across pages, with a separate row for each load, pressure or wear condition. The same reference appears in the model details and in the first inspection section for a directory bike. No specification is assigned to custom names.
+Choose **Tyres** in the directory or open `#tyres`. Each entry identifies the model or manual edition, with separate front and rear columns. Select **All tyre data** to filter for pressures, numeric tread figures or missing values. The same reference appears in the model details and in the first inspection section for a directory bike. No specification is assigned to custom names.
 
 Use the stated year, market, variant, tyre sizes and load to determine whether the figures apply to your bike. Some directory entries represent multiple model years. The tyre section of the inspection checklist links to the handbook used for the figures. Its edition can differ from the one listed in the directory.
 
@@ -44,7 +44,7 @@ Check pressures cold and compare the correct handbook with the label on the moto
 
 ## Engine oil
 
-Choose **Oil** in the directory or open `#oil`. Search by make and model or use **All oil grades** to filter the listed SAE viscosity grades. The filter checks the main grade field. The manual may list additional options for specific temperatures. **Export** downloads all matching bikes, including page references, conditions and any gaps.
+Choose **Oil** in the directory or open `#oil`. Search by make and model or use **All oil grades** to filter the listed SAE viscosity grades. The filter checks the main grade field. The manual may list additional options for specific temperatures.
 
 Check the precise variant and edition under **Applies to**. Check the handbook linked in the checklist’s oil section for the exact specification. Match the quality specification and viscosity to your motorcycle and expected temperatures. Follow the manufacturer's restrictions. Where the engine and gearbox have separate oil supplies, check the handbook for the gearbox specifications.
 
@@ -55,7 +55,7 @@ The oil reference is also in each model’s details and under **Oil and other fl
 1. Select **Inspections** and choose your motorcycle or enter a custom name. You can also open a directory entry and select **Inspect this motorcycle** to start or resume a draft for that model. The odometer reading is optional. Manual links appear for a selected directory bike. Custom bikes have no assigned manual.
 2. Work through tyres and wheels, controls, lights and electrics, oil and other fluids, chassis, and stands. Mark each check **Pass** or **Issue**. Use **N/A** only where a part is not fitted. Select the same result again to clear it. Add notes for readings and faults.
 3. Choose **Review inspection** to find missed checks or revisit a section. Once each check has a result, choose **Finish inspection** to save a read-only report. Start a new inspection for each ride.
-4. Your current checklist reopens in this browser. To keep a copy of the report, select **Export CSV** before starting another inspection. The app keeps records on this device but does not list past reports.
+4. Your current checklist reopens in this browser. The app keeps records on this device but does not list past reports.
 
 The 30 checks follow the Motorcycle Safety Foundation’s [T-CLOCS checklist](https://safety.army.mil/Portals/0/Documents/OFF-DUTY/PMV-2/Standard/TCLOCS_checklist.pdf), hosted by the U.S. Army Combat Readiness Center. Follow the correct manual for your motorcycle’s year, market and trim. A completed report does not certify that the bike is safe to ride. Resolve any issues and recheck the motorcycle before riding.
 

@@ -2,7 +2,7 @@ import assert from 'node:assert/strict'
 import {build} from 'esbuild'
 
 const code = await build({entryPoints:['src/data.js'], bundle:true, write:false, format:'esm',platform:'node'})
-const {bikes,bikesById,baseFilter,getResults,modelFor,yearOptions,yearLabel,makes,isDirect,normalise,linkAction,exportModels,readLocal,storeLocal}=await import('data:text/javascript;base64,'+Buffer.from(code.outputFiles[0].contents).toString('base64'))
+const {bikes,bikesById,baseFilter,getResults,modelFor,yearOptions,yearLabel,makes,isDirect,normalise,linkAction,readLocal,storeLocal}=await import('data:text/javascript;base64,'+Buffer.from(code.outputFiles[0].contents).toString('base64'))
 const find = query=>getResults({...baseFilter,query})
 assert.equal(bikes.length,200)
 assert.equal(makes.length,13)
@@ -83,18 +83,7 @@ assert.equal(readLocal('dark',false),true)
 memory.set('tclocs.dark','broken json')
 assert.equal(readLocal('dark',false),false)
 
-let download
-globalThis.document={createElement:tag=>{
-  assert.equal(tag,'a')
-  return {click(){download=this}}
-}}
-exportModels([bikes[0]])
-assert.equal(download.download,'TCLOCS-models.csv')
-const csv=await (await fetch(download.href)).text()
-const [header,first]=csv.split('\r\n')
-assert.equal(header,'"Make","Model / family","Reference year","Manual model / edition"')
-assert.equal(first,[bikes[0].make,bikes[0].model,yearLabel(bikes[0]),bikes[0].edition].map(s=>'"'+s+'"').join(','))
-console.log('Verified all 200 models, '+tests.size+' distinct searches, sorting, manual links, display preferences and CSV export.')
+console.log('Verified all 200 models, '+tests.size+' distinct searches, sorting, manual links and display preferences.')
 
 // Bundle both inspection modules together so the tests exercise the same checklist as the app.
 const inspectionCode=await build({
@@ -103,7 +92,7 @@ const inspectionCode=await build({
 })
 const {
   checklist,items,endStep,blankInspection,recordName,recordBike,counts,amended,answer,
-  finish,saveRecord,validLog,exportInspection
+  finish,saveRecord,validLog
 }=await import('data:text/javascript;base64,'+Buffer.from(inspectionCode.outputFiles[0].contents).toString('base64'))
 
 assert.equal(checklist.map(section=>section.letter).join(''),'TCLOCS')
@@ -183,26 +172,7 @@ assert.ok(storeLocal('inspections',history))
 assert.deepEqual(validLog(readLocal('inspections',null)),history)
 assert.deepEqual(validLog({...history,records:[null,{},...history.records]}),history)
 
-async function inspectionCSV(record){
-  exportInspection(record)
-  const text=await (await fetch(download.href)).text()
-  const lines=text.split('\r\n')
-  assert.equal(lines.length,31)
-  assert.equal(lines.shift(),'"Motorcycle","Status","Started (UTC)","Completed (UTC)","Odometer","Units","Section","Check","Result","Item notes","Inspection notes"')
-  return lines
-}
-const inspectionRows=await inspectionCSV(complete)
-assert.match(download.download,/^TCLOCS-inspection-bmwr1200gs-.*\.csv$/)
-const quotedRow=fields=>fields.map(value=>'"'+String(value).replaceAll('"','""')+'"').join(',')
-const metadata=['BMW R 1200 GS','Completed',new Date(blank.started).toISOString(),new Date(ended).toISOString(),'13450','mi']
-assert.equal(inspectionRows[0],quotedRow([...metadata,'Tyres and wheels','Tyre condition','Issue',note,summary]))
-assert.equal(inspectionRows[1],quotedRow([...metadata,'Tyres and wheels','Tyre pressures','Pass','',summary]))
-assert.equal(inspectionRows[7],quotedRow([...metadata,'Controls','Control cables','N/A','',summary]))
-const customRows=await inspectionCSV(custom)
-assert.match(download.download,/^TCLOCS-inspection-bluecommuter-.*\.csv$/)
-assert.equal(customRows[0],quotedRow([custom.label,'Draft',new Date(custom.started).toISOString(),'','601','km','Tyres and wheels','Tyre condition','Unchecked','','']))
-assert.ok(customRows.every(row=>row.endsWith('"Unchecked","",""')))
-console.log('Verified six TCLOCS sections and 30 checks, progress, undo, completion, history and inspection exports.')
+console.log('Verified six TCLOCS sections and 30 checks, progress, undo, completion and local storage.')
 
 // Check the tyre reference independently of any one manual's layout.
 const specBundle=await build({
@@ -212,7 +182,6 @@ const specBundle=await build({
 const spec=await import('data:text/javascript;base64,'+Buffer.from(specBundle.outputFiles[0].contents).toString('base64'))
 const lookup=(id)=>spec.tyreData(spec.bikesById.get(id))
 const tyreMatches=coverage=>spec.getResults({...baseFilter,mode:'tyres',coverage})
-const tyreRows=spec.tyreCSV(bikes)
 const completePair=table=>!!table?.length && table.every(row=>row[1]!=='—'&&row[2]!=='—')
 for (const bike of bikes){
   const v=spec.tyreData(bike)
@@ -237,14 +206,12 @@ assert.equal(tyreMatches('none').length,0)
 assert.equal(tyreMatches('wear').length,23)
 assert.equal(bikes.filter(b=>completePair(spec.tyreData(b).p)).length,195)
 assert.equal(bikes.filter(b=>completePair(spec.tyreData(b).t)).length,177)
-assert.equal(tyreRows.length,1+bikes.reduce((n,b)=>n+(spec.tyreData(b).p?.length||1)+(spec.tyreData(b).t?.length||1),0))
-assert.ok(tyreRows.every(r=>r.length===11))
 assert.deepEqual(lookup(401).p[0],['Cold, 0–90 kg','210 kPa (30 psi)','230 kPa (33 psi)'])
 assert.deepEqual(lookup(401).t[0],['Minimum','1.6 mm','1.6 mm'])
 assert.equal(lookup(278).p[1][2],'280 kPa (41 psi)')
 assert.equal(lookup(176).p[0][2],'—')
 for(const id of [379,389,396,398])assert.ok(!lookup(id).p&&lookup(id).reason.includes('conflict'))
-console.log('Checked all 200 tyre records, references, numeric units, load conditions, incomplete entries, coverage filters and CSV rows.')
+console.log('Checked all 200 tyre records, references, numeric units, load conditions, incomplete entries and coverage filters.')
 
 // Oil recommendations are tied to the same stable IDs as the manuals.
 const oilBundle=await build({
@@ -255,22 +222,13 @@ const oil=await import('data:text/javascript;base64,'+Buffer.from(oilBundle.outp
 assert.deepEqual(Object.keys(oil.oils).map(Number),bikes.map(b=>b.id).sort((a,b)=>a-b))
 const byGrade=(coverage,make='')=>oil.getResults({...baseFilter,mode:'oil',coverage,make})
 assert.equal(byGrade('').length,bikes.length)
-const oilRows=oil.oilCSV(bikes)
-assert.equal(oilRows.length,bikes.length+1)
-for(const [n,bike] of bikes.entries()){
+for(const bike of bikes){
   const {scope,grade,spec:quality,ref,url,other}=oil.oilData(bike)
   assert.ok(scope && quality && ref && new URL(url).protocol==='https:',bike.model)
   assert.match(grade,/^SAE \d{1,2}W-\d{2}( or \d{1,2}W-\d{2})*$/)
   if(other)assert.ok(other.ref && new URL(other.url).protocol==='https:')
-  assert.equal(oilRows[n+1].length,oilRows[0].length)
-  assert.deepEqual(oilRows[n+1].slice(0,5),[bike.make,bike.model,scope,grade,quality])
-  assert.deepEqual(oilRows[n+1].slice(7),[ref,other?.ref])
   for(const g of grade.slice(4).split(' or '))assert.ok(oil.oilOptions[g]&&oil.matchOil(bike,g))
 }
-// Keep page references in exported data and manual links in the inspection UI.
-exportModels(bikes)
-assert.doesNotMatch(await (await fetch(download.href)).text(),/https?:\/\//i)
-for(const rows of [tyreRows,oilRows])assert.doesNotMatch(JSON.stringify(rows),/https?:\/\//i)
 for(const grade of Object.keys(oil.oilOptions)){
   const exact=bikes.filter(b=>oil.oilData(b).grade.slice(4).split(' or ').includes(grade))
   assert.deepEqual(new Set(byGrade(grade).map(b=>b.id)),new Set(exact.map(b=>b.id)))
@@ -286,10 +244,4 @@ for(const id of [114,252]){
   assert.match(oil.oils[id].note,/conflict/i)
 }
 assert.equal(oil.oils[176].other.url.includes('Novecento'),true)
-oil.exportOil([bikes[0]])
-assert.equal(download.download,'TCLOCS-engine-oil.csv')
-const oilOut=await (await fetch(download.href)).text()
-assert.equal(oilOut.split('\r\n').length,2)
-assert.ok(oilOut.includes(oil.oils[2].ref))
-assert.doesNotMatch(oilOut,/https?:\/\//i)
-console.log('Verified engine oil recommendations, grade filters, handbook references and CSV export for every model.')
+console.log('Verified engine oil recommendations, grade filters and handbook references for every model.')

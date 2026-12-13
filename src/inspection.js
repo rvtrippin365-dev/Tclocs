@@ -1,5 +1,5 @@
 import {checklist} from './checklist'
-import {bikesById,downloadCSV,nameFor,normalise} from './data'
+import {bikesById,nameFor} from './data'
 
 export const items=checklist.flatMap(section=>section.items)
 export const endStep=checklist.length
@@ -52,16 +52,4 @@ export function validLog(log){
   if(!Array.isArray(log?.records)) return {records:[],current:null}
   const records=log.records.filter(r=>r&&typeof r.id==='string'&&r.answers&&r.notes&&Number.isFinite(r.updated)&&r.step>=0&&r.step<=endStep)
   return {records,current:log.current}
-}
-export function exportInspection(record){
-  const name=recordName(record)
-  const status=record.completed?'Completed':'Draft'
-  const when=new Date(record.completed||record.updated)
-  downloadCSV([
-    ['Motorcycle','Status','Started (UTC)','Completed (UTC)','Odometer','Units','Section','Check','Result','Item notes','Inspection notes'],
-    ...checklist.flatMap(section=>section.items.map(item=>[
-      name,status,new Date(record.started).toISOString(),record.completed?when.toISOString():'',
-      record.mileage,record.mileage?record.unit:'',section.title,item.title,resultLabel[record.answers[item.id]]||'Unchecked',record.notes[item.id]||'',record.summary
-    ]))
-  ],'TCLOCS-inspection-'+(normalise(name)||'bike')+'-'+when.toISOString().slice(0,16).replace(/:/g,'-'))
 }

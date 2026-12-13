@@ -11,12 +11,3 @@ export function matchOil(bike,filter){
   const entry=oilData(bike)
   return filter==='missing'?!entry.grade:viscosity(entry).includes(filter)
 }
-export function oilCSV(rows){
-  return [
-    ['Make','Model / family','Applies to','Engine oil viscosity','Oil specification','Conditions and notes','Unverified information','Manual reference','Additional reference'],
-    ...rows.map(b=>{
-      const {scope,grade,spec,note,reason,ref,other}=oilData(b)
-      return [b.make,b.model,scope,grade,spec,note,reason,ref,other?.ref]
-    })
-  ]
-}

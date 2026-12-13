@@ -1,8 +1,8 @@
 import {useRef,useState} from 'react'
 import {ScanButton,VinScanner} from './VinScanner'
-import {ArrowDown,ArrowUp,ArrowUpDown,ClipboardCheck,ChevronLeft,ChevronRight,ChevronsUpDown,Download,Motorbike,SearchX,X} from 'lucide-react'
+import {ArrowDown,ArrowUp,ArrowUpDown,ClipboardCheck,ChevronLeft,ChevronRight,ChevronsUpDown,Motorbike,SearchX,X} from 'lucide-react'
 import {Logo,SearchBox,Select} from './ui'
-import {bikes,exportOil,exportModels,exportTyres,makes,modelFor,nameFor,perPage,yearLabel} from './data'
+import {bikes,makes,modelFor,nameFor,perPage,yearLabel} from './data'
 import {tyreOptions} from './tyreData'
 import {TyreList} from './Tyres'
 import {oilOptions} from './oilData'
@@ -29,8 +29,6 @@ const coverageFilters={
 function Toolbar({filters:f,rows,patch,reset,filtered}){
   const coverage=coverageFilters[f.mode]
   const switchMode=mode=>{if(f.mode!==mode)patch({mode,coverage:''})}
-  const exportRows=f.mode==='oil'?exportOil:f.mode==='tyres'?exportTyres:exportModels
-  const exportLabel=f.mode==='oil'?'Export engine oil specifications as CSV':f.mode==='tyres'?'Export tyre specifications as CSV':'Export results as CSV'
   return <div className="toolbar" data-mode={f.mode}>
     <div className="results-title">
       <h2 className="sr-only">{filtered?'Results':'All models'}</h2>
@@ -58,9 +56,6 @@ function Toolbar({filters:f,rows,patch,reset,filtered}){
           ])}
         </select>
       </span>
-      <span className="separator"/>
-      <button className="outline export" title={exportLabel} aria-label={exportLabel}
-        disabled={!rows.length} onClick={()=>exportRows(rows)}><Download size={17}/><span>Export</span></button>
     </div>
   </div>
 }

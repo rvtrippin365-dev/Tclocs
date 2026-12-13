@@ -29,28 +29,21 @@
 }
 @media(min-width:1181px) and (max-width:1290px){
   .directory-mode button{padding-inline:9px}
-  .toolbar .controls .separator{margin:0}
 }
-@media(min-width:716px) and (max-width:1180px){
-  .toolbar{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:12px 8px}
+@media(max-width:1180px){
+  .toolbar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px 8px}
   .toolbar .controls{display:contents}
   .toolbar .results-title{grid-area:1/1}
   .toolbar .bike-filters{grid-area:2/1/3/-1;width:100%}
   .toolbar .coverage-select{grid-area:1/2}
-  .toolbar .controls .separator{display:none}
-  .toolbar .controls .export{grid-area:1/3}
 }
 @media(max-width:715px){
   .model-text small span{display:inline}
-  .toolbar .controls{display:block}
-  .toolbar .bike-filters{width:100%}
-  .toolbar .results-title{padding-right:128px}
-  .toolbar[data-mode="directory"] .results-title{padding-right:86px}
-  .toolbar .controls .coverage-select{
+  .toolbar{gap:11px 7px}
+  .toolbar:not([data-mode="directory"]){grid-template-columns:minmax(0,1fr) auto auto}
+  .toolbar .controls .mobile-sort{grid-area:1/-2}
+  .toolbar .controls .mobile-sort,.toolbar .controls .coverage-select{
     display:flex;
-    position:absolute;
-    right:86px;
-    top:0;
     width:36px;
     height:36px;
     justify-content:center;
@@ -66,10 +59,9 @@
   .bike-filters .select svg:last-of-type{width:14px}
 }
 @media(max-width:380px){
-  .toolbar .results-title{padding-right:112px;gap:4px}
-  .toolbar .controls .export,.toolbar .controls .mobile-sort,.toolbar .controls .coverage-select{width:32px}
-  .toolbar .controls .mobile-sort{right:37px}
-  .toolbar .controls .coverage-select{right:74px}
+  .toolbar{column-gap:5px}
+  .toolbar .results-title{gap:4px}
+  .toolbar .controls .mobile-sort,.toolbar .controls .coverage-select{width:32px}
   .directory-mode button{padding-inline:6px;font-size:12px}
   .bike-filters .select,.toolbar .bike-filters .select{font-size:12px;padding-inline:6px}
 }

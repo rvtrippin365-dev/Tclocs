@@ -160,7 +160,6 @@
   .inspection-intro h1{font-size:30px}
   .inspection-intro p{font-size:12px;gap:6px}
   .inspection-intro .primary{font-size:13px;padding-inline:12px}
-  .report .checks-heading{flex-wrap:wrap}
   .review-stats{gap:14px}
   .mileage:only-child{margin:0}
   .mileage{margin-left:0}
@@ -238,8 +237,6 @@
   .check-footer .primary{font-size:13px;min-height:43px}
   .issues-notice{padding:13px 14px;gap:10px}
   .inspection-footnote{font-size:11.5px}
-  .report .outline{font-size:12px;gap:6px;padding-inline:10px}
-  .report .checks-heading{gap:12px 8px}
   .review-stats{font-size:12px;justify-content:space-between;gap:6px;flex-wrap:wrap}
   .review-group summary{gap:8px;font-size:13px}
   .result-line{font-size:12.5px}
