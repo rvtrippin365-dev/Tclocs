@@ -10,7 +10,7 @@
   .models th,.models td{padding-left:8px;padding-right:8px}
   .models td:first-child,.models th:first-child{padding-left:19px}
   .models .make div{gap:10px}
-  .models .edition,.models .source{font-size:13px}
+  .models .edition{font-size:13px}
   .actions>div{gap:7px;padding-right:7px}
   .controls{gap:8px}
   .controls .separator{margin-inline:3px}
@@ -44,11 +44,10 @@
   .model-button{gap:11px}
   .model-text strong{font-size:14px}
   .actions>div{gap:2px;padding-right:4px}
-  .models .source,.models th:nth-child(4){display:none}
   .models th:first-child,.models td:first-child{width:22%}
   .models th:nth-child(2){width:23%}
   .models th:nth-child(3){width:22%}
-  .models th:nth-child(6){width:9%}
+  .models th:last-child{width:9%}
   .models .make div{font-size:13px}
   .toolbar .select:first-child{max-width:169px}
   .toolbar .manual-select{max-width:175px}

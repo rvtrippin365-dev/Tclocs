@@ -45,7 +45,7 @@ for(const make of makes)assert.deepEqual(find(make),getResults({...baseFilter,ma
 assert.equal(baseFilter.sort,'make')
 assert.equal(baseFilter.direction,1)
 const compare = new Intl.Collator('en',{numeric:true}).compare
-for (const sort of ['make','name','edition','source','type']){
+for (const sort of ['make','name','edition','type']){
   const key=sort==='name'?'model':sort
   for(const direction of [1,-1]){
     const sorted=getResults({...baseFilter,sort,direction},null)
@@ -95,8 +95,8 @@ exportModels([bikes[0]])
 assert.equal(download.download,'TCLOCS-models.csv')
 const csv=await (await fetch(download.href)).text()
 const [header,first]=csv.split('\r\n')
-assert.equal(header,'"Make","Model / family","Reference year","Link type","Manual model / edition","Manual source","Link URL","Manual library"')
-assert.equal(first,[bikes[0].make,bikes[0].model,yearLabel(bikes[0]),bikes[0].type,bikes[0].edition,bikes[0].source,bikes[0].url,bikes[0].library].map(s=>'"'+s+'"').join(','))
+assert.equal(header,'"Make","Model / family","Reference year","Link type","Manual model / edition","Link URL","Manual library"')
+assert.equal(first,[bikes[0].make,bikes[0].model,yearLabel(bikes[0]),bikes[0].type,bikes[0].edition,bikes[0].url,bikes[0].library].map(s=>'"'+s+'"').join(','))
 console.log('Verified all 202 models, '+tests.size+' distinct searches, sorting, manual links, saved models and CSV export.')
 
 // Bundle both inspection modules together so the tests exercise the same checklist as the app.

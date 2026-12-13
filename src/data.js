@@ -58,7 +58,7 @@ export function getResults(filters, saved) {
       results=compact.length?compact:results.filter(b=>terms.every(term=>index.get(b.id).fullName.includes(term)))
     }
   }
-  const key = sort==='name' ? 'model' : ['edition','source','type'].includes(sort) ? sort : 'make'
+  const key = sort==='name' ? 'model' : ['edition','type'].includes(sort) ? sort : 'make'
   return results.sort((a,b)=>{
     if(filters.mode==='tyres'){
       const available=Number(matchTyres(b,'any'))-Number(matchTyres(a,'any'))
@@ -98,8 +98,8 @@ export function downloadCSV(rows,filename) {
 }
 export function exportModels(rows) {
   downloadCSV([
-    ['Make','Model / family','Reference year','Link type','Manual model / edition','Manual source','Link URL','Manual library'],
-    ...rows.map(b=>[b.make,b.model,yearLabel(b),b.type,b.edition,b.source,b.url,b.library])
+    ['Make','Model / family','Reference year','Link type','Manual model / edition','Link URL','Manual library'],
+    ...rows.map(b=>[b.make,b.model,yearLabel(b),b.type,b.edition,b.url,b.library])
   ],'TCLOCS-models')
 }
 export const exportOil=rows=>downloadCSV(oilCSV(rows),'TCLOCS-engine-oil')

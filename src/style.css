@@ -112,19 +112,17 @@ table{width:100%;border-collapse:collapse;text-align:left}
 .sort{letter-spacing:inherit;text-transform:inherit;gap:6px}
 .sort svg{color:var(--grey)}
 .sort .active-order{color:var(--orange);stroke-width:2.4}
-.models th:first-child,.models td:first-child{width:19%;padding-left:27px}
-.models th:nth-child(2){width:19%}
-.models th:nth-child(3){width:19%}
-.models th:nth-child(4){width:14%}
-.models th:nth-child(6){width:9.5%}
+.models th:first-child,.models td:first-child{width:21%;padding-left:27px}
+.models th:nth-child(2){width:23%}
+.models th:nth-child(3){width:26%}
+.models th:last-child{width:9.5%}
 .models td{height:74px;vertical-align:middle;overflow-wrap:anywhere}
 .models tbody tr{cursor:pointer;transition:background .15s}
 .models tbody tr+tr{border-top:1px solid var(--line)}
 .models tbody tr:hover{background:var(--hover)}
 .models .make div{display:flex;align-items:center;gap:15px;font-size:14px;font-weight:560;letter-spacing:-.15px}
-.models .edition,.models .source{font-size:13.5px;line-height:1.4;color:var(--sub)}
+.models .edition{font-size:13.5px;line-height:1.4;color:var(--sub)}
 .models .edition span{color:var(--grey)}
-.models .source{color:var(--muted)}
 .model-button{display:flex;width:100%;justify-content:flex-start;text-align:left;gap:18px;line-height:1.35}
 .logo{width:37px;height:37px;display:inline-grid;place-items:center}
 .logo img{display:block;width:100%;height:100%;object-fit:contain}

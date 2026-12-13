@@ -58,7 +58,7 @@ function Toolbar({filters:f,rows,patch,reset,filtered,savedView,saved}){
       <span className="select mobile-sort">
         <ArrowUpDown size={17}/><select aria-label="Sort models" value={f.sort+','+f.direction}
           onChange={e=>{const [sort,dir]=e.target.value.split(',');patch({sort,direction:Number(dir)})}}>
-          {[['make','Make'],['name','Model'],['edition','Edition'],['source','Source'],['type','Manual type']].flatMap(([key,label])=>[
+          {[['make','Make'],['name','Model'],['edition','Edition'],['type','Manual type']].flatMap(([key,label])=>[
             <option key={key+'asc'} value={key+',1'}>{label} A–Z</option>,
             <option key={key+'desc'} value={key+',-1'}>{label} Z–A</option>
           ])}
@@ -100,12 +100,11 @@ function ModelTable({filters:f,rows,patch,open,saved,onSave}){
     </th>
   }
   return <table className="models">
-    <caption className="sr-only">Motorcycle manuals by make, model, edition and source</caption>
+    <caption className="sr-only">Motorcycle manuals by make, model and edition</caption>
     <thead><tr>
       {sortHeading('make','Make')}
       {sortHeading('name','Model')}
       {sortHeading('edition','Manual edition')}
-      {sortHeading('source','Source')}
       {sortHeading('type','Manual link')}
       <th scope="col"><span className="sr-only">Actions</span></th>
     </tr></thead>
@@ -119,7 +118,6 @@ function ModelTable({filters:f,rows,patch,open,saved,onSave}){
           </button>
         </td>
         <td className="edition">{b.edition||<span aria-label="No edition specified">—</span>}</td>
-        <td className="source">{b.source}</td>
         <td className="manual">
           <a href={b.url} {...ext} title={[b.edition,b.source].filter(Boolean).join(' · ')} aria-label={linkAction(b)+' for '+nameFor(b)+' via '+b.source}
               onClick={e=>e.stopPropagation()}>
