@@ -44,6 +44,8 @@ ${notices.replaceAll('--','- -')}
 <body><div id="root"></div><noscript>Please enable JavaScript to search the TCLOCS directory.</noscript>
 <script>${js}</script></body></html>`
 fs.mkdirSync('site',{recursive:true})
+// GitHub Pages serves the repository root. Keep existing /site/ links working too.
+fs.writeFileSync('index.html',html)
 fs.writeFileSync('site/index.html',html)
 const files = ['README.md','serve.mjs','test.mjs','build.mjs','package.json','package-lock.json','site/index.html']
 files.push('assets/data.json','assets/ride.webp','assets/logos-sources.json')

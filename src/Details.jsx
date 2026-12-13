@@ -60,10 +60,13 @@ export function Details({bike,mode,saved,onSave,close,nearby,browse,inspect}){
 }
 
 export function OfflineLink({className}){
-  return location.protocol==='file:'?null:<a className={className} href="./TCLOCS.html" download="TCLOCS.html"><Download size={16}/>Download offline app</a>
+  return location.protocol==='file:'?null:<a className={className} href="./index.html" download="TCLOCS.html"><Download size={16}/>Download offline app</a>
 }
 
 export function About({close}){
+  const sourceURL=location.hostname==='rvtrippin365-dev.github.io'
+    ?'https://github.com/rvtrippin365-dev/Tclocs/archive/refs/heads/main.zip'
+    :'./TCLOCS-source.zip'
   const direct=bikes.filter(isDirect).length
   const lookups=bikes.filter(b=>b.type==='Model search').length
   return <Modal title="About TCLOCS" close={close}>
@@ -101,7 +104,7 @@ export function About({close}){
           <button className="outline" onClick={()=>exportModels(getResults(baseFilter,null))}><FileSpreadsheet size={16}/>Directory CSV</button>
           <button className="outline" onClick={()=>exportTyres(getResults(baseFilter,null))}><FileSpreadsheet size={16}/>Tyre data CSV</button>
           <button className="outline" onClick={()=>exportOil(getResults(baseFilter,null))}><FileSpreadsheet size={16}/>Engine oil CSV</button>
-          {location.protocol!=='file:' && <a className="outline" href="./TCLOCS-source.zip" download="TCLOCS-source.zip"><FileArchive size={16}/>App source</a>}
+          {location.protocol!=='file:' && <a className="outline" href={sourceURL} download="TCLOCS-source.zip"><FileArchive size={16}/>App source</a>}
         </div>
       </section>
       <section className="sources">

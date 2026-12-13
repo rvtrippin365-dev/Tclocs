@@ -1,10 +1,12 @@
 # TCLOCS
 
+[Open TCLOCS](https://rvtrippin365-dev.github.io/Tclocs/)
+
 Search 202 motorcycle model families from 13 makes and carry out a T-CLOCS pre-ride inspection. The directory includes motorcycles with an engine displacement of 500 cc or more. Each entry provides a manual or listing. When a library is available, you can open it from the model details.
 
 ## Project files
 
-- [Offline app](site/index.html) — download the HTML file and open it in a browser.
+- Select **Download offline app** on the live site to save the standalone HTML file.
 - [Motorcycles and manuals](assets/data.json), [tyre data](src/tyres.json) and [engine oil data](src/oil.json) share stable motorcycle IDs.
 - [Python tools](python/) include a current data reader and an archive of the research, preparation and verification scripts.
 - [App source](src/) contains the React components and inspection checklist.
@@ -48,6 +50,8 @@ The oil reference is also in each model’s details and under **Oil and other fl
 The 30 checks follow the Motorcycle Safety Foundation’s [T-CLOCS checklist](https://safety.army.mil/Portals/0/Documents/OFF-DUTY/PMV-2/Standard/TCLOCS_checklist.pdf), hosted by the U.S. Army Combat Readiness Center. Follow the correct manual for your motorcycle’s year, market and trim. A completed report does not certify that the bike is safe to ride. Resolve any issues and recheck the motorcycle before riding.
 
 ## Development
+
+GitHub Pages serves the root of `main`. After changing the app, run `npm run build` and commit both `index.html` and `site/index.html` to update the main address and existing bookmarks. On GitHub Pages, **App source** downloads the full repository ZIP including the Python scripts.
 
 Use Node.js 22 or newer and npm. In the directory containing `package.json`, run the following commands.
 
