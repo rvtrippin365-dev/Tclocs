@@ -1,7 +1,7 @@
 import {useRef} from 'react'
-import {ArrowDown,ArrowUp,ArrowUpDown,ArrowUpRight,BookOpen,Bookmark,ChevronLeft,ChevronRight,ChevronsUpDown,Download,Search,SearchX,X} from 'lucide-react'
+import {ArrowDown,ArrowUp,ArrowUpDown,Bookmark,ClipboardCheck,ChevronLeft,ChevronRight,ChevronsUpDown,Download,Motorbike,SearchX,X} from 'lucide-react'
 import {Logo,Save,SearchBox,Select} from './ui'
-import {bikes,exportOil,exportModels,exportTyres,ext,linkAction,makes,modelFor,nameFor,perPage,yearLabel} from './data'
+import {bikes,exportOil,exportModels,exportTyres,makes,modelFor,nameFor,perPage,yearLabel} from './data'
 import {tyreOptions} from './tyreData'
 import {TyreList} from './Tyres'
 import {oilOptions} from './oilData'
@@ -18,7 +18,7 @@ function Hero({savedView,filters,patch}){
     <div className="hero-text">
       <div className="eyebrow"><i/>{bikes.length} models<b/>{makes.length} makes</div>
       <h1>Motorcycle directory</h1>
-      <p>Find manuals, check tyres and engine oil, or start a pre-ride inspection.</p>
+      <p>Check tyres and engine oil, or start a pre-ride inspection.</p>
       {box}
     </div>
   </section>
@@ -38,7 +38,7 @@ function Toolbar({filters:f,rows,patch,reset,filtered,savedView,saved}){
     <div className="results-title">
       <h2 className="sr-only">{filtered?'Results':savedView?'Saved models':'All models'}</h2>
       <div className="directory-mode" role="group" aria-label="Directory view">
-        <button aria-pressed={f.mode==='directory'} onClick={()=>switchMode('directory')}><BookOpen size={16}/>Manuals</button>
+        <button aria-pressed={f.mode==='directory'} onClick={()=>switchMode('directory')}><Motorbike size={18}/>Bikes</button>
         <button aria-pressed={f.mode==='tyres'} onClick={()=>switchMode('tyres')}><Gauge size={17}/>Tyres</button>
         <button aria-pressed={f.mode==='oil'} onClick={()=>switchMode('oil')}><Droplet size={16}/>Oil</button>
       </div>
@@ -55,7 +55,7 @@ function Toolbar({filters:f,rows,patch,reset,filtered,savedView,saved}){
       <span className="select mobile-sort">
         <ArrowUpDown size={17}/><select aria-label="Sort models" value={f.sort+','+f.direction}
           onChange={e=>{const [sort,dir]=e.target.value.split(',');patch({sort,direction:Number(dir)})}}>
-          {[['make','Make'],['name','Model'],['edition','Edition'],['type','Manual link']].flatMap(([key,label])=>[
+          {[['make','Make'],['name','Model'],['edition','Edition']].flatMap(([key,label])=>[
             <option key={key+'asc'} value={key+',1'}>{label} A–Z</option>,
             <option key={key+'desc'} value={key+',-1'}>{label} Z–A</option>
           ])}
@@ -86,7 +86,7 @@ function Pagination({current,count,go}){
   </div>
 }
 
-function ModelTable({filters:f,rows,patch,open,saved,onSave}){
+function ModelTable({filters:f,rows,patch,open,inspect,saved,onSave}){
   function sortHeading(key,label) {
     const active=key===f.sort
     const SortIcon=active?f.direction===1?ArrowUp:ArrowDown:ChevronsUpDown
@@ -97,12 +97,12 @@ function ModelTable({filters:f,rows,patch,open,saved,onSave}){
     </th>
   }
   return <table className="models">
-    <caption className="sr-only">Motorcycle manuals by make, model and edition</caption>
+    <caption className="sr-only">Motorcycles by make, model and edition</caption>
     <thead><tr>
       {sortHeading('make','Make')}
       {sortHeading('name','Model')}
       {sortHeading('edition','Manual edition')}
-      {sortHeading('type','Manual link')}
+      <th scope="col">Pre-ride check</th>
       <th scope="col"><span className="sr-only">Actions</span></th>
     </tr></thead>
     <tbody>{rows.map(b=>{
@@ -115,11 +115,10 @@ function ModelTable({filters:f,rows,patch,open,saved,onSave}){
           </button>
         </td>
         <td className="edition">{b.edition||<span aria-label="No edition specified">—</span>}</td>
-        <td className="manual">
-          <a href={b.url} {...ext} title={[b.edition,b.source].filter(Boolean).join(' · ')} aria-label={linkAction(b)+' for '+nameFor(b)+' via '+b.source}
-              onClick={e=>e.stopPropagation()}>
-            {b.type==='Model search'?<Search size={16}/>:<BookOpen size={16}/>}<span>{b.type}</span><ArrowUpRight size={15}/>
-          </a>
+        <td className="inspect-cell">
+          <button className="row-inspect" aria-label={'Inspect '+nameFor(b)} onClick={e=>{e.stopPropagation();inspect(b)}}>
+            <ClipboardCheck size={16}/>Inspect
+          </button>
         </td>
         <td className="actions"><div><Save bike={b} saved={saved} onSave={onSave}/><ChevronRight className="chev" size={18}/></div></td>
       </tr>
@@ -127,7 +126,7 @@ function ModelTable({filters:f,rows,patch,open,saved,onSave}){
   </table>
 }
 
-export function Directory({savedView,saved,onSave,filters,patch,reset,allRows,open,go}){
+export function Directory({savedView,saved,onSave,filters,patch,reset,allRows,open,go,inspect}){
   const top=useRef(null)
   const paged=Math.max(1,Math.min(filters.page,Math.ceil(allRows.length/perPage)))
   const rows=allRows.slice((paged-1)*perPage,paged*perPage)
@@ -142,7 +141,7 @@ export function Directory({savedView,saved,onSave,filters,patch,reset,allRows,op
     <section className="directory" ref={top} aria-label="Motorcycle list">
       {!emptySaved && <Toolbar {...{filters,patch,reset,filtered,savedView,saved}} rows={allRows}/>}
       {rows.length?<div className="panel table-wrap">
-        {filters.mode==='oil'?<OilList {...{rows,open,saved,onSave}}/>:filters.mode==='tyres'?<TyreList {...{rows,open,saved,onSave}}/>:<ModelTable {...{filters,rows,patch,open,saved,onSave}}/>}
+        {filters.mode==='oil'?<OilList {...{rows,open,saved,onSave}}/>:filters.mode==='tyres'?<TyreList {...{rows,open,saved,onSave}}/>:<ModelTable {...{filters,rows,patch,open,inspect,saved,onSave}}/>}
         <Pagination count={allRows.length} current={paged} go={toPage}/>
       </div>:<div className="empty panel">
         {emptySaved?<><Bookmark size={30}/><h2>No saved motorcycles yet</h2>

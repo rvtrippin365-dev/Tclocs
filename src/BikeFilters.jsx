@@ -20,8 +20,7 @@ export function BikeFilters({filters,patch,saved=null}){
     const candidates=options.filter(b=>(!nextMake||nextMake===b.make)&&(!nextModel||nextModel===modelFor(b)))
     patch({make:nextMake,model:nextModel,year:yearOptions(candidates).includes(year)?year:''})
   }
-  const yearName=y=>y==='undated'?'Undated':y
-  const optionName=y=>y!=='undated'&&!listedYears.has(Number(y))&&byModel.some(b=>b.referenceYears.includes(Number(y)))?y+' (handbook)':yearName(y)
+  const optionName=y=>!listedYears.has(Number(y))&&byModel.some(b=>b.referenceYears.includes(Number(y)))?y+' (handbook)':y
   return <div className="bike-filters" role="group" aria-label="Make, model and year">
     <Select label="Filter by make" value={make} shown={make||'All makes'} onChange={value=>change(value,'')}>
       <option value="">All makes</option>
@@ -35,7 +34,7 @@ export function BikeFilters({filters,patch,saved=null}){
         </optgroup>)}
       {!make&&model&&!options.some(b=>modelFor(b)===model)&&<option value={model}>{model}</option>}
     </Select>
-    <Select icon={CalendarDays} className="year-select" label="Filter by year" value={year} shown={yearName(year)||'All years'} onChange={value=>patch({year:value})}>
+    <Select icon={CalendarDays} className="year-select" label="Filter by year" value={year} shown={year||'All years'} onChange={value=>patch({year:value})}>
       <option value="">All years</option>
       {years.map(y=><option key={y} value={y}>{optionName(y)}</option>)}
     </Select>

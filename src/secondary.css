@@ -23,20 +23,6 @@
 .identity h2,.about-content h2{font-size:26px;line-height:1.18;letter-spacing:-.8px}
 .identity .save-large{margin-left:auto;height:38px;padding-inline:12px}
 .identity .save-large svg{width:17px}
-.manual-card{padding:18px 20px;border-radius:12px;background:var(--soft);border:1px solid var(--line)}
-.manual-heading,.manual-actions{display:flex;align-items:center;gap:9px}
-.manual-heading h3{font-size:16px}
-.manual-heading svg{color:var(--orange)}
-.manual-heading span{margin-left:auto;color:var(--muted);font-size:12px;font-weight:500;text-align:right}
-.manual-card p{margin:9px 0 15px;font-size:13px;line-height:1.5}
-.manual-card p strong{margin-left:4px;color:var(--text);font-weight:570}
-.manual-actions{flex-wrap:wrap}
-.manual-actions>*{height:38px;font-size:13px;gap:7px}
-.manual-actions .copy{padding:0 11px}
-.manual-actions .copy svg{color:var(--sub)}
-.manual-actions .copy span{font-size:12px}
-.manual-card small{color:var(--muted);display:flex;gap:7px;font-size:12px;line-height:1.5;margin-top:15px}
-.manual-card small svg{margin-top:1px}
 .copy-input,.picker-search{width:100%;border:1px solid var(--border);border-radius:8px;font-size:13px;background:var(--panel);height:39px;padding:0 12px}
 .copy-input{margin-top:10px}
 .picker-search{display:flex;align-items:center;gap:9px;color:var(--muted);margin-bottom:14px}

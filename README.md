@@ -2,7 +2,7 @@
 
 [Open TCLOCS](https://rvtrippin365-dev.github.io/Tclocs/)
 
-Search 202 motorcycle model families from 13 makes and carry out a T-CLOCS pre-ride inspection. Each entry provides a manual or listing. When a library is available, you can open it from the model details.
+Search 200 motorcycle model families from 13 makes and carry out a T-CLOCS pre-ride inspection. Select **Inspect** beside a bike to start or resume its checklist. The checklist is where you can open its manual, model page and any available manual library.
 
 ## Project files
 
@@ -18,9 +18,9 @@ The app stores saved motorcycles and inspection history in the rider’s browser
 Open `site/index.html` in a modern browser. The directory and inspections work offline. External manuals and other web links need an internet connection.
 
 - Type a make or model into the search bar. Press `/` to focus the search.
-- Select a row to see the manual edition, available library links, tyre specifications and engine oil requirements. Check the motorcycle’s year, market, engine and trim against the manual.
-- Use the Make, Model and Year filters together in the directory, Saved and the inspection picker. Years marked “handbook” date the reference. They may differ from a motorcycle’s model year. Undated records remain available. Click a column header to sort on desktop or use the sort button on mobile.
-- Use Export to download a CSV of all matching models.
+- Select a row to see tyre specifications and engine oil requirements. Check the motorcycle’s year, market, engine and trim against the manual.
+- Use the Make, Model and Year filters together in the directory, Saved and the inspection picker. Years marked “handbook” date the reference. They may differ from a motorcycle’s model year. Click a column header to sort on desktop or use the sort button on mobile.
+- Use Export to download a CSV of all matching models. Page references are included in tyre and oil exports. Open the inspection checklist to follow the manual links.
 - Bookmark a motorcycle to find it under Saved. Bookmarks and display preferences stay in the current browser.
 - Open About TCLOCS for downloads.
 
@@ -28,21 +28,21 @@ Open `site/index.html` in a modern browser. The directory and inspections work o
 
 Choose **Tyres** in the directory or open `#tyres`. Each entry identifies the model or manual edition, with separate front and rear columns. Select **All tyre data** to filter for pressures, numeric tread figures or missing values. **Export** includes all matching motorcycles across pages, with a separate row for each load, pressure or wear condition. The same reference appears in the model details and in the first inspection section for a directory bike. No specification is assigned to custom names.
 
-Use the stated year, market, variant, tyre sizes and load to determine whether the figures apply to your bike. Some directory entries represent multiple model years. The manual linked in the tyre table is the source for those figures. It can cover a different edition from a directory listing.
+Use the stated year, market, variant, tyre sizes and load to determine whether the figures apply to your bike. Some directory entries represent multiple model years. The tyre section of the inspection checklist links to the handbook used for the figures. Its edition can differ from the one listed in the directory.
 
 Check pressures cold and compare the correct handbook with the label on the motorcycle. Preserve the manufacturer’s units and rounding. Observe speed and load limits. A tread figure can be a replacement threshold, a service limit, a standard depth or a legal limit quoted in an older manual. Follow the current local law if it is stricter. When values are missing, conflict or do not clearly apply to your model, check with your dealer before riding. A dash or blank value means unverified.
 
 ## Engine oil
 
-Choose **Oil** in the directory or open `#oil`. Search by make and model or use **All oil grades** to filter the listed SAE viscosity grades. The filter checks the main grade field. The manual may list additional options for specific temperatures. **Export** downloads all matching bikes, including source links, conditions and any gaps.
+Choose **Oil** in the directory or open `#oil`. Search by make and model or use **All oil grades** to filter the listed SAE viscosity grades. The filter checks the main grade field. The manual may list additional options for specific temperatures. **Export** downloads all matching bikes, including page references, conditions and any gaps.
 
-Check the precise variant and edition under **Applies to**. The source linked there may be a more specific handbook than the directory link. Match the quality specification and viscosity to your motorcycle and expected temperatures. Follow the manufacturer's restrictions. Where the engine and gearbox have separate oil supplies, check the handbook for the gearbox specifications.
+Check the precise variant and edition under **Applies to**. Check the handbook linked in the checklist’s oil section for the exact specification. Match the quality specification and viscosity to your motorcycle and expected temperatures. Follow the manufacturer's restrictions. Where the engine and gearbox have separate oil supplies, check the handbook for the gearbox specifications.
 
 The oil reference is also in each model’s details and under **Oil and other fluids** during an inspection. A custom bike has no assigned manual or oil specification.
 
 ## Inspecting your motorcycle
 
-1. Select **Inspections** and choose your motorcycle or enter a custom name. You can also open a directory entry and select **Inspect this motorcycle** to start or resume a draft for that model. The odometer reading is optional.
+1. Select **Inspections** and choose your motorcycle or enter a custom name. You can also open a directory entry and select **Inspect this motorcycle** to start or resume a draft for that model. The odometer reading is optional. Manual links appear for a selected directory bike. Custom bikes have no assigned manual.
 2. Work through tyres and wheels, controls, lights and electrics, oil and other fluids, chassis, and stands. Mark each check **Pass** or **Issue**. Use **N/A** only where a part is not fitted. Select the same result again to clear it. Add notes for readings and faults.
 3. Choose **Review inspection** to find missed checks or revisit a section. Once each check has a result, choose **Finish inspection** to save a read-only report. Start a new inspection for each ride.
 4. Use **History** to resume drafts and review completed inspections. Records stay in that browser for that copy of TCLOCS. Clearing browser data can erase them. Export a CSV to keep a separate copy. The downloaded app does not include your records.

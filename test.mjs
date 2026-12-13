@@ -4,15 +4,15 @@ import {build} from 'esbuild'
 const code = await build({entryPoints:['src/data.js'], bundle:true, write:false, format:'esm',platform:'node'})
 const {bikes,bikesById,readSaved,baseFilter,getResults,modelFor,yearOptions,yearLabel,makes,isDirect,normalise,linkAction,exportModels,readLocal,storeLocal}=await import('data:text/javascript;base64,'+Buffer.from(code.outputFiles[0].contents).toString('base64'))
 const find = query=>getResults({...baseFilter,query},null)
-assert.equal(bikes.length,202)
+assert.equal(bikes.length,200)
 assert.equal(makes.length,13)
 assert.equal(new Set(bikes.map(b=>b.type)).size,6)
-assert.equal(bikes.filter(b=>b.library).length,177)
-assert.equal(bikes.filter(isDirect).length,182)
+assert.equal(bikes.filter(b=>b.library).length,175)
+assert.equal(bikes.filter(isDirect).length,180)
 assert.ok(!('type' in baseFilter))
 assert.equal(getResults(baseFilter,null).length,bikes.length)
 assert.equal(bikes.filter(b=>b.type==='Model search').length,0)
-assert.equal(getResults({...baseFilter,make:'Honda'},null).length,38)
+assert.equal(getResults({...baseFilter,make:'Honda'},null).length,37)
 assert.deepEqual(getResults(baseFilter,[]),[])
 assert.deepEqual(getResults({...baseFilter,make:'BMW'},[1,2,3]),[bikes[0]])
 assert.equal(find('this-is-not-a-motorcycle').length,0)
@@ -32,11 +32,11 @@ for(const mode of ['directory','tyres','oil']){
 const deauville=getResults({...baseFilter,make:'Honda',model:'NT650V Deauville',year:'2001'},null)
 assert.equal(deauville.length,1)
 assert.equal(yearLabel(deauville[0]),'1998–2005')
-assert.equal(yearOptions(bikes).at(-1),'undated')
-assert.deepEqual(getResults({...baseFilter,year:'undated'},null),getResults(baseFilter,null).filter(b=>!b.referenceYears.length))
+assert.ok(yearOptions(bikes).every(year=>/^\d{4}$/.test(year)))
+for(const id of [156,223])assert.ok(!bikesById.has(id))
 for(const b of bikes){
-  assert.ok(['handbook','listed','undated'].includes(b.yearBasis))
-  assert.equal(b.yearBasis==='undated',!b.referenceYears.length)
+  assert.ok(['handbook','listed'].includes(b.yearBasis))
+  assert.ok(b.referenceYears.length&&b.referenceYears.every(Number.isInteger),b.model)
   assert.equal(yearLabel(b).includes('handbook'),b.yearBasis==='handbook')
   assert.deepEqual(b.referenceYears,[...new Set(b.referenceYears)].sort((a,b)=>a-b))
   for(const year of b.referenceYears)assert.ok(getResults({...baseFilter,model:modelFor(b),make:b.make,year:String(year)},null).includes(b))
@@ -47,7 +47,7 @@ for(const make of makes)assert.deepEqual(find(make),getResults({...baseFilter,ma
 assert.equal(baseFilter.sort,'make')
 assert.equal(baseFilter.direction,1)
 const compare = new Intl.Collator('en',{numeric:true}).compare
-for (const sort of ['make','name','edition','type']){
+for (const sort of ['make','name','edition']){
   const key=sort==='name'?'model':sort
   for(const direction of [1,-1]){
     const sorted=getResults({...baseFilter,sort,direction},null)
@@ -82,7 +82,7 @@ for(const [q,expected] of tests) {
 const memory=new Map()
 globalThis.localStorage={getItem:k=>memory.get(k),setItem:(k,v)=>memory.set(k,v)}
 assert.deepEqual(readLocal('saved',[]),[])
-assert.ok(storeLocal('saved',[1,2,25,264]))
+assert.ok(storeLocal('saved',[1,2,25,156,223,264]))
 assert.deepEqual(getResults(baseFilter,readSaved()).map(b=>b.id),[2,25])
 assert.deepEqual(readLocal('saved',[]),[2,25])
 memory.set('tclocs.saved','broken json')
@@ -97,9 +97,9 @@ exportModels([bikes[0]])
 assert.equal(download.download,'TCLOCS-models.csv')
 const csv=await (await fetch(download.href)).text()
 const [header,first]=csv.split('\r\n')
-assert.equal(header,'"Make","Model / family","Reference year","Link type","Manual model / edition","Link URL","Manual library"')
-assert.equal(first,[bikes[0].make,bikes[0].model,yearLabel(bikes[0]),bikes[0].type,bikes[0].edition,bikes[0].url,bikes[0].library].map(s=>'"'+s+'"').join(','))
-console.log('Verified all 202 models, '+tests.size+' distinct searches, sorting, manual links, saved models and CSV export.')
+assert.equal(header,'"Make","Model / family","Reference year","Manual model / edition"')
+assert.equal(first,[bikes[0].make,bikes[0].model,yearLabel(bikes[0]),bikes[0].edition].map(s=>'"'+s+'"').join(','))
+console.log('Verified all 200 models, '+tests.size+' distinct searches, sorting, manual links, saved models and CSV export.')
 
 // Bundle both inspection modules together so the tests exercise the same checklist as the app.
 const inspectionCode=await build({
@@ -236,20 +236,20 @@ for (const bike of bikes){
     }
   }
 }
-assert.equal(tyreMatches('both').length,175)
+assert.equal(tyreMatches('both').length,173)
 assert.equal(tyreMatches('both').length+tyreMatches('missing').length,bikes.length)
 assert.equal(tyreMatches('none').length,0)
 assert.equal(tyreMatches('wear').length,23)
-assert.equal(bikes.filter(b=>completePair(spec.tyreData(b).p)).length,197)
-assert.equal(bikes.filter(b=>completePair(spec.tyreData(b).t)).length,179)
+assert.equal(bikes.filter(b=>completePair(spec.tyreData(b).p)).length,195)
+assert.equal(bikes.filter(b=>completePair(spec.tyreData(b).t)).length,177)
 assert.equal(tyreRows.length,1+bikes.reduce((n,b)=>n+(spec.tyreData(b).p?.length||1)+(spec.tyreData(b).t?.length||1),0))
-assert.ok(tyreRows.every(r=>r.length===12))
+assert.ok(tyreRows.every(r=>r.length===11))
 assert.deepEqual(lookup(401).p[0],['Cold, 0–90 kg','210 kPa (30 psi)','230 kPa (33 psi)'])
 assert.deepEqual(lookup(401).t[0],['Minimum','1.6 mm','1.6 mm'])
 assert.equal(lookup(278).p[1][2],'280 kPa (41 psi)')
 assert.equal(lookup(176).p[0][2],'—')
 for(const id of [379,389,396,398])assert.ok(!lookup(id).p&&lookup(id).reason.includes('conflict'))
-console.log('Checked all 202 tyre records, references, numeric units, load conditions, incomplete entries, coverage filters and CSV rows.')
+console.log('Checked all 200 tyre records, references, numeric units, load conditions, incomplete entries, coverage filters and CSV rows.')
 
 // Oil recommendations are tied to the same stable IDs as the manuals.
 const oilBundle=await build({
@@ -259,9 +259,9 @@ const oilBundle=await build({
 const oil=await import('data:text/javascript;base64,'+Buffer.from(oilBundle.outputFiles[0].contents).toString('base64'))
 assert.deepEqual(Object.keys(oil.oils).map(Number),bikes.map(b=>b.id).sort((a,b)=>a-b))
 const byGrade=(coverage,make='')=>oil.getResults({...baseFilter,mode:'oil',coverage,make},null)
-assert.equal(byGrade('').length,202)
+assert.equal(byGrade('').length,bikes.length)
 const oilRows=oil.oilCSV(bikes)
-assert.equal(oilRows.length,203)
+assert.equal(oilRows.length,bikes.length+1)
 for(const [n,bike] of bikes.entries()){
   const {scope,grade,spec:quality,ref,url,other}=oil.oilData(bike)
   assert.ok(scope && quality && ref && new URL(url).protocol==='https:',bike.model)
@@ -269,9 +269,13 @@ for(const [n,bike] of bikes.entries()){
   if(other)assert.ok(other.ref && new URL(other.url).protocol==='https:')
   assert.equal(oilRows[n+1].length,oilRows[0].length)
   assert.deepEqual(oilRows[n+1].slice(0,5),[bike.make,bike.model,scope,grade,quality])
-  assert.equal(oilRows[n+1][8],url)
+  assert.deepEqual(oilRows[n+1].slice(7),[ref,other?.ref])
   for(const g of grade.slice(4).split(' or '))assert.ok(oil.oilOptions[g]&&oil.matchOil(bike,g))
 }
+// Keep page references in exported data and manual links in the inspection UI.
+exportModels(bikes)
+assert.doesNotMatch(await (await fetch(download.href)).text(),/https?:\/\//i)
+for(const rows of [tyreRows,oilRows])assert.doesNotMatch(JSON.stringify(rows),/https?:\/\//i)
 for(const grade of Object.keys(oil.oilOptions)){
   const exact=bikes.filter(b=>oil.oilData(b).grade.slice(4).split(' or ').includes(grade))
   assert.deepEqual(new Set(byGrade(grade).map(b=>b.id)),new Set(exact.map(b=>b.id)))
@@ -291,5 +295,6 @@ oil.exportOil([bikes[0]])
 assert.equal(download.download,'TCLOCS-engine-oil.csv')
 const oilOut=await (await fetch(download.href)).text()
 assert.equal(oilOut.split('\r\n').length,2)
-assert.ok(oilOut.includes(oil.oils[2].url))
+assert.ok(oilOut.includes(oil.oils[2].ref))
+assert.doesNotMatch(oilOut,/https?:\/\//i)
 console.log('Verified engine oil recommendations, grade filters, handbook references and CSV export for every model.')

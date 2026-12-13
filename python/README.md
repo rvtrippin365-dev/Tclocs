@@ -6,7 +6,7 @@ Run the following from the project root with Python 3.9 or newer. The reader use
 python3 python/tclocs_data.py > motorcycles.json
 ```
 
-The result is a list of 202 motorcycles. Each record includes the original manual link, a nested `oil` record and a nested `tyres` record. The reader checks that the three files cover exactly the same IDs before combining them.
+The result is a list of 200 motorcycles. Each record includes the original manual link, a nested `oil` record and a nested `tyres` record. The reader checks that the three files cover exactly the same IDs before combining them.
 
 ```python
 from python.tclocs_data import load_bikes

@@ -57,7 +57,7 @@ function App() {
   const open=(b)=>navigate(view,'/model/'+b.id)
   const inspect=(b)=>{
     inspections.start(b.id,'',true)
-    navigate('inspections','',true)
+    navigate('inspections','',!!bike)
     window.scrollTo(0,0)
   }
   const showAbout=()=>navigate(view,'/about')
@@ -93,9 +93,9 @@ function App() {
   return <>
     <Header view={view==='tyres'||view==='oil'?'directory':view} {...{go,dark,setDark}} about={showAbout} count={saved.length}/>
     <main className="wrap">
-      {view==='inspections'?<Inspections log={inspections} saved={saved}/>:<Directory key={savedView?'saved':'directory'} {...{savedView,saved,onSave,filters,patch,reset,allRows,open,go}}/>}
+      {view==='inspections'?<Inspections log={inspections} saved={saved}/>:<Directory key={savedView?'saved':'directory'} {...{savedView,saved,onSave,filters,patch,reset,allRows,open,go,inspect}}/>}
     </main>
-    <footer className="wrap"><p>TCLOCS · Motorcycle manuals and pre-ride inspections</p>
+    <footer className="wrap"><p>TCLOCS · Motorcycle directory and pre-ride inspections</p>
       <div><button onClick={showAbout}><Info size={15}/>About TCLOCS</button><OfflineLink/></div>
     </footer>
     {bike && <Details mode={filters.mode} {...{bike,close,saved,onSave,nearby,inspect}} browse={b=>navigate(view,'/model/'+b.id,true)}/>}

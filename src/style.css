@@ -132,11 +132,10 @@ table{width:100%;border-collapse:collapse;text-align:left}
 .model-text strong{font-weight:650;font-size:15.5px;letter-spacing:-.3px}
 .model-text>span{font-size:13px;color:var(--muted);font-weight:450;letter-spacing:-.12px}
 .model-text>span{display:none}
-.manual svg:first-child{color:var(--orange)}
-.manual a{display:inline-flex;align-items:center;gap:8px;line-height:1.35;color:var(--sub);font-weight:520;letter-spacing:-.16px;font-size:13.5px;min-height:36px;border-radius:6px}
-.manual a:hover{color:var(--orange)}
-.manual svg:last-child{color:var(--grey)}
-.manual a:hover svg{color:inherit}
+.row-inspect{gap:7px;min-height:36px;padding:0 12px;border:1px solid var(--border);border-radius:8px;color:var(--text);font-size:13px;font-weight:560;background:var(--panel);box-shadow:var(--shade)}
+.row-inspect svg{color:var(--orange)}
+.row-inspect:hover{border-color:var(--accent);background:var(--pale)}
+.reference-pages{font-size:12px;line-height:1.5;color:var(--muted);margin-top:8px;overflow-wrap:anywhere}
 .actions>div{display:flex;align-items:center;justify-content:flex-end;gap:clamp(10px,1.2vw,18px);padding-right:11px;color:var(--grey)}
 .save.marked{color:var(--orange)}
 .actions .save:not(.marked){color:var(--muted)}

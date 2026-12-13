@@ -13,10 +13,10 @@ export function matchOil(bike,filter){
 }
 export function oilCSV(rows){
   return [
-    ['Make','Model / family','Applies to','Engine oil viscosity','Oil specification','Conditions and notes','Unverified information','Manual reference','Source URL','Additional reference','Additional URL'],
+    ['Make','Model / family','Applies to','Engine oil viscosity','Oil specification','Conditions and notes','Unverified information','Manual reference','Additional reference'],
     ...rows.map(b=>{
-      const {scope,grade,spec,note,reason,ref,url,other}=oilData(b)
-      return [b.make,b.model,scope,grade,spec,note,reason,ref,url,other?.ref,other?.url]
+      const {scope,grade,spec,note,reason,ref,other}=oilData(b)
+      return [b.make,b.model,scope,grade,spec,note,reason,ref,other?.ref]
     })
   ]
 }

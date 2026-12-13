@@ -1,11 +1,11 @@
 import {useRef,useState} from 'react'
-import {ArrowLeft,ArrowRight,ArrowUpRight,BookOpen,Check,ChevronDown,ChevronRight,CircleCheck,ClipboardCheck,Clock3,Download,History,MessageSquarePlus,Motorbike,Plus,TriangleAlert} from 'lucide-react'
+import {ArrowLeft,ArrowRight,ArrowUpRight,BookOpen,Check,ChevronDown,ChevronRight,CircleCheck,ClipboardCheck,Clock3,Copy,Download,History,Library,MessageSquarePlus,Motorbike,Plus,TriangleAlert} from 'lucide-react'
 import {checklist,checklistSource} from './checklist'
 import {BikeDiagram} from './BikeDiagram'
 import {OilPanel} from './Oil'
 import {TyrePanel} from './Tyres'
 import {Logo} from './ui'
-import {ext,linkAction} from './data'
+import {ext,linkAction,modelFor,yearLabel} from './data'
 import {BikePicker,InspectionHistory} from './InspectionDialogs'
 import {amended,answer,counts,endStep,exportInspection,finish,items,recordBike,recordName,resultLabel} from './inspection'
 
@@ -13,28 +13,60 @@ const date = new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'long',year:'n
 const time = new Intl.DateTimeFormat('en-GB',{hour:'2-digit',minute:'2-digit'})
 const issueText = n=>n===1?'1 issue':n+' issues'
 
+function ManualLinks({bike}){
+  const [copied,setCopied]=useState('')
+  async function copy(){
+    try {
+      await navigator.clipboard.writeText(bike.url)
+      setCopied('ok')
+      setTimeout(()=>setCopied(''),1800)
+    } catch {
+      setCopied('manual')
+    }
+  }
+  return <div className="manual-links">
+    <div className="manual-edition">
+      <span>{bike.edition||bike.type}</span>
+      <small>{bike.source}</small>
+    </div>
+    <div className="manual-actions">
+      <a href={bike.url} {...ext} className="guide-link" title={bike.type}>
+        <BookOpen size={16}/>{linkAction(bike)}<ArrowUpRight size={14}/>
+      </a>
+      {bike.library&&<a href={bike.library} {...ext} className="guide-link">
+        <Library size={16}/>Manual library<ArrowUpRight size={14}/>
+      </a>}
+      <button className="icon-button copy" title="Copy manual link" aria-label="Copy manual link" onClick={copy}>
+        {copied==='ok'?<Check size={17}/>:<Copy size={16}/>}
+      </button>
+      <span role="status" className="sr-only">{copied==='ok'?'Manual link copied':''}</span>
+    </div>
+    {copied==='manual'&&<input readOnly aria-label="Copy this manual link" className="copy-input" autoFocus value={bike.url} onFocus={e=>e.target.select()}/>}
+  </div>
+}
+
 function BikeBar({record,patch,choose}){
   const bike=recordBike(record)
   const selected=bike||record.label||record.bikeId
   const complete=!!record.completed
   const details=<>
     {bike?<Logo make={bike.make}/>:<Motorbike size={25}/>}
-    <span>{selected||complete?recordName(record):'Choose motorcycle'}</span>
+    <span>{bike?<>{bike.make} {modelFor(bike)}<small>{yearLabel(bike)}</small></>:selected||complete?recordName(record):'Choose motorcycle'}</span>
     {!complete&&<ChevronDown size={16}/>}
   </>
-  return <div className="panel bike-bar">
-    {complete?<div className="chosen-bike">{details}</div>:
-      <button className="chosen-bike" onClick={choose} aria-label={selected?'Change motorcycle, '+recordName(record):'Choose motorcycle'}>{details}</button>}
-    {bike&&<a href={bike.url} {...ext} className="guide-link" title={[bike.edition,bike.source].filter(Boolean).join(' · ')}>
-      <BookOpen size={16}/>{linkAction(bike)}<ArrowUpRight size={15}/>
-    </a>}
-    {!complete?<div className="mileage">
-      <label htmlFor="odometer">Odometer</label>
-      <div><input type="text" inputMode="decimal" placeholder="Optional" id="odometer" maxLength={10} value={record.mileage}
-        onChange={e=>{const v=e.target.value.replace(',','.');if(/^(?:\d{1,8}(?:\.\d{0,1})?)?$/.test(v))patch({mileage:v})}}/>
-        <select aria-label="Distance unit" value={record.unit} onChange={e=>patch({unit:e.target.value})}><option>mi</option><option>km</option></select>
-      </div>
-    </div>:record.mileage&&<span className="final-mileage">Odometer <strong>{record.mileage} {record.unit}</strong></span>}
+  return <div className="panel">
+    <div className="bike-bar">
+      {complete?<div className="chosen-bike">{details}</div>:
+        <button className="chosen-bike" onClick={choose} aria-label={selected?'Change motorcycle, '+recordName(record):'Choose motorcycle'}>{details}</button>}
+      {!complete?<div className="mileage">
+        <label htmlFor="odometer">Odometer</label>
+        <div><input type="text" inputMode="decimal" placeholder="Optional" id="odometer" maxLength={10} value={record.mileage}
+          onChange={e=>{const v=e.target.value.replace(',','.');if(/^(?:\d{1,8}(?:\.\d{0,1})?)?$/.test(v))patch({mileage:v})}}/>
+          <select aria-label="Distance unit" value={record.unit} onChange={e=>patch({unit:e.target.value})}><option>mi</option><option>km</option></select>
+        </div>
+      </div>:record.mileage&&<span className="final-mileage">Odometer <strong>{record.mileage} {record.unit}</strong></span>}
+    </div>
+    {bike&&<ManualLinks key={bike.id} bike={bike}/>}
   </div>
 }
 

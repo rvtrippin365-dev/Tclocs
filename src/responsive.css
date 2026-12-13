@@ -17,7 +17,6 @@
   .model-button{gap:14px}
   .model-text strong{font-size:15px}
   .model-text>span{font-size:12.5px}
-  .manual a{font-size:13px;gap:6px}
   .models td{height:73px}
 }
 @media(max-width:995px){
@@ -62,7 +61,6 @@
   .hero p{max-width:53%;line-height:1.4}
   .hero .search{margin-top:17px;height:46px}
   .models td:first-child,.models th:first-child{padding-left:14px}
-  .models .manual svg:first-child{display:none}
   .models .make div{gap:8px}
   .toolbar .select:not(.mobile-sort) svg:first-child{display:none}
   .utilities .about span{display:none}
@@ -123,10 +121,8 @@
   .models .model{grid-area:1/2}
   .models .actions{grid-area:1/3}
   .models .actions>div{padding:0;justify-content:center}
-  .models .manual{grid-area:2/2/3/4}
-  .models .manual a{font-size:12.5px;min-height:32px;gap:6px;font-weight:550}
-  .models .manual svg{width:14px}
-  .models .manual svg:first-child{display:block}
+  .models .inspect-cell{grid-area:2/2/3/4}
+  .models .row-inspect{box-shadow:none;border:0;background:none;padding:0;min-height:32px;gap:6px;font-size:12.5px;color:var(--orange)}
   .model-text strong{font-size:15.5px}
   .model-text>span{display:block;font-size:12.5px}
   .models .save{height:40px;width:40px}
@@ -144,12 +140,6 @@
   .identity .make-label{gap:5px;font-size:13px}
   .identity h2,.about-content h2{font-size:22px}
   .identity .save-large{padding:0 8px;font-size:12.5px;gap:5px}
-  .manual-card{padding:15px}
-  .manual-heading{flex-wrap:wrap;gap:7px}
-  .manual-card small{font-size:11.5px}
-  .manual-actions .copy span,.manual-actions .outline svg:first-child:not(:last-child){display:none}
-  .manual-actions>*{font-size:12px;padding:0 10px}
-  .manual-actions{gap:7px}
   .drawer-body h3{font-size:15.5px}
   .about-content dl{padding:15px;font-size:12px}
   .toast{min-width:auto;width:max-content}
@@ -167,8 +157,6 @@
   .models .model-text strong{font-size:15px}
   .hero .search input::placeholder{font-size:13px}
   .drawer{--pad:16px}
-  .manual-actions .outline,.manual-actions .primary{padding:0 8px;gap:4px}
-  .manual-actions .copy{padding-inline:8px}
   .drawer-body>section+section{padding-top:21px;margin-top:22px}
 }
 @media(max-width:380px){
@@ -192,7 +180,6 @@
   .pagination nav{gap:1px}
   .pagination nav button{min-width:28px}
   .drawer{--pad:13px}
-  .manual-card{padding:12px}
   .drawer-body .identity .save{font-size:0;gap:0;height:34px}
   .identity h2{font-size:20px}
 }

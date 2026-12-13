@@ -17,14 +17,11 @@ export const nameFor=b=>b.make+' '+b.model
 export const modelFor=b=>b.model.replace(/ · (?:19|20)\d{2}$/,'')
 export const yearLabel=b=>{
   const years=b.referenceYears
-  if(!years.length)return 'Undated'
   const label=years.length===1?String(years[0]):years[0]+'–'+years.at(-1)
   return label+(b.yearBasis==='handbook'?' handbook':'')
 }
 export function yearOptions(rows){
-  const years=[...new Set(rows.flatMap(b=>b.referenceYears))].sort((a,b)=>b-a).map(String)
-  if(rows.some(b=>!b.referenceYears.length))years.push('undated')
-  return years
+  return [...new Set(rows.flatMap(b=>b.referenceYears))].sort((a,b)=>b-a).map(String)
 }
 const index=new Map(bikes.map(b=>[b.id,{
   model:normalise(b.model),
@@ -39,7 +36,7 @@ export function getResults(filters, saved) {
   let results = bikes.filter(b=> {
     if ((saved && !saved.includes(b.id)) || (make && make!==b.make)) return false
     if(model && modelFor(b)!==model)return false
-    if(year && (year==='undated'?b.referenceYears.length>0:!b.referenceYears.includes(Number(year))))return false
+    if(year && !b.referenceYears.includes(Number(year)))return false
     if(filters.mode==='oil' && !matchOil(b,filters.coverage))return false
     if(filters.mode==='tyres' && !matchTyres(b,filters.coverage)) return false
     return true
@@ -56,7 +53,7 @@ export function getResults(filters, saved) {
       results=compact.length?compact:results.filter(b=>terms.every(term=>index.get(b.id).fullName.includes(term)))
     }
   }
-  const key = sort==='name' ? 'model' : ['edition','type'].includes(sort) ? sort : 'make'
+  const key = sort==='name' ? 'model' : sort==='edition' ? sort : 'make'
   return results.sort((a,b)=>{
     if(filters.mode==='tyres'){
       const available=Number(matchTyres(b,'any'))-Number(matchTyres(a,'any'))
@@ -96,8 +93,8 @@ export function downloadCSV(rows,filename) {
 }
 export function exportModels(rows) {
   downloadCSV([
-    ['Make','Model / family','Reference year','Link type','Manual model / edition','Link URL','Manual library'],
-    ...rows.map(b=>[b.make,b.model,yearLabel(b),b.type,b.edition,b.url,b.library])
+    ['Make','Model / family','Reference year','Manual model / edition'],
+    ...rows.map(b=>[b.make,b.model,yearLabel(b),b.edition])
   ],'TCLOCS-models')
 }
 export const exportOil=rows=>downloadCSV(oilCSV(rows),'TCLOCS-engine-oil')

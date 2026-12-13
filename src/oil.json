@@ -700,14 +700,6 @@
     "ref": "PDF p. 137 (printed p. 135)",
     "url": "https://manuals.bmw-motorrad.com/manuals/BA-Extern/IN/BA-INTERNET-COM/PDF/F_0B02_RM_0612_F800GS_01.pdf#page=137"
   },
-  "156": {
-    "grade": "SAE 10W-40",
-    "note": "Avoid oils labelled “Energy Conserving”. If unavailable, select an alternative from the manual’s temperature chart.",
-    "ref": "ManualsLib pp. 11–12",
-    "scope": "DL1000",
-    "spec": "API SF or SG, or API SH or SJ with JASO MA",
-    "url": "https://www.manualslib.com/manual/759936/Suzuki-Dl1000.html?page=11#manual"
-  },
   "159": {
     "grade": "SAE 10W-40",
     "spec": "API SG, SH, SJ, SL or SM · JASO MA, MA1 or MA2",
@@ -979,14 +971,6 @@
     "scope": "Softail Standard (FXST) (International) · 2024",
     "ref": "Engine Lubrication, Table 1",
     "url": "https://serviceinfo.harley-davidson.com/sip/service/procedure/2239516353231396657/BLAISE/480830/en_US?uid=480830&nid=5729"
-  },
-  "223": {
-    "grade": "SAE 10W-40",
-    "spec": "High-detergent oil · Meets or exceeds API SE, SF or SG",
-    "note": "The chart shows 10W-40 from about −10 °C to above 40 °C. Check the ambient temperature chart for other grades.",
-    "scope": "XL1000V Varadero · Montesa Honda edition",
-    "ref": "ManualsLib p. 102",
-    "url": "https://www.manualslib.com/manual/1332055/Honda-Xl1000v-Varadero.html?page=102#manual"
   },
   "225": {
     "grade": "SAE 10W-40 or 10W-50",

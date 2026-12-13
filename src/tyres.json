@@ -2015,29 +2015,6 @@
     "url": "https://www.manualslib.com/manual/2129681/Bmw-F-800-Gs-2012.html?page=141#manual",
     "reason": "No numeric tread limit was verified."
   },
-  "156": {
-    "p": [
-      [
-        "Cold, solo",
-        "250 kPa (36 psi)",
-        "250 kPa (36 psi)"
-      ],
-      [
-        "Cold, with passenger",
-        "250 kPa (36 psi)",
-        "280 kPa (41 psi)"
-      ]
-    ],
-    "t": [
-      [
-        "Replace below",
-        "1.6 mm",
-        "2.0 mm"
-      ]
-    ],
-    "url": "https://www.manualslib.com/manual/759936/Suzuki-Dl1000.html?page=82#manual",
-    "ref": "ManualsLib p. 82"
-  },
   "159": {
     "p": [
       [
@@ -2796,25 +2773,6 @@
     "note": "Above 20 °C or after riding, use the temperature adjustments in Table 2. Recheck cold after at least two hours.",
     "ref": "Checking Tire Pressure and Inspecting Tires, Tables 1–2 and Inspecting Tires",
     "url": "https://serviceinfo.harley-davidson.com/sip/content/document/view?id=2002619434022838739"
-  },
-  "223": {
-    "p": [
-      [
-        "Cold",
-        "250 kPa (36 psi)",
-        "280 kPa (41 psi)"
-      ]
-    ],
-    "t": [
-      [
-        "Minimum",
-        "1.5 mm",
-        "2.0 mm"
-      ]
-    ],
-    "wear": "Replace before the centre tread reaches the minimum depth.",
-    "ref": "ManualsLib pp. 52, 53",
-    "url": "https://www.manualslib.com/manual/1332055/Honda-Xl1000v-Varadero.html?page=52#manual"
   },
   "225": {
     "p": [

@@ -25,11 +25,11 @@ export const tyreSource=b=>tyreData(b).url||b.url
 export const tyreScope=b=>tyreData(b).scope||b.edition||b.model
 export function tyreCSV(rows){
   return [
-    ['Make','Model / family','Applies to','Specification','Condition or limit','Front','Rear','Wear guidance','Notes','Unverified information','Source pages','Source or lookup'],
+    ['Make','Model / family','Applies to','Specification','Condition or limit','Front','Rear','Wear guidance','Notes','Unverified information','Source pages'],
     ...rows.flatMap(b=>{
       const {p,t,wear,note,reason,ref}=tyreData(b)
       const section=(kind,data)=> (data||[['','','']]).map(row=>[
-        b.make,b.model,tyreScope(b),kind,...row,wear,note,reason,ref,tyreSource(b)
+        b.make,b.model,tyreScope(b),kind,...row,wear,note,reason,ref
       ])
       return [...section('Tyre pressure',p),...section('Tread depth',t)]
     })

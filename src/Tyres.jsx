@@ -19,12 +19,12 @@ function Values({title,rows}){
     )}</tbody>
   </table>
 }
-function Specification({bike}){
+function Specification({bike,inspection=false}){
   const {p,t,wear,reason,note,ref}=tyreData(bike)
   if(!p&&!t&&!wear)return <div className="tyre-unavailable">
     <strong>Pressure and tread depth unverified</strong>
     <p>{reason}</p>
-    {ref&&<Source bike={bike}/>}
+    {ref&&<Source bike={bike} inspection={inspection}/>}
   </div>
   return <div className="tyre-content">
     <div className="tyre-scope"><span>Applies to</span> {tyreScope(bike)}</div>
@@ -33,10 +33,11 @@ function Specification({bike}){
     {t?<Values title="Tread depth" rows={t}/>:<div className="tyre-none">Tread depth <span>No verified figure</span></div>}
     {wear&&<p className="wear-advice">{wear}</p>}
     {reason&&reason!=='No numeric tread limit was verified.'&&reason!==note&&<p className="tyre-reason">{reason}</p>}
-    <Source bike={bike}/>
+    <Source bike={bike} inspection={inspection}/>
   </div>
 }
-function Source({bike}){
+function Source({bike,inspection}){
+  if(!inspection)return <p className="reference-pages">{tyreData(bike).ref}</p>
   return <a className="tyre-source" href={tyreSource(bike)} {...ext}><BookOpen size={15}/><span>{tyreData(bike).ref}</span><ArrowUpRight size={14}/></a>
 }
 function Caution(){
@@ -47,7 +48,7 @@ export function TyrePanel({bike,inspection=false}){
   const {p,t,wear}=tyreData(bike)
   return <details key={bike.id} open={true} className={'tyre-panel'+(inspection?' panel inspect-tyres':'')}>
     <summary><Gauge size={19}/>Tyre specifications<ChevronDown size={17}/></summary>
-    <Specification bike={bike}/>
+    <Specification bike={bike} inspection={inspection}/>
     {(p||t||wear)?<Caution/>:<p className="tyre-caution">Check the matching handbook and the pressure label on the bike before riding.</p>}
   </details>
 }
