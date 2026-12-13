@@ -1,6 +1,6 @@
 import {ArrowUpRight,BookOpen,ChevronDown,ChevronRight,Gauge,Info} from 'lucide-react'
 import {ext,modelFor,nameFor,yearLabel} from './data'
-import {Logo,Save} from './ui'
+import {Logo} from './ui'
 import {tyreData,tyreScope,tyreSource} from './tyreData'
 
 function Reading({value}){
@@ -52,16 +52,13 @@ export function TyrePanel({bike,inspection=false}){
     {(p||t||wear)?<Caution/>:<p className="tyre-caution">Check the matching handbook and the pressure label on the bike before riding.</p>}
   </details>
 }
-export function TyreList({rows,open,saved,onSave}){
+export function TyreList({rows,open}){
   return <div className="tyre-list">
     <Caution/>
     {rows.map(b=><article className="tyre-entry" key={b.id}>
-      <div className="tyre-id">
-        <button className="tyre-name" onClick={()=>open(b)} aria-label={'View '+nameFor(b)+' details'}>
-          <Logo make={b.make}/><span>{b.make} · {yearLabel(b)}<strong>{modelFor(b)}</strong></span><ChevronRight size={16}/>
-        </button>
-        <Save bike={b} saved={saved} onSave={onSave}/>
-      </div>
+      <button className="tyre-name" onClick={()=>open(b)} aria-label={'View '+nameFor(b)+' details'}>
+        <Logo make={b.make}/><span>{b.make} · {yearLabel(b)}<strong>{modelFor(b)}</strong></span><ChevronRight size={16}/>
+      </button>
       <Specification bike={b}/>
     </article>)}
   </div>

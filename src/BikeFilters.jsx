@@ -2,9 +2,9 @@ import {CalendarDays} from 'lucide-react'
 import {Select} from './ui'
 import {baseFilter,getResults,modelFor,yearOptions} from './data'
 
-export function BikeFilters({filters,patch,saved=null}){
+export function BikeFilters({filters,patch}){
   const {make,model,year,query}=filters
-  const options=getResults({...baseFilter,query},saved)
+  const options=getResults({...baseFilter,query})
   const makes=[...new Set(options.map(b=>b.make))]
   const byMake=make?options.filter(b=>b.make===make):options
   const models=[...new Set(byMake.map(modelFor))]

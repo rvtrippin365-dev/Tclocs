@@ -1,7 +1,6 @@
 import {useEffect,useRef} from 'react'
-import {Bookmark, ClipboardCheck, ChevronDown, LayoutGrid, Moon, Search, Sun, X} from 'lucide-react'
+import {ClipboardCheck, ChevronDown, LayoutGrid, Moon, Search, Sun, X} from 'lucide-react'
 import {logos} from 'app-assets'
-import {nameFor} from './data'
 
 export function Wordmark(){
   return <span className="wordmark" aria-label="TCLOCS">
@@ -10,13 +9,13 @@ export function Wordmark(){
     </svg><strong>TCLOCS</strong>
   </span>
 }
-export function Header({view,go,count,dark,setDark}){
+export function Header({view,go,dark,setDark}){
   return <header className="header"><div className="wrap navbar">
     <button className="brand-button" aria-label="TCLOCS home" onClick={()=>go('directory',true)}><Wordmark/></button>
     <nav aria-label="Main navigation">
-      {[[LayoutGrid,'directory','Directory'],[ClipboardCheck,'inspections','Inspections'],[Bookmark,'saved','Saved']].map(([Icon,key,label])=>
+      {[[LayoutGrid,'directory','Directory'],[ClipboardCheck,'inspections','Inspections']].map(([Icon,key,label])=>
         <button key={key} aria-current={view===key?'page':undefined} onClick={()=>go(key)}>
-          <Icon size={18}/>{label}{key==='saved' && count>0 && <span className="saved-count">{count}</span>}
+          <Icon size={18}/>{label}
         </button>)}
     </nav>
     <button className="icon-button theme" aria-label={dark?'Switch to light mode':'Switch to dark mode'} title={dark?'Light mode':'Dark mode'} onClick={()=>setDark(!dark)}>
@@ -30,14 +29,6 @@ export function Logo({make}){
   return <span className={'logo '+(logos[make]?'':'initials')} aria-hidden="true">
     {logos[make]?<img src={logos[make]} alt=""/>:(letters.length>1?letters:make.slice(0,2)).toUpperCase()}
   </span>
-}
-export function Save({bike,saved,onSave,withText=false}){
-  const active=saved.includes(bike.id)
-  const label=active?'Remove '+nameFor(bike)+' from saved':'Save '+nameFor(bike)
-  return <button className={(withText?'outline save-large':'icon-button')+' save'+(active?' marked':'')} aria-pressed={active}
-      aria-label={label} title={label} onClick={e=>{e.stopPropagation();onSave(bike)}}>
-    <Bookmark size={19} fill={active?'currentColor':'none'}/>{withText && (active?'Saved':'Save')}
-  </button>
 }
 export function SearchBox({value,update,children}){
   const input=useRef(null)
@@ -55,10 +46,10 @@ export function SearchBox({value,update,children}){
   return <div className="search" role="search">
     <Search size={21}/>
     <input ref={input} type="search" value={value} onChange={e=>update(e.target.value)}
-      aria-label="Search by make or model" placeholder={children?'Make or model…':'Search by make or model…'}
+      aria-label="Search by make or model" placeholder="Make or model…"
       spellCheck="false" autoComplete="off"
       onKeyDown={e=>{if(e.key==='Escape'){e.preventDefault();update('')} if(e.key==='Enter')e.target.blur()}}/>
-    {value?<button className="icon-button" aria-label="Clear search" onClick={()=>{update('');input.current.focus()}}><X size={19}/></button>:!children&&<kbd>/</kbd>}
+    {value&&<button className="icon-button" aria-label="Clear search" onClick={()=>{update('');input.current.focus()}}><X size={19}/></button>}
     {children}
   </div>
 }

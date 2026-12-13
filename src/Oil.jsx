@@ -1,7 +1,7 @@
 import {ArrowUpRight,BookOpen,ChevronDown,ChevronRight,Droplet} from 'lucide-react'
 import {ext,modelFor,nameFor,yearLabel} from './data'
 import {oilData} from './oilData'
-import {Logo,Save} from './ui'
+import {Logo} from './ui'
 
 function Guidance(){
   return <p className="oil-guidance">Match the engine, year and market to your bike. Check the manual for temperature limits and alternative grades.</p>
@@ -31,16 +31,13 @@ export function OilPanel({bike,inspection=false}){
     <Guidance/>
   </details>
 }
-export function OilList({rows,open,saved,onSave}){
+export function OilList({rows,open}){
   return <section className="oil-list" aria-label="Engine oil specifications">
     <Guidance/>
     {rows.map(b=><article className="oil-entry" key={b.id}>
-      <div className="oil-id">
-        <button className="oil-name" onClick={()=>open(b)} aria-label={'View '+nameFor(b)+' details'}>
-          <Logo make={b.make}/><span>{b.make} · {yearLabel(b)}<strong>{modelFor(b)}</strong></span><ChevronRight size={16}/>
-        </button>
-        <Save bike={b} saved={saved} onSave={onSave}/>
-      </div>
+      <button className="oil-name" onClick={()=>open(b)} aria-label={'View '+nameFor(b)+' details'}>
+        <Logo make={b.make}/><span>{b.make} · {yearLabel(b)}<strong>{modelFor(b)}</strong></span><ChevronRight size={16}/>
+      </button>
       <Recommendation bike={b}/>
     </article>)}
   </section>

@@ -1,15 +1,14 @@
 import {ChevronLeft, ChevronRight, ClipboardCheck} from 'lucide-react'
-import {Logo,Modal,Save} from './ui'
+import {Logo,Modal} from './ui'
 import {TyrePanel} from './Tyres'
 import {OilPanel} from './Oil'
 import {modelFor,yearLabel} from './data'
 
-function ModelContent({bike,saved,onSave,inspect,mode}){
+function ModelContent({bike,inspect,mode}){
   return <div className="drawer-body">
     <div className="identity">
       <Logo make={bike.make}/>
       <div><div className="make-label">{bike.make} · {yearLabel(bike)}</div><h2>{modelFor(bike)}</h2></div>
-      <Save withText {...{bike,saved,onSave}}/>
     </div>
     <button className="inspect-model" onClick={()=>inspect(bike)}>
       <ClipboardCheck size={19}/>Inspect this motorcycle<ChevronRight size={17}/>
@@ -20,7 +19,7 @@ function ModelContent({bike,saved,onSave,inspect,mode}){
   </div>
 }
 
-export function Details({bike,mode,saved,onSave,close,nearby,browse,inspect}){
+export function Details({bike,mode,close,nearby,browse,inspect}){
   const index=nearby.indexOf(bike)
   const controls=index===-1?null:<>
     <button className="icon-button" title="Previous model" aria-label="Previous model" disabled={index<=0} onClick={()=>browse(nearby[index-1])}><ChevronLeft size={20}/></button>
@@ -28,6 +27,6 @@ export function Details({bike,mode,saved,onSave,close,nearby,browse,inspect}){
     <i/>
   </>
   return <Modal title="Model details" close={close} actions={controls}>
-    <ModelContent key={bike.id} {...{bike,mode,saved,onSave,inspect}}/>
+    <ModelContent key={bike.id} {...{bike,mode,inspect}}/>
   </Modal>
 }

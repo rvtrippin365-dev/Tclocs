@@ -2,19 +2,17 @@ import assert from 'node:assert/strict'
 import {build} from 'esbuild'
 
 const code = await build({entryPoints:['src/data.js'], bundle:true, write:false, format:'esm',platform:'node'})
-const {bikes,bikesById,readSaved,baseFilter,getResults,modelFor,yearOptions,yearLabel,makes,isDirect,normalise,linkAction,exportModels,readLocal,storeLocal}=await import('data:text/javascript;base64,'+Buffer.from(code.outputFiles[0].contents).toString('base64'))
-const find = query=>getResults({...baseFilter,query},null)
+const {bikes,bikesById,baseFilter,getResults,modelFor,yearOptions,yearLabel,makes,isDirect,normalise,linkAction,exportModels,readLocal,storeLocal}=await import('data:text/javascript;base64,'+Buffer.from(code.outputFiles[0].contents).toString('base64'))
+const find = query=>getResults({...baseFilter,query})
 assert.equal(bikes.length,200)
 assert.equal(makes.length,13)
 assert.equal(new Set(bikes.map(b=>b.type)).size,6)
 assert.equal(bikes.filter(b=>b.library).length,175)
 assert.equal(bikes.filter(isDirect).length,180)
 assert.ok(!('type' in baseFilter))
-assert.equal(getResults(baseFilter,null).length,bikes.length)
+assert.equal(getResults(baseFilter).length,bikes.length)
 assert.equal(bikes.filter(b=>b.type==='Model search').length,0)
-assert.equal(getResults({...baseFilter,make:'Honda'},null).length,37)
-assert.deepEqual(getResults(baseFilter,[]),[])
-assert.deepEqual(getResults({...baseFilter,make:'BMW'},[1,2,3]),[bikes[0]])
+assert.equal(getResults({...baseFilter,make:'Honda'}).length,37)
 assert.equal(find('this-is-not-a-motorcycle').length,0)
 for(const [q,id] of Object.entries({'R 1200 R':321,'Yamaha MT07':25,'CB750 Hornet':275,'MT-03':401,'TMAX 530':278})){
   assert.deepEqual(find(q).map(b=>b.id),[id],q)
@@ -22,14 +20,12 @@ for(const [q,id] of Object.entries({'R 1200 R':321,'Yamaha MT07':25,'CB750 Horne
 assert.deepEqual(find('Ninja ZX-6R').map(b=>b.model),['Ninja ZX-6R · 2002','Ninja ZX-6R · 2024'])
 const zx={...baseFilter,make:'Kawasaki',model:'Ninja ZX-6R'}
 assert.equal(modelFor(bikesById.get(53)),zx.model)
-assert.deepEqual(yearOptions(getResults(zx,null)),['2024','2002'])
+assert.deepEqual(yearOptions(getResults(zx)),['2024','2002'])
 for(const mode of ['directory','tyres','oil']){
-  assert.deepEqual(getResults({...zx,mode,year:'2002'},null).map(b=>b.id),[53])
-  assert.deepEqual(getResults({...zx,mode,year:'2024'},null).map(b=>b.id),[32])
-  assert.deepEqual(getResults({...zx,mode,year:'2024'},[53]),[])
-  assert.deepEqual(getResults({...zx,mode,year:'2024'},[53,32]).map(b=>b.id),[32])
+  assert.deepEqual(getResults({...zx,mode,year:'2002'}).map(b=>b.id),[53])
+  assert.deepEqual(getResults({...zx,mode,year:'2024'}).map(b=>b.id),[32])
 }
-const deauville=getResults({...baseFilter,make:'Honda',model:'NT650V Deauville',year:'2001'},null)
+const deauville=getResults({...baseFilter,make:'Honda',model:'NT650V Deauville',year:'2001'})
 assert.equal(deauville.length,1)
 assert.equal(yearLabel(deauville[0]),'1998–2005')
 assert.ok(yearOptions(bikes).every(year=>/^\d{4}$/.test(year)))
@@ -39,18 +35,18 @@ for(const b of bikes){
   assert.ok(b.referenceYears.length&&b.referenceYears.every(Number.isInteger),b.model)
   assert.equal(yearLabel(b).includes('handbook'),b.yearBasis==='handbook')
   assert.deepEqual(b.referenceYears,[...new Set(b.referenceYears)].sort((a,b)=>a-b))
-  for(const year of b.referenceYears)assert.ok(getResults({...baseFilter,model:modelFor(b),make:b.make,year:String(year)},null).includes(b))
+  for(const year of b.referenceYears)assert.ok(getResults({...baseFilter,model:modelFor(b),make:b.make,year:String(year)}).includes(b))
 }
 assert.equal(bikesById.get(278).model,'TMAX 530')
 assert.equal(new Set(bikes.map(b=>b.make+' '+b.model)).size,bikes.length)
-for(const make of makes)assert.deepEqual(find(make),getResults({...baseFilter,make},null))
+for(const make of makes)assert.deepEqual(find(make),getResults({...baseFilter,make}))
 assert.equal(baseFilter.sort,'make')
 assert.equal(baseFilter.direction,1)
 const compare = new Intl.Collator('en',{numeric:true}).compare
 for (const sort of ['make','name','edition']){
   const key=sort==='name'?'model':sort
   for(const direction of [1,-1]){
-    const sorted=getResults({...baseFilter,sort,direction},null)
+    const sorted=getResults({...baseFilter,sort,direction})
     assert.equal(sorted.length,bikes.length)
     for(let i=1;i<sorted.length;i++){
       const a=sorted[i-1], b=sorted[i]
@@ -81,12 +77,11 @@ for(const [q,expected] of tests) {
 
 const memory=new Map()
 globalThis.localStorage={getItem:k=>memory.get(k),setItem:(k,v)=>memory.set(k,v)}
-assert.deepEqual(readLocal('saved',[]),[])
-assert.ok(storeLocal('saved',[1,2,25,156,223,264]))
-assert.deepEqual(getResults(baseFilter,readSaved()).map(b=>b.id),[2,25])
-assert.deepEqual(readLocal('saved',[]),[2,25])
-memory.set('tclocs.saved','broken json')
-assert.deepEqual(readLocal('saved',[]),[])
+assert.equal(readLocal('dark',false),false)
+assert.ok(storeLocal('dark',true))
+assert.equal(readLocal('dark',false),true)
+memory.set('tclocs.dark','broken json')
+assert.equal(readLocal('dark',false),false)
 
 let download
 globalThis.document={createElement:tag=>{
@@ -99,7 +94,7 @@ const csv=await (await fetch(download.href)).text()
 const [header,first]=csv.split('\r\n')
 assert.equal(header,'"Make","Model / family","Reference year","Manual model / edition"')
 assert.equal(first,[bikes[0].make,bikes[0].model,yearLabel(bikes[0]),bikes[0].edition].map(s=>'"'+s+'"').join(','))
-console.log('Verified all 200 models, '+tests.size+' distinct searches, sorting, manual links, saved models and CSV export.')
+console.log('Verified all 200 models, '+tests.size+' distinct searches, sorting, manual links, display preferences and CSV export.')
 
 // Bundle both inspection modules together so the tests exercise the same checklist as the app.
 const inspectionCode=await build({
@@ -216,7 +211,7 @@ const specBundle=await build({
 })
 const spec=await import('data:text/javascript;base64,'+Buffer.from(specBundle.outputFiles[0].contents).toString('base64'))
 const lookup=(id)=>spec.tyreData(spec.bikesById.get(id))
-const tyreMatches=coverage=>spec.getResults({...baseFilter,mode:'tyres',coverage},null)
+const tyreMatches=coverage=>spec.getResults({...baseFilter,mode:'tyres',coverage})
 const tyreRows=spec.tyreCSV(bikes)
 const completePair=table=>!!table?.length && table.every(row=>row[1]!=='—'&&row[2]!=='—')
 for (const bike of bikes){
@@ -258,7 +253,7 @@ const oilBundle=await build({
 })
 const oil=await import('data:text/javascript;base64,'+Buffer.from(oilBundle.outputFiles[0].contents).toString('base64'))
 assert.deepEqual(Object.keys(oil.oils).map(Number),bikes.map(b=>b.id).sort((a,b)=>a-b))
-const byGrade=(coverage,make='')=>oil.getResults({...baseFilter,mode:'oil',coverage,make},null)
+const byGrade=(coverage,make='')=>oil.getResults({...baseFilter,mode:'oil',coverage,make})
 assert.equal(byGrade('').length,bikes.length)
 const oilRows=oil.oilCSV(bikes)
 assert.equal(oilRows.length,bikes.length+1)

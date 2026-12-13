@@ -1,6 +1,5 @@
 import {useEffect,useMemo,useState} from 'react'
 import {createRoot} from 'react-dom/client'
-import {BookmarkCheck} from 'lucide-react'
 import './style.css'
 import {Header} from './ui'
 import {Directory} from './Directory'
@@ -14,27 +13,24 @@ import './tyres.css'
 import './oil.css'
 import './bikeFilters.css'
 import './vin.css'
-import {baseFilter,bikesById,getResults,nameFor,readLocal,readSaved,storeLocal} from './data'
+import {baseFilter,bikesById,getResults,nameFor,readLocal,storeLocal} from './data'
 
 function routeInfo(){
-  const [,view='directory',id]=location.hash.match(/^#(directory|tyres|oil|saved|inspections)(?:\/model\/(\d+))?$/)||[]
+  const [,view='directory',id]=location.hash.match(/^#(directory|tyres|oil|inspections)(?:\/model\/(\d+))?$/)||[]
   return {view,bike:id?bikesById.get(Number(id)):null}
 }
 function App() {
   const [route,setRoute]=useState(routeInfo)
   const {view,bike}=route
   const [dark,setDark]=useState(()=>readLocal('dark',false))
-  const [filtersByView,setFilters]=useState({directory:baseFilter,tyres:{...baseFilter,mode:'tyres'},oil:{...baseFilter,mode:'oil'},saved:baseFilter})
-  const [saved,setSaved]=useState(readSaved)
-  const [message,setMessage]=useState(null)
+  const [filtersByView,setFilters]=useState({directory:baseFilter,tyres:{...baseFilter,mode:'tyres'},oil:{...baseFilter,mode:'oil'}})
   const inspections=useInspectionLog()
-  const savedView=view==='saved'
   const filters=filtersByView[view]||baseFilter
-  const allRows=useMemo(()=>getResults(filters,savedView?saved:null),[filters,savedView,saved])
+  const allRows=useMemo(()=>getResults(filters),[filters])
   const nearby=allRows
   const setForView=(view,filters)=>setFilters(old=>({...old,[view]:filters}))
   const patch=values=>{
-    const target=savedView?'saved':values.mode||view
+    const target=values.mode||view
     setForView(target,{...filters,page:1,...values})
     if(target!==view)navigate(target)
   }
@@ -61,21 +57,11 @@ function App() {
     navigate('inspections','',!!bike)
     window.scrollTo(0,0)
   }
-  const onSave=(b)=>{
-    const active=saved.includes(b.id)
-    const list=active?saved.filter(n=>n!==b.id):[...saved,b.id]
-    setSaved(list)
-    const stored=storeLocal('saved',list)
-    const note=stored?(active?'Removed from saved':b.make+' '+b.model+' saved'):'Bookmarks are only available in this session.'
-    setMessage({text:note})
-  }
   useEffect(()=>{
     const handle=()=>setRoute(routeInfo())
-    const sync=e=>{if(e.key==='tclocs.saved')setSaved(readSaved())}
     window.addEventListener('popstate',handle)
     window.addEventListener('hashchange',handle)
-    window.addEventListener('storage',sync)
-    return ()=>{window.removeEventListener('popstate',handle);window.removeEventListener('hashchange',handle);window.removeEventListener('storage',sync)}
+    return ()=>{window.removeEventListener('popstate',handle);window.removeEventListener('hashchange',handle)}
   },[])
   useEffect(()=>{
     document.documentElement.dataset.theme=dark?'dark':'light'
@@ -83,21 +69,15 @@ function App() {
     storeLocal('dark',dark)
   },[dark])
   useEffect(()=>{
-    document.title='TCLOCS · '+(bike?nameFor(bike):view==='directory'?'Motorcycle Directory':view==='oil'?'Engine oil':view==='tyres'?'Tyre specifications':view==='inspections'?'Inspections':'Saved motorcycles')
+    document.title='TCLOCS · '+(bike?nameFor(bike):view==='directory'?'Motorcycle Directory':view==='oil'?'Engine oil':view==='tyres'?'Tyre specifications':'Inspections')
   },[route])
-  useEffect(()=>{
-    if(!message)return
-    const timer=setTimeout(()=>setMessage(null),2100)
-    return ()=>clearTimeout(timer)
-  },[message])
   return <>
-    <Header view={view==='tyres'||view==='oil'?'directory':view} {...{go,dark,setDark}} count={saved.length}/>
+    <Header view={view==='tyres'||view==='oil'?'directory':view} {...{go,dark,setDark}}/>
     <main className="wrap">
-      {view==='inspections'?<Inspections log={inspections} saved={saved}/>:<Directory key={savedView?'saved':'directory'} {...{savedView,saved,onSave,filters,patch,reset,allRows,open,go,inspect}}/>}
+      {view==='inspections'?<Inspections log={inspections}/>:<Directory {...{filters,patch,reset,allRows,open,inspect}}/>}
     </main>
     <footer className="wrap"><p>TCLOCS · Motorcycle directory and pre-ride inspections</p></footer>
-    {bike && <Details mode={filters.mode} {...{bike,close,saved,onSave,nearby,inspect}} browse={b=>navigate(view,'/model/'+b.id,true)}/>}
-    {!bike && message && <div className="toast" role="status"><BookmarkCheck size={18}/>{message.text}</div>}
+    {bike && <Details mode={filters.mode} {...{bike,close,nearby,inspect}} browse={b=>navigate(view,'/model/'+b.id,true)}/>}
   </>
 }
 createRoot(document.getElementById('root')).render(<App/>)

@@ -9,7 +9,6 @@
   .models td:first-child,.models th:first-child{padding-left:19px}
   .models .make div{gap:10px}
   .models .edition{font-size:13px}
-  .actions>div{gap:7px;padding-right:7px}
   .controls{gap:8px}
   .controls .separator{margin-inline:3px}
   .toolbar .select,.toolbar .outline{gap:7px;padding:0 11px;font-size:13px}
@@ -38,11 +37,9 @@
   .models .logo{width:30px;height:30px}
   .model-button{gap:11px}
   .model-text strong{font-size:14px}
-  .actions>div{gap:2px;padding-right:4px}
   .models th:first-child,.models td:first-child{width:22%}
   .models th:nth-child(2){width:23%}
   .models th:nth-child(3){width:22%}
-  .models th:last-child{width:9%}
   .models .make div{font-size:13px}
   .toolbar .select:first-child{max-width:169px}
   .toolbar .coverage-select{max-width:175px}
@@ -61,8 +58,7 @@
   .models .make div{gap:8px}
   .toolbar .select:not(.mobile-sort) svg:first-child{display:none}
   .navbar nav{gap:26px}
-  .page-intro,.saved-intro{flex-wrap:wrap;margin:5px 0 20px}
-  .saved-intro .search{width:100%}
+  .page-intro{flex-wrap:wrap;margin:5px 0 20px}
 }
 @media(max-width:715px){
   .wrap{width:calc(100% - 36px)}
@@ -74,8 +70,6 @@
   .navbar nav{width:100%;height:45px;order:3;gap:0;justify-content:space-between}
   .navbar nav button{font-size:13.5px;flex:1;gap:7px}
   .navbar nav button svg{width:16px}
-  .navbar nav button[aria-current]:after{width:90px}
-  .saved-count{padding:2px 5px;font-size:10px;min-width:16px}
   main.wrap{padding-top:16px}
   .hero{height:235px;border-radius:12px;align-items:stretch}
   .hero:before{background-size:auto 95%;background-position:right -42px top}
@@ -86,12 +80,11 @@
   .eyebrow b{height:3px;width:3px}
   .hero h1{font-size:47px;line-height:.97;max-width:55%;margin:14px 0 0;text-shadow:0 1px 9px #0002}
   .hero p{display:none}
-  .hero .search,.saved-intro .search{height:46px;width:100%;max-width:none;border-radius:7px;padding:0 12px;gap:10px}
+  .hero .search{height:46px;width:100%;max-width:none;border-radius:7px;padding:0 12px;gap:10px}
   .hero .search{margin-top:auto}
   .search input{font-size:16px}
   .search input::placeholder{font-size:14px}
   .search>svg{width:18px}
-  .search kbd{display:none}
   .toolbar{position:relative;display:block;margin:18px 0 14px}
   .results-title{min-height:36px;margin-bottom:11px}
   .results-title h2{font-size:20px;letter-spacing:-.55px}
@@ -104,26 +97,23 @@
   .controls .mobile-sort{right:43px}
   .toolbar .controls svg:last-of-type{margin-left:0}
   .models,.models tbody{display:block}
-  .models thead,.actions .chev{display:none}
-  .models tr{display:grid;grid-template-columns:36px minmax(0,1fr) 40px;align-items:center;padding:14px 12px 9px 17px;gap:1px 13px}
+  .models thead{display:none}
+  .models tr{display:grid;grid-template-columns:36px minmax(0,1fr) 26px;align-items:center;padding:14px 12px 9px 17px;gap:1px 13px}
   .models td{display:block;height:auto;padding:0}
   .models .make:first-child{grid-area:1/1;width:100%;padding:0}
   .models .make div{justify-content:center}
   .models .make div>span:not(.logo),.models .edition{display:none}
   .models .model{grid-area:1/2}
-  .models .actions{grid-area:1/3}
-  .models .actions>div{padding:0;justify-content:center}
-  .models .inspect-cell{grid-area:2/2/3/4}
+  .models .row-chevron{grid-area:1/3}
+  .models .inspect-cell{grid-area:2/2}
   .models .row-inspect{box-shadow:none;border:0;background:none;padding:0;min-height:32px;gap:6px;font-size:12.5px;color:var(--orange)}
   .model-text strong{font-size:15.5px}
   .model-text>span{display:block;font-size:12.5px}
-  .models .save{height:40px;width:40px}
-  .models .save svg{width:18px}
   .pagination{flex-direction:column;text-align:center;font-size:12px;padding:15px 8px}
   .pagination nav{gap:3px}
   footer.wrap{font-size:11.5px;padding:21px 0 26px}
-  .page-intro h1,.saved-intro h1{font-size:28px}
-  .page-intro p,.saved-intro p{font-size:13px}
+  .page-intro h1{font-size:28px}
+  .page-intro p{font-size:13px}
   .page-intro .controls>*{font-size:13px}
   .drawer{--pad:20px}
   .drawer-head{height:58px}
@@ -131,9 +121,7 @@
   .identity .logo{width:39px;height:39px}
   .identity .make-label{gap:5px;font-size:13px}
   .identity h2{font-size:22px}
-  .identity .save-large{padding:0 8px;font-size:12.5px;gap:5px}
   .drawer-body h3{font-size:15.5px}
-  .toast{min-width:auto;width:max-content}
 }
 @media(max-width:515px) {
   .wrap{width:calc(100% - 28px)}
@@ -157,9 +145,7 @@
   .hero .eyebrow{font-size:8px;gap:6px}
   .hero h1{font-size:36px}
   .hero .search input::placeholder{font-size:12px}
-  .navbar nav button{font-size:12px;gap:5px}
-  .navbar nav button[aria-current]:after{width:78px}
-  .models tr{grid-template-columns:31px minmax(0,1fr) 38px;column-gap:9px;padding-left:11px}
+  .models tr{grid-template-columns:31px minmax(0,1fr) 24px;column-gap:9px;padding-left:11px}
   .models .model-text strong{font-size:14px}
   .models .logo{width:28px;height:28px}
   .toolbar .select{font-size:11.5px;padding:0 4px 0 7px}
@@ -170,6 +156,5 @@
   .pagination nav{gap:1px}
   .pagination nav button{min-width:28px}
   .drawer{--pad:13px}
-  .drawer-body .identity .save{font-size:0;gap:0;height:34px}
   .identity h2{font-size:20px}
 }

@@ -132,7 +132,7 @@
 .picker-row .logo{width:30px;height:30px}
 .picker-row>svg{color:var(--grey)}
 .picker-row:hover{background:var(--hover)}
-.picker-row .lucide-bookmark,.picker-row.custom-bike,.picker-row.custom-bike svg:first-child{color:var(--orange)}
+.picker-row.custom-bike,.picker-row.custom-bike svg:first-child{color:var(--orange)}
 .picker-row.custom-bike{background:var(--pale)}
 .journal>p,.picker>p{font-size:13.5px}
 .journal-card{padding:16px 17px 9px;border:1px solid var(--line);border-radius:12px;margin-top:15px}
@@ -199,8 +199,6 @@
   .review-stats{font-size:12px;gap:11px}
 }
 @media (max-width:715px){
-  .navbar nav button{flex:0 1 auto}
-  .navbar nav button[aria-current]:after{width:100%}
   .inspections{--inset:16px}
   .inspection-grid{scroll-margin:8px;display:flex;flex-direction:column;gap:12px;align-items:stretch}
   .inspection-intro.page-intro{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start;position:relative;gap:0 6px;margin:4px 0 17px}
@@ -291,9 +289,6 @@
   .journal-line{gap:7px}
   .journal-name{gap:9px}
   .journal-name small{font-size:11px}
-  .navbar nav button{gap:4px}
-  .navbar nav{gap:3px}
-  .navbar .saved-count{font-size:9px}
 }
 @media (max-width:350px){
   .inspection-tools button.primary{width:36px;padding:0}

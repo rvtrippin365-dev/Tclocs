@@ -1,25 +1,23 @@
 import {useState} from 'react'
 import {ScanButton,VinScanner} from './VinScanner'
-import {ArrowRight, Bookmark, Check, ChevronRight, Clock3, ClipboardList, Download, Motorbike, Plus, Search, Trash2, X} from 'lucide-react'
+import {ArrowRight, Check, ChevronRight, Clock3, ClipboardList, Download, Motorbike, Plus, Search, Trash2, X} from 'lucide-react'
 import {Logo,Modal} from './ui'
 import {BikeFilters} from './BikeFilters'
 import {baseFilter,getResults,modelFor,yearLabel} from './data'
 import {counts,exportInspection,items,recordBike,recordName} from './inspection'
 
 const formatTime = new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'})
-export function BikePicker({saved,record,creating,records,choose,close}){
+export function BikePicker({record,creating,records,choose,close}){
   const [q,setQ]=useState('')
   const [scanning,setScanning]=useState(false)
   const [filters,setFilters]=useState(baseFilter)
   const patch=values=>setFilters(old=>({...old,...values}))
   const narrowed=!!(filters.make||filters.model||filters.year)
-  const filtered=getResults({...filters,query:q},null)
-  const pinned=filtered.filter(b=>saved.includes(b.id))
-  const other=pinned.length?filtered.filter(b=>!saved.includes(b.id)):filtered
+  const filtered=getResults({...filters,query:q})
   const used=new Map()
   for(const entry of records){
     if(!entry.bikeId && !entry.label) continue
-    if(entry.bikeId && (!recordBike(entry)||saved.includes(entry.bikeId))) continue
+    if(entry.bikeId && !recordBike(entry)) continue
     if(!used.has(entry.bikeId||entry.label)) used.set(entry.bikeId||entry.label,entry)
   }
   const recent=[...used.values()].slice(0,4)
@@ -34,7 +32,6 @@ export function BikePicker({saved,record,creating,records,choose,close}){
     return <button key={b?.id||label} className="picker-row" onClick={()=>choose(b?.id||null,label)}>
       {b?<Logo make={b.make}/>:<Motorbike size={22}/>}
       <span>{b?<>{b.make} {modelFor(b)}<small>{yearLabel(b)}</small></>:label}</span>
-      {b&&saved.includes(b.id)&&<Bookmark size={15} fill="currentColor"/>}
       {!creating&&(b?record.bikeId===b.id:label===record.label)?<Check size={17}/>:<ChevronRight size={16}/>}
     </button>
   }
@@ -53,13 +50,12 @@ export function BikePicker({saved,record,creating,records,choose,close}){
       <BikeFilters filters={{...filters,query:q}} patch={patch}/>
       {narrowed&&<button className="reset picker-reset" onClick={()=>setFilters(baseFilter)}><X size={14}/>Clear filters</button>}
       <div className="picker-list">
-        {!!pinned.length&&<><h3>Saved motorcycles</h3>{pinned.map(b=>bikeRow(b))}</>}
         {!q&&!narrowed&&!!recent.length&&<><h3>Recently inspected</h3>{recent.map(r=>bikeRow(recordBike(r),r.label))}</>}
         {filtered.length===0&&<p>No matching models in the directory.</p>}
         {(q.trim()||creating)&&<button className="picker-row custom-bike" onClick={()=>choose(null,q.trim()||'My motorcycle')}>
           <Plus size={18}/><span>{q.trim()?'Use “'+q.trim()+'” as a custom bike':'Continue as “My motorcycle”'}</span><ArrowRight size={16}/>
         </button>}
-        {!!other.length&&<><h3>{q.trim()||narrowed?'Matching models':'Motorcycle directory'}</h3>{other.map(b=>bikeRow(b))}</>}
+        {!!filtered.length&&<><h3>{q.trim()||narrowed?'Matching models':'Motorcycle directory'}</h3>{filtered.map(b=>bikeRow(b))}</>}
       </div>
     </div>
   </Modal>

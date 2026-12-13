@@ -10,7 +10,7 @@ Search 200 motorcycle model families from 13 makes and carry out a T-CLOCS pre-r
 - [Python tools](python/) include a current data reader and an archive of the research, preparation and verification scripts.
 - The `src/` directory contains the React components and inspection checklist.
 
-The app stores saved motorcycles and inspection history in the rider’s browser. Those records stay on the device.
+The app stores display preferences and inspection history in the rider’s browser. Those records stay on the device.
 
 ## Using the app
 
@@ -18,9 +18,8 @@ Open `site/index.html` in a modern browser. The directory and inspections work o
 
 - Type a make or model into the search bar. Press `/` to focus the search.
 - Select a row to see tyre specifications and engine oil requirements. Check the motorcycle’s year, market, engine and trim against the manual.
-- Use the Make, Model and Year filters together in the directory, Saved and the inspection picker. Years marked “handbook” date the reference. They may differ from a motorcycle’s model year. Click a column header to sort on desktop or use the sort button on mobile.
+- Use the Make, Model and Year filters together in the directory and the inspection picker. Years marked “handbook” date the reference. They may differ from a motorcycle’s model year. Click a column header to sort on desktop or use the sort button on mobile.
 - Use Export to download a CSV of all matching models. Page references are included in tyre and oil exports. Open the inspection checklist to follow the manual links.
-- Bookmark a motorcycle to find it under Saved. Bookmarks and display preferences stay in the current browser.
 
 ## Find a bike by VIN
 
@@ -75,7 +74,7 @@ npm start
 
 The local server listens on port 3000 unless you set the PORT environment variable. It serves the app and its downloads without built-in authentication. Apply access controls if you host the app.
 
-The build creates a self-contained HTML file and a ZIP containing source files and the built app. The app uses `assets/data.json` for the directory. Keep existing IDs stable. Never reuse an ID from a removed model. Gaps are intentional so bookmarks, model links and inspection reports continue to refer to the same motorcycles. History retains reports for deleted models under their old IDs. Keep item IDs stable in `src/checklist.js` to preserve the association between checks and prior answers.
+The build creates a self-contained HTML file and a ZIP containing source files and the built app. The app uses `assets/data.json` for the directory. Keep existing IDs stable. Never reuse an ID from a removed model. Gaps are intentional so model links and inspection reports continue to refer to the same motorcycles. History retains reports for deleted models under their old IDs. Keep item IDs stable in `src/checklist.js` to preserve the association between checks and prior answers.
 
 Manufacturer marks identify makes. Their source URLs are in `assets/logos-sources.json`. The hero image was generated for TCLOCS. See THIRD-PARTY-NOTICES.txt for software and font licences.
 

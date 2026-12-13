@@ -29,12 +29,12 @@ const index=new Map(bikes.map(b=>[b.id,{
 }]))
 
 const compare = new Intl.Collator('en', {numeric:true}).compare
-export function getResults(filters, saved) {
+export function getResults(filters) {
   const {make,model,year,query,sort,direction}=filters
   const terms = query.split(/\s+/).map(normalise).filter(Boolean)
   const needle = normalise(query)
   let results = bikes.filter(b=> {
-    if ((saved && !saved.includes(b.id)) || (make && make!==b.make)) return false
+    if (make && make!==b.make) return false
     if(model && modelFor(b)!==model)return false
     if(year && !b.referenceYears.includes(Number(year)))return false
     if(filters.mode==='oil' && !matchOil(b,filters.coverage))return false
@@ -70,13 +70,6 @@ export function readLocal(key, fallback) {
 export function storeLocal(key,value) {
   try { localStorage.setItem('tclocs.'+key,JSON.stringify(value)); return true }
   catch { return false }
-}
-export function readSaved(){
-  const list=readLocal('saved',[])
-  if(!Array.isArray(list))return []
-  const active=list.filter(id=>bikesById.has(id))
-  if(active.length!==list.length)storeLocal('saved',active)
-  return active
 }
 export function downloadCSV(rows,filename) {
   const escape = cell => {

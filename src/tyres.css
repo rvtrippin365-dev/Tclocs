@@ -38,9 +38,8 @@
 .tyre-source:hover span{text-decoration:underline}
 .tyre-list>.tyre-caution{border:0;padding:15px 26px;border-radius:0;background:var(--soft);color:var(--sub);font-size:13px}
 .tyre-entry{padding:24px 26px;display:grid;grid-template-columns:29% minmax(0,1fr);gap:35px;align-items:start;border-top:1px solid var(--line)}
-.tyre-id{display:flex;align-items:center;gap:12px;justify-content:space-between}
-.tyre-id .save{flex:none}
-.tyre-name{text-align:left;gap:14px;font-size:13px;font-weight:480;color:var(--muted)}
+.tyre-name{width:100%;justify-content:flex-start;text-align:left;gap:14px;font-size:13px;font-weight:480;color:var(--muted)}
+.tyre-name>svg{margin-left:auto}
 .tyre-name strong{display:block;color:var(--text);font-weight:650;letter-spacing:-.33px;font-size:16px;margin-top:3px;overflow-wrap:anywhere}
 .tyre-name:hover strong{color:var(--orange)}
 .tyre-entry .tyre-content>.tyre-table td,.inspect-tyres .tyre-table td{font-size:14px}
@@ -57,8 +56,7 @@
   .directory-mode{padding:3px;border-radius:9px}
   .results-title{padding-right:80px}
   .tyre-entry{display:block;padding:16px}
-  .tyre-id{margin-bottom:15px}
-  .tyre-name{gap:12px}
+  .tyre-name{margin-bottom:15px;gap:12px}
   .tyre-name strong{font-size:15.5px}
   .tyre-name .logo{width:35px;height:35px}
   .tyre-list>.tyre-caution{padding:13px 16px;font-size:12px}
@@ -75,7 +73,6 @@
   .tyre-table{margin-top:11px}
   .tyre-content .tyre-none{padding:8px 6px}
   .tyre-panel .tyre-caution{font-size:12px}
-  .tyre-entry .tyre-id{gap:8px}
   .tyre-entry .tyre-name{font-size:12px}
   .toolbar .reset{margin:0;padding:4px}
 }

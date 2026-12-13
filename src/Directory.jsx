@@ -1,7 +1,7 @@
 import {useRef,useState} from 'react'
 import {ScanButton,VinScanner} from './VinScanner'
-import {ArrowDown,ArrowUp,ArrowUpDown,Bookmark,ClipboardCheck,ChevronLeft,ChevronRight,ChevronsUpDown,Download,Motorbike,SearchX,X} from 'lucide-react'
-import {Logo,Save,SearchBox,Select} from './ui'
+import {ArrowDown,ArrowUp,ArrowUpDown,ClipboardCheck,ChevronLeft,ChevronRight,ChevronsUpDown,Download,Motorbike,SearchX,X} from 'lucide-react'
+import {Logo,SearchBox,Select} from './ui'
 import {bikes,exportOil,exportModels,exportTyres,makes,modelFor,nameFor,perPage,yearLabel} from './data'
 import {tyreOptions} from './tyreData'
 import {TyreList} from './Tyres'
@@ -10,17 +10,13 @@ import {BikeFilters} from './BikeFilters'
 import {OilList} from './Oil'
 import {Droplet,Gauge} from 'lucide-react'
 
-function Hero({savedView,filters,patch,scan}){
-  const box=<SearchBox value={filters.query} update={query=>patch({query})}>{!savedView&&<ScanButton onClick={scan}/>}</SearchBox>
-  if(savedView) return <div className="saved-intro">
-    <div><h1>Saved motorcycles</h1><p>Your bookmarks are stored in this browser.</p></div>{box}
-  </div>
+function Hero({filters,patch,scan}){
   return <section className="hero" aria-label="Motorcycle directory">
     <div className="hero-text">
       <div className="eyebrow"><i/>{bikes.length} models<b/>{makes.length} makes</div>
       <h1>Motorcycle directory</h1>
       <p>Check tyres and engine oil, or start a pre-ride inspection.</p>
-      {box}
+      <SearchBox value={filters.query} update={query=>patch({query})}><ScanButton onClick={scan}/></SearchBox>
     </div>
   </section>
 }
@@ -30,14 +26,14 @@ const coverageFilters={
   tyres:{icon:Gauge,label:'Filter by tyre data',all:'All tyre data',options:tyreOptions}
 }
 
-function Toolbar({filters:f,rows,patch,reset,filtered,savedView,saved}){
+function Toolbar({filters:f,rows,patch,reset,filtered}){
   const coverage=coverageFilters[f.mode]
   const switchMode=mode=>{if(f.mode!==mode)patch({mode,coverage:''})}
   const exportRows=f.mode==='oil'?exportOil:f.mode==='tyres'?exportTyres:exportModels
   const exportLabel=f.mode==='oil'?'Export engine oil specifications as CSV':f.mode==='tyres'?'Export tyre specifications as CSV':'Export results as CSV'
   return <div className="toolbar" data-mode={f.mode}>
     <div className="results-title">
-      <h2 className="sr-only">{filtered?'Results':savedView?'Saved models':'All models'}</h2>
+      <h2 className="sr-only">{filtered?'Results':'All models'}</h2>
       <div className="directory-mode" role="group" aria-label="Directory view">
         <button aria-pressed={f.mode==='directory'} onClick={()=>switchMode('directory')}><Motorbike size={18}/>Bikes</button>
         <button aria-pressed={f.mode==='tyres'} onClick={()=>switchMode('tyres')}><Gauge size={17}/>Tyres</button>
@@ -47,7 +43,7 @@ function Toolbar({filters:f,rows,patch,reset,filtered,savedView,saved}){
       {filtered && <button className="reset" onClick={reset}><X size={14}/>Clear filters</button>}
     </div>
     <div className="controls">
-      <BikeFilters filters={f} patch={patch} saved={savedView?saved:null}/>
+      <BikeFilters filters={f} patch={patch}/>
       {coverage&&<Select icon={coverage.icon} label={coverage.label} className="coverage-select" value={f.coverage}
         shown={coverage.options[f.coverage]||coverage.all} onChange={value=>patch({coverage:value})}>
         <option value="">{coverage.all}</option>
@@ -87,7 +83,7 @@ function Pagination({current,count,go}){
   </div>
 }
 
-function ModelTable({filters:f,rows,patch,open,inspect,saved,onSave}){
+function ModelTable({filters:f,rows,patch,open,inspect}){
   function sortHeading(key,label) {
     const active=key===f.sort
     const SortIcon=active?f.direction===1?ArrowUp:ArrowDown:ChevronsUpDown
@@ -104,7 +100,7 @@ function ModelTable({filters:f,rows,patch,open,inspect,saved,onSave}){
       {sortHeading('name','Model')}
       {sortHeading('edition','Manual edition')}
       <th scope="col">Pre-ride check</th>
-      <th scope="col"><span className="sr-only">Actions</span></th>
+      <th aria-hidden="true"/>
     </tr></thead>
     <tbody>{rows.map(b=>{
       const click=()=>open(b)
@@ -121,13 +117,13 @@ function ModelTable({filters:f,rows,patch,open,inspect,saved,onSave}){
             <ClipboardCheck size={16}/>Inspect
           </button>
         </td>
-        <td className="actions"><div><Save bike={b} saved={saved} onSave={onSave}/><ChevronRight className="chev" size={18}/></div></td>
+        <td className="row-chevron" aria-hidden="true"><ChevronRight size={18}/></td>
       </tr>
     })}</tbody>
   </table>
 }
 
-export function Directory({savedView,saved,onSave,filters,patch,reset,allRows,open,go,inspect}){
+export function Directory({filters,patch,reset,allRows,open,inspect}){
   const top=useRef(null)
   const [scanning,setScanning]=useState(false)
   function selectScanned(bike){
@@ -138,25 +134,21 @@ export function Directory({savedView,saved,onSave,filters,patch,reset,allRows,op
   const paged=Math.max(1,Math.min(filters.page,Math.ceil(allRows.length/perPage)))
   const rows=allRows.slice((paged-1)*perPage,paged*perPage)
   const filtered=filters.make || filters.model || filters.year || filters.coverage || filters.query.trim()
-  const emptySaved=savedView && !saved.length
   function toPage(page){
     patch({page})
     if(top.current.getBoundingClientRect().top < 0)top.current.scrollIntoView({block:'start'})
   }
   return <>
-    <Hero savedView={savedView} filters={filters} patch={patch} scan={()=>setScanning(true)}/>
+    <Hero filters={filters} patch={patch} scan={()=>setScanning(true)}/>
     {scanning&&<VinScanner choose={selectScanned} close={()=>setScanning(false)}/>}
     <section className="directory" ref={top} aria-label="Motorcycle list">
-      {!emptySaved && <Toolbar {...{filters,patch,reset,filtered,savedView,saved}} rows={allRows}/>}
+      <Toolbar {...{filters,patch,reset,filtered}} rows={allRows}/>
       {rows.length?<div className="panel table-wrap">
-        {filters.mode==='oil'?<OilList {...{rows,open,saved,onSave}}/>:filters.mode==='tyres'?<TyreList {...{rows,open,saved,onSave}}/>:<ModelTable {...{filters,rows,patch,open,inspect,saved,onSave}}/>}
+        {filters.mode==='oil'?<OilList {...{rows,open}}/>:filters.mode==='tyres'?<TyreList {...{rows,open}}/>:<ModelTable {...{filters,rows,patch,open,inspect}}/>}
         <Pagination count={allRows.length} current={paged} go={toPage}/>
       </div>:<div className="empty panel">
-        {emptySaved?<><Bookmark size={30}/><h2>No saved motorcycles yet</h2>
-          <p>Select the bookmark beside a motorcycle to save it here.</p>
-          <button className="primary" onClick={()=>go('directory',true)}>Browse directory</button></>:
-          <><SearchX size={32}/><h2>No matching models</h2><p>Try another make, model or year, or clear your filters.</p>
-            <button className="primary" onClick={reset}>Clear all filters</button></>}
+        <SearchX size={32}/><h2>No matching models</h2><p>Try another make, model or year, or clear your filters.</p>
+        <button className="primary" onClick={reset}>Clear all filters</button>
       </div>}
     </section>
   </>

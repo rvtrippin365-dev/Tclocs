@@ -210,7 +210,7 @@ function Report({record,progress,patch,jump,complete,openNew}){
   </section>
 }
 
-export function Inspections({log,saved}){
+export function Inspections({log}){
   const [modal,setModal]=useState('')
   const {record,records,update,start,select,stored,storageError}=log
   const progress=counts(record.answers)
@@ -278,6 +278,6 @@ export function Inspections({log,saved}){
     </div>
     {modal==='vin'&&<VinScanner context="inspection" choose={b=>choose(b.id,'')} close={close}/>}
     {modal==='history'&&<InspectionHistory records={records} remove={log.remove} close={close} onSelect={id=>{select(id);close();top()}}/>}
-    {(modal==='choose'||modal==='new')&&<BikePicker {...{saved,record,records,choose,close}} creating={modal==='new'}/>}
+    {(modal==='choose'||modal==='new')&&<BikePicker {...{record,records,choose,close}} creating={modal==='new'}/>}
   </div>
 }

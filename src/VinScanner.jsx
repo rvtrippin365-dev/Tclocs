@@ -83,7 +83,7 @@ function PairingResults({result,choose,reset,context}){
   const lookup=decoded&&[decoded.ModelYear,decoded.Make,decoded.Model,decoded.Trim].filter(Boolean).join(' · ')
   const unsupported=decoded?.VehicleType&&decoded.VehicleType.toUpperCase()!=='MOTORCYCLE'
   const manual=browse||!match.candidates.length
-  const options=manual?getResults({...baseFilter,query},null):match.candidates
+  const options=manual?getResults({...baseFilter,query}):match.candidates
   function select(bike){
     if(remember&&key){
       try{localStorage.setItem(key,String(bike.id))}
