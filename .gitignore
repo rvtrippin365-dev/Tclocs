@@ -1,0 +1,23 @@
+# Local dependencies, build byproducts and Python environments
+node_modules/
+site/TCLOCS-source.zip
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+.DS_Store
+
+# Local inputs, research material and personal exports
+*.xlsx
+*.xls
+*.pdf
+*.csv
+*.sqlite*
+.env
+.env.*
+*.pem
+*.key
+python/archive/**/cache/
+python/archive/**/pages/
+python/archive/**/index/
