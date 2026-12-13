@@ -3,6 +3,8 @@ import {ArrowLeft,ArrowRight,ArrowUpRight,BookOpen,Check,ChevronDown,ChevronRigh
 import {checklist,checklistSource} from './checklist'
 import {BikeDiagram} from './BikeDiagram'
 import {OilPanel} from './Oil'
+import {TorquePanel} from './Torques'
+import {needsMaintenanceYear,torqueData} from './torqueData'
 import {TyrePanel} from './Tyres'
 import {Logo} from './ui'
 import {ext,linkAction,modelFor,yearLabel} from './data'
@@ -47,11 +49,13 @@ function ManualLinks({bike}){
 
 function BikeBar({record,choose}){
   const bike=recordBike(record)
+  const edition=needsMaintenanceYear(bike)&&torqueData(bike,record.year)
+  const manual=edition?{...bike,edition:edition.scope,url:edition.url,type:'Owner’s manual',source:bike.make}:bike
   const selected=bike||record.label||record.bikeId
   const complete=!!record.completed
   const details=<>
     {bike?<Logo make={bike.make}/>:<Motorbike size={25}/>}
-    <span>{bike?<>{bike.make} {modelFor(bike)}<small>{yearLabel(bike)}</small></>:selected||complete?recordName(record):'Choose motorcycle'}</span>
+    <span>{bike?<>{bike.make} {modelFor(bike)}<small>{bike.referenceYears.length>1&&record.year||yearLabel(bike)}</small></>:selected||complete?recordName(record):'Choose motorcycle'}</span>
     {!complete&&<ChevronDown size={16}/>}
   </>
   return <div className="panel">
@@ -59,7 +63,7 @@ function BikeBar({record,choose}){
       {complete?<div className="chosen-bike">{details}</div>:
         <button className={selected?'chosen-bike':'chosen-bike choose-bike'} onClick={choose} aria-label={selected?'Change motorcycle, '+recordName(record):'Choose motorcycle'}>{details}</button>}
     </div>
-    {bike&&<ManualLinks key={bike.id} bike={bike}/>}
+    {bike&&<ManualLinks key={manual.url} bike={manual}/>}
   </div>
 }
 
@@ -223,13 +227,13 @@ export function Inspections({log}){
       area.current.querySelector('.checks-heading h2')?.focus({preventScroll:true})
     })
   }
-  function choose(bikeId,label){
+  function choose(bikeId,label,year=''){
     const changed=record.bikeId!==bikeId || record.label!==label
-    if(modal==='new')start(bikeId,label)
+    if(modal==='new')start(bikeId,label,false,year)
     else if(changed){
-      if((record.bikeId||record.label)&&(progress.done||Object.keys(record.notes).length||record.summary)) start(bikeId,label,true)
-      else patch({bikeId,label})
-    }
+      if((record.bikeId||record.label)&&(progress.done||Object.keys(record.notes).length||record.summary)) start(bikeId,label,true,year)
+      else patch({bikeId,label,year})
+    }else if(year!==record.year)patch({year})
     close()
     top()
   }
@@ -250,15 +254,17 @@ export function Inspections({log}){
     {storageError&&<p className="storage-warning" role="alert">Browser storage is unavailable. If you close or reload this page, your latest changes will be lost.</p>}
     {olderDraft&&<div className="earlier-draft panel">
       <p>This draft is from {date.format(record.started)}. Check the bike again before your next ride.</p>
-      <button className="link" onClick={()=>{start(recordBike(record)?.id||null,record.label);top()}}>Start fresh<ArrowRight size={16}/></button>
+      <button className="link" onClick={()=>{start(recordBike(record)?.id||null,record.label,false,record.year);top()}}>Start fresh<ArrowRight size={16}/></button>
     </div>}
     <div className="inspection-grid" ref={area}>
       <Steps {...{record,progress,jump}}/>
       <div className="inspection-work">
         <BikeBar record={record} choose={()=>setModal('choose')}/>
+        {record.step!==endStep&&<TorquePanel key={'torque-'+record.id+'-'+record.step}
+          bike={recordBike(record)} year={record.year} onYear={year=>patch({year})} inspection/>}
         {progress.issue>0&&<Issues {...{progress,record,jump}}/>}
-        {record.step===0&&<TyrePanel bike={recordBike(record)} inspection/>}
-        {checklist[record.step]?.letter==='O'&&<OilPanel bike={recordBike(record)} inspection/>}
+        {record.step===0&&<TyrePanel bike={recordBike(record)} year={record.year} inspection/>}
+        {checklist[record.step]?.letter==='O'&&<OilPanel bike={recordBike(record)} year={record.year} inspection/>}
         {record.step===endStep?<Report {...{record,progress,patch,jump,complete,openNew}}/>:
           <Checks key={record.id+'-'+record.step} {...{record,update,jump}}/>}
         <p className="inspection-footnote">Based on the Motorcycle Safety Foundation’s <a href={checklistSource} {...ext}>T-CLOCS checklist (PDF) <ArrowUpRight size={13}/></a>. Use your motorcycle’s manual for specifications and procedures.</p>

@@ -5,8 +5,8 @@ import {oilData} from './oilData'
 function Guidance(){
   return <p className="oil-guidance">Match the engine, year and market to your bike. Check the manual for temperature limits and alternative grades.</p>
 }
-function Recommendation({bike,inspection=false}){
-  const {scope,grade,spec,note,reason,ref,url,other}=oilData(bike)
+function Recommendation({bike,year,inspection=false}){
+  const {scope,grade,spec,note,reason,ref,url,other}=oilData(bike,year)
   return <div className="oil-info">
     <div className="oil-reading">
       <strong className={'oil-grade'+(!grade?' no-grade':'')}>{grade||'Grade unverified'}</strong>
@@ -22,11 +22,11 @@ function Recommendation({bike,inspection=false}){
     )}</div>
   </div>
 }
-export function OilPanel({bike,inspection=false}){
-  if(!bike)return null
+export function OilPanel({bike,year,inspection=false}){
+  if(!bike||!oilData(bike,year))return null
   return <details key={bike.id} open className={'oil-panel'+(inspection?' panel inspect-oil':'')}>
     <summary><Droplet size={19}/>Engine oil<ChevronDown size={17}/></summary>
-    <Recommendation bike={bike} inspection={inspection}/>
+    <Recommendation bike={bike} year={year} inspection={inspection}/>
     <Guidance/>
   </details>
 }

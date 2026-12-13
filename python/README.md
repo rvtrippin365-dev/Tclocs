@@ -6,7 +6,7 @@ Run the following from the project root with Python 3.9 or newer. The reader use
 python3 python/tclocs_data.py > motorcycles.json
 ```
 
-The result is a list of 200 motorcycles. Each record includes the original manual link, a nested `oil` record and a nested `tyres` record. The reader checks that the three files cover exactly the same IDs before combining them.
+The result is a list of 187 motorcycles. Each record includes the original manual link and nested `oil`, `tyres` and `torque` records. The reader checks that the directory and all three reference files cover exactly the same bike IDs before combining them.
 
 ```python
 from python.tclocs_data import load_bikes
@@ -18,7 +18,13 @@ for bike in load_bikes():
         print(oil.get("note", ""), oil["url"])
 ```
 
-Read the source edition, temperature and load conditions alongside the figures. The tyre fields `p` and `t` contain rows of condition, front value and rear value. Some manuals specify wear indicators instead of a numeric minimum. Keep the original units and check the linked handbook.
+For a bike with multiple editions, select the appropriate year in each of its three references before reading any figures. Read the source edition, temperature and load conditions alongside the figures. The tyre fields `p` and `t` contain rows of condition, front value and rear value. Some manuals specify wear indicators instead of a numeric minimum. Keep the original units and check the linked handbook.
+
+## Tightening torques
+
+The reader preserves every edition in [torque.json](../src/torque.json), including year ranges shared with the tyre and engine oil references. A single torque reference has `scope`, `url` and `rows`. For a record with `editions`, use only the entry whose `years` list includes the motorcycle’s model year. Unlisted years have no default figures.
+
+Each row gives the fastener in `part`, a value or range in N·m as text in `nm`, and a page or section reference in `ref`. Use the row’s `url` if present, otherwise use the reference’s `url`. Check `scope`, any `kind` restriction and both reference and row notes before using a figure. A variant restriction limits the figures to the version named in the manual.
 
 ## Historical scripts
 

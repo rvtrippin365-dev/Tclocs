@@ -1,7 +1,7 @@
 {
   "name": "tclocs",
   "version": "1.0.0",
-  "description": "Motorcycle manuals, tyre specifications, engine oil and T-CLOCS pre-ride inspections",
+  "description": "Motorcycle manuals, tyre specifications, engine oil, tightening torques and T-CLOCS pre-ride inspections",
   "scripts": {
     "build": "node build.mjs",
     "start": "node serve.mjs",

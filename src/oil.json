@@ -79,14 +79,6 @@
     "ref": "ManualsLib pp. 66, 110",
     "url": "https://www.manualslib.com/manual/538499/Triumph-Bonneville.html?page=66#manual"
   },
-  "21": {
-    "grade": "SAE 10W-30",
-    "spec": "API SJ or higher · JASO T 903 MA",
-    "note": "Pro Honda GN4 four-stroke oil or equivalent. Avoid oils labelled “Energy Conserving” or “Resource Conserving”.",
-    "scope": "CBR1000RR · US and Canada · 2024",
-    "ref": "ManualsLib pp. 115, 116, 185",
-    "url": "https://www.manualslib.com/manual/3782177/Honda-Cbr1000rr-2024.html?page=185#manual"
-  },
   "24": {
     "grade": "SAE 10W-40",
     "ref": "ManualsLib p. 549",
@@ -126,14 +118,6 @@
     "ref": "ManualsLib pp. 114–115",
     "url": "https://www.manualslib.com/manual/744509/Honda-Vfr800a-2005.html?page=114#manual"
   },
-  "30": {
-    "grade": "SAE 10W-30",
-    "spec": "API SJ or higher · JASO T 903 MA",
-    "note": "Pro Honda GN4 four-stroke oil or equivalent. Avoid oils labelled “Energy Conserving” or “Resource Conserving”.",
-    "scope": "CBR600RR · US · 2024",
-    "ref": "ManualsLib pp. 49, 119",
-    "url": "https://www.manualslib.com/manual/3579867/Honda-Cbr600rr-2024.html?page=119#manual"
-  },
   "31": {
     "grade": "SAE 10W-40",
     "spec": "API SG or higher · JASO T 903 MA",
@@ -165,14 +149,6 @@
     "scope": "S 1000 RR 2021",
     "ref": "PDF p. 251 (printed p. 245)",
     "url": "https://manuals.bmw-motorrad.com/manuals/BA-Extern/IN/BA-INTERNET-COM/PDF/S_0E21_RM_0421_01.pdf#page=251"
-  },
-  "36": {
-    "grade": "SAE 10W-30",
-    "spec": "API SJ or higher · JASO T 903 MA",
-    "note": "Pro Honda GN4 four-stroke oil or equivalent. Avoid oils labelled “Energy Conserving” or “Resource Conserving”.",
-    "scope": "NC750X · US and Canada · 2024",
-    "ref": "ManualsLib pp. 116, 186",
-    "url": "https://www.manualslib.com/manual/3782890/Honda-Nc750x-2024.html?page=186#manual"
   },
   "41": {
     "grade": "SAE 10W-40",
@@ -395,14 +371,6 @@
     "scope": "Bonneville T120, Ace, Diamond and Bud Ekins · Aug 2019 handbook",
     "ref": "PDF pp. 104, 164, 168, 172",
     "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Modern_Classics_Owners_Handbook_English.pdf?v=1587544424#page=104"
-  },
-  "90": {
-    "grade": "SAE 10W-30",
-    "spec": "API SJ or higher · JASO T 903 MA",
-    "note": "Pro Honda GN4 four-stroke oil or equivalent. Avoid oils labelled “Energy Conserving” or “Resource Conserving”.",
-    "scope": "CB1000R · US and Canada · 2024",
-    "ref": "ManualsLib pp. 109, 184",
-    "url": "https://www.manualslib.com/manual/3791818/Honda-Cb1000r-2024.html?page=184#manual"
   },
   "92": {
     "grade": "SAE 10W-40 or 15W-50",
@@ -724,14 +692,6 @@
     "ref": "ManualsLib pp. 247, 365",
     "url": "https://www.manualslib.com/manual/3297929/Honda-Crf1100al-2019.html?page=365#manual"
   },
-  "163": {
-    "grade": "SAE 10W-30",
-    "spec": "API SJ or higher · JASO T 903 MA",
-    "note": "Pro Honda GN4 four-stroke oil or equivalent. Avoid oils labelled “Energy Conserving” or “Resource Conserving”.",
-    "scope": "CB650R · US and Canada · 2025",
-    "ref": "ManualsLib pp. 113, 177",
-    "url": "https://www.manualslib.com/manual/3749377/Honda-Cb650r-2025.html?page=177#manual"
-  },
   "164": {
     "grade": "SAE 20W-50 or 15W-50",
     "spec": "API SF–SH or CCMC G4–G5",
@@ -788,18 +748,6 @@
     "spec": "API SG or higher · JASO MA",
     "url": "https://www.manualslib.com/manual/3490743/Yamaha-Tracer-9-GtPlus-2023.html?page=150#manual"
   },
-  "176": {
-    "grade": "SAE 15W-50",
-    "scope": "Tornado Tre 1130 and Novecento 900",
-    "ref": "1130 · Handbook pp. 63, 87",
-    "url": "https://www.manualslib.com/manual/1050909/Benelli-Tornado-Tre1130.html?page=34#manual",
-    "spec": "Synthetic · API SJ · JASO MA · CCMC G4",
-    "note": "If unavailable, Benelli specifies a fully synthetic alternative meeting or exceeding API SJ, ACEA A3, JASO MA and CCMC G4. Check the 900 RS separately.",
-    "other": {
-      "ref": "900 · Handbook pp. 63, 87",
-      "url": "https://www.manualslib.com/manual/1050158/Benelli-Tornado-Tre-Novecento-900.html?page=34#manual"
-    }
-  },
   "177": {
     "grade": "SAE 20W-50",
     "spec": "Harley-Davidson H-D 360",
@@ -823,14 +771,6 @@
     "scope": "Speed Twin 1200 · Aug 2019 handbook",
     "ref": "PDF pp. 104, 180",
     "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Modern_Classics_Owners_Handbook_English.pdf?v=1587544424#page=104"
-  },
-  "184": {
-    "grade": "SAE 10W-30",
-    "spec": "API SJ or higher · JASO T 903 MA",
-    "note": "Pro Honda GN4 four-stroke oil or equivalent. Avoid oils labelled “Energy Conserving” or “Resource Conserving”.",
-    "scope": "CBR650R · US and Canada · 2023",
-    "ref": "ManualsLib pp. 77, 139",
-    "url": "https://www.manualslib.com/manual/3460221/Honda-Cbr650r-2023.html?page=139#manual"
   },
   "185": {
     "grade": "SAE 5W-40",
@@ -901,12 +841,45 @@
     }
   },
   "203": {
-    "grade": "SAE 10W-40",
-    "spec": "SF or SG",
-    "note": "The Finnish handbook lists 10W-40 for year-round use. Check its chart for other viscosities.",
-    "scope": "NT650V Deauville · Finnish handbook · 2004–05",
-    "ref": "PDF p. 39",
-    "url": "https://www.hondabikes.fi/content/download/6963/43352/file/NT650V%202004-05%20k%C3%A4sikirja.pdf#page=39"
+    "editions": [
+      {
+        "years": [
+          1999
+        ],
+        "grade": "SAE 10W-40",
+        "spec": "SF or SG",
+        "note": "The Finnish handbook lists 10W-40 for year-round use. Check its chart for other viscosities.",
+        "scope": "NT650V Deauville · Finnish handbook · 1999",
+        "ref": "PDF p. 16",
+        "url": "https://www.hondabikes.fi/content/download/6959/43336/file/NT650V%201999%20k%C3%A4sikirja.pdf#page=16"
+      },
+      {
+        "years": [
+          2000,
+          2001,
+          2002,
+          2003
+        ],
+        "grade": "SAE 10W-40",
+        "spec": "SF or SG",
+        "note": "The Finnish handbook lists 10W-40 for year-round use. Check its chart for other viscosities.",
+        "scope": "NT650V Deauville · Finnish handbook · 2000–03",
+        "ref": "PDF p. 16",
+        "url": "https://www.hondabikes.fi/content/download/6960/43340/file/NT650V%202000-2003%20k%C3%A4sikirja.pdf#page=16"
+      },
+      {
+        "years": [
+          2004,
+          2005
+        ],
+        "grade": "SAE 10W-40",
+        "spec": "SF or SG",
+        "note": "The Finnish handbook lists 10W-40 for year-round use. Check its chart for other viscosities.",
+        "scope": "NT650V Deauville · Finnish handbook · 2004–05",
+        "ref": "PDF p. 39",
+        "url": "https://www.hondabikes.fi/content/download/6963/43352/file/NT650V%202004-05%20k%C3%A4sikirja.pdf#page=39"
+      }
+    ]
   },
   "204": {
     "grade": "SAE 10W-30",
@@ -1076,14 +1049,6 @@
     "ref": "PDF pp. 95, 94, 142",
     "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Tiger-Sport_EN_01.pdf?v=1587544428#page=95"
   },
-  "254": {
-    "grade": "SAE 10W-30",
-    "spec": "API SJ or higher · JASO T 903 MA",
-    "note": "Honda four-stroke motorcycle oil or equivalent. Avoid oils labelled “Energy Conserving” or “Resource Conserving”.",
-    "scope": "CBR600R3 · 2024",
-    "ref": "ManualsLib pp. 123, 124, 186",
-    "url": "https://www.manualslib.com/manual/3456222/Honda-Cbr600r3-2024.html?page=186#manual"
-  },
   "256": {
     "grade": "SAE 10W-40 or 20W-50",
     "spec": "Harley-Davidson H-D 360 multigrade",
@@ -1131,14 +1096,6 @@
     "scope": "R 1150 RT · April 2003 GB maintenance instructions",
     "ref": "PDF p. 71 (printed p. 69)",
     "url": "https://manuals.bmw-motorrad.com/manuals/BA-Extern/IN/BA-INTERNET-COM/PDF/R_0417_WA_0902_R850-1150RT_01.pdf#page=71"
-  },
-  "275": {
-    "grade": "SAE 10W-30",
-    "spec": "API SJ or higher · JASO T 903 MA",
-    "note": "Honda four-stroke motorcycle oil or equivalent. Avoid oils labelled “Energy Conserving” or “Resource Conserving”.",
-    "scope": "CB750A Hornet · 2025",
-    "ref": "PDF pp. 112, 185",
-    "url": "https://2rom-prd-data.hondamotopub.com/om/HMEE/CB750A/2025/CB750_OM_32MLB610_eng_WEB.pdf#page=185"
   },
   "276": {
     "grade": "SAE 10W-40 or 10W-50",
@@ -1236,14 +1193,6 @@
     "ref": "PDF pp. 81, 157",
     "url": "https://motos.honda.es/wp-content/uploads/manuales/NC750S.pdf#page=157"
   },
-  "298": {
-    "grade": "SAE 10W-30",
-    "spec": "API SJ or higher · JASO T 903 MA",
-    "note": "Honda four-stroke motorcycle oil or equivalent. Avoid oils labelled “Energy Conserving” or “Resource Conserving”.",
-    "scope": "NT1100 · 2025",
-    "ref": "ManualsLib pp. 247, 340",
-    "url": "https://www.manualslib.com/manual/3943873/Honda-Nt1100-2025.html?page=340#manual"
-  },
   "300": {
     "grade": "SAE 10W-40 or 20W-50",
     "spec": "Harley-Davidson H-D 360 multigrade",
@@ -1316,14 +1265,6 @@
     "ref": "PDF p. 135 (printed p. 133)",
     "url": "https://manuals.bmw-motorrad.com/manuals/BA-Extern/IN/BA-INTERNET-COM/PDF/F_0B13_RM_0815_07.pdf#page=135"
   },
-  "324": {
-    "grade": "SAE 10W-30",
-    "spec": "API SG or higher · JASO T 903 MA",
-    "note": "Pro Honda GN4 four-stroke oil or equivalent. Avoid oils labelled “Energy Conserving” or “Resource Conserving”.",
-    "scope": "CMX1100A / D · US and Canada · 2021",
-    "ref": "ManualsLib pp. 98, 169",
-    "url": "https://www.manualslib.com/manual/3882301/Honda-Cmx1100a-2021.html?page=169#manual"
-  },
   "330": {
     "grade": "SAE 15W-40 or 10W-40",
     "spec": "Mineral · API SF–SH",
@@ -1331,14 +1272,6 @@
     "scope": "F 800 ST 2007",
     "ref": "ManualsLib pp. 127–128",
     "url": "https://www.manualslib.com/manual/2123015/Bmw-F-800-St-2007.html?page=127#manual"
-  },
-  "331": {
-    "grade": "SAE 10W-30",
-    "spec": "API SJ or higher · JASO T 903 MA",
-    "note": "Honda four-stroke motorcycle oil or equivalent. Avoid oils labelled “Energy Conserving” or “Resource Conserving”.",
-    "scope": "XL750 Transalp · 2023",
-    "ref": "ManualsLib pp. 117, 180",
-    "url": "https://www.manualslib.com/manual/3610167/Honda-Xl750-2023.html?page=180#manual"
   },
   "335": {
     "grade": "SAE 10W-60",
@@ -1532,14 +1465,6 @@
     "spec": "Shell Advance 4T Ultra",
     "note": "Use a different viscosity only if the manual’s chart allows it for your local average temperature."
   },
-  "380": {
-    "grade": "SAE 10W-30",
-    "spec": "API SJ or higher · JASO T 903 MA",
-    "note": "Pro Honda GN4 four-stroke oil or equivalent. Avoid oils labelled “Energy Conserving” or “Resource Conserving”.",
-    "scope": "CB750 · US and Canada · 2025",
-    "ref": "ManualsLib pp. 112, 184",
-    "url": "https://www.manualslib.com/manual/3721854/Honda-Cb750-2025.html?page=184#manual"
-  },
   "383": {
     "grade": "SAE 10W-40",
     "spec": "API SE, SF or SG · Alternatively, API SH or SJ with JASO MA",
@@ -1588,14 +1513,6 @@
     "spec": "Shell Advance Ultra 4",
     "note": "Use a different viscosity only if the manual’s chart allows it for your local average temperature."
   },
-  "398": {
-    "grade": "SAE 10W-40",
-    "scope": "999R only",
-    "ref": "Handbook p. 76 · ManualsLib p. 169",
-    "url": "https://www.manualslib.com/manual/2393743/Ducati-999r.html?page=169#manual",
-    "spec": "Shell Advance Ultra 4",
-    "note": "Use a different viscosity only if the manual’s chart allows it for your local average temperature."
-  },
   "401": {
     "grade": "SAE 10W-40",
     "note": "10W-40 is one option for about −10 to 45 °C. Check the ambient temperature chart for 10W-30, 15W-40, 20W-40 or 20W-50. Avoid additives, diesel ratings of CD or higher and “Energy Conserving II” or higher.",
@@ -1603,5 +1520,13 @@
     "scope": "MT-03, 660 cc single-cylinder, 2007",
     "spec": "API SE or higher",
     "url": "https://www.manualslib.com/manual/4503598/Yamaha-Mt-03-2007.html?page=90#manual"
+  },
+  "402": {
+    "grade": "SAE 15W-50",
+    "scope": "Tornado Tre Novecento 900 · 2003 handbook",
+    "ref": "Handbook pp. 63, 87",
+    "url": "https://www.manualslib.com/manual/1050158/Benelli-Tornado-Tre-Novecento-900.html?page=34#manual",
+    "spec": "Synthetic · API SJ · JASO MA · CCMC G4",
+    "note": "If unavailable, Benelli specifies a fully synthetic alternative meeting or exceeding API SJ, ACEA A3, JASO MA and CCMC G4. Confirm the oil for the Limited Edition with Benelli."
   }
 }

@@ -4,17 +4,17 @@ import {build} from 'esbuild'
 const code = await build({entryPoints:['src/data.js'], bundle:true, write:false, format:'esm',platform:'node'})
 const {bikes,bikesById,baseFilter,getResults,modelFor,yearOptions,yearLabel,makes,isDirect,normalise,linkAction,readLocal,storeLocal}=await import('data:text/javascript;base64,'+Buffer.from(code.outputFiles[0].contents).toString('base64'))
 const find = query=>getResults({...baseFilter,query})
-assert.equal(bikes.length,200)
+assert.equal(bikes.length,187)
 assert.equal(makes.length,13)
 assert.equal(new Set(bikes.map(b=>b.type)).size,6)
-assert.equal(bikes.filter(b=>b.library).length,175)
-assert.equal(bikes.filter(isDirect).length,180)
+assert.equal(bikes.filter(b=>b.library).length,162)
+assert.equal(bikes.filter(isDirect).length,167)
 assert.ok(!('type' in baseFilter))
 assert.equal(getResults(baseFilter).length,bikes.length)
 assert.equal(bikes.filter(b=>b.type==='Model search').length,0)
-assert.equal(getResults({...baseFilter,make:'Honda'}).length,37)
+assert.equal(getResults({...baseFilter,make:'Honda'}).length,25)
 assert.equal(find('this-is-not-a-motorcycle').length,0)
-for(const [q,id] of Object.entries({'R 1200 R':321,'Yamaha MT07':25,'CB750 Hornet':275,'MT-03':401,'TMAX 530':278})){
+for(const [q,id] of Object.entries({'R 1200 R':321,'Yamaha MT07':25,'NT650V Deauville':203,'MT-03':401,'TMAX 530':278})){
   assert.deepEqual(find(q).map(b=>b.id),[id],q)
 }
 assert.deepEqual(find('Ninja ZX-6R').map(b=>b.model),['Ninja ZX-6R · 2002','Ninja ZX-6R · 2024'])
@@ -25,9 +25,9 @@ assert.deepEqual(getResults({...zx,year:'2002'}).map(b=>b.id),[53])
 assert.deepEqual(getResults({...zx,year:'2024'}).map(b=>b.id),[32])
 const deauville=getResults({...baseFilter,make:'Honda',model:'NT650V Deauville',year:'2001'})
 assert.equal(deauville.length,1)
-assert.equal(yearLabel(deauville[0]),'1998–2005')
+assert.equal(yearLabel(deauville[0]),'1999–2005')
 assert.ok(yearOptions(bikes).every(year=>/^\d{4}$/.test(year)))
-for(const id of [156,223])assert.ok(!bikesById.has(id))
+for(const id of [21,30,36,90,156,163,176,184,223,254,275,298,324,331,380,398])assert.ok(!bikesById.has(id))
 for(const b of bikes){
   assert.ok(['handbook','listed'].includes(b.yearBasis))
   assert.ok(b.referenceYears.length&&b.referenceYears.every(Number.isInteger),b.model)
@@ -81,7 +81,7 @@ assert.equal(readLocal('dark',false),true)
 memory.set('tclocs.dark','broken json')
 assert.equal(readLocal('dark',false),false)
 
-console.log('Verified all 200 models, '+tests.size+' distinct searches, sorting, manual links and display preferences.')
+console.log('Verified all '+bikes.length+' models, '+tests.size+' distinct searches, sorting, manual links and display preferences.')
 
 // Bundle both inspection modules together so the tests exercise the same checklist as the app.
 const inspectionCode=await build({
@@ -180,17 +180,18 @@ console.log('Verified six TCLOCS sections and 30 checks, progress, undo, complet
 
 // Check the tyre reference independently of any one manual's layout.
 const specBundle=await build({
-  stdin:{contents:"export * from './src/tyreData.js'; export * from './src/data.js'",resolveDir:process.cwd()},
+  stdin:{contents:"export * from './src/tyreData.js'; export {default as tyres} from './src/tyres.json'; export * from './src/data.js'",resolveDir:process.cwd()},
   bundle:true,write:false,format:'esm',platform:'node'
 })
 const spec=await import('data:text/javascript;base64,'+Buffer.from(specBundle.outputFiles[0].contents).toString('base64'))
-const lookup=(id)=>spec.tyreData(spec.bikesById.get(id))
+assert.deepEqual(Object.keys(spec.tyres).map(Number),bikes.map(b=>b.id).sort((a,b)=>a-b))
+const lookup=(id,year)=>spec.tyreData(spec.bikesById.get(id),year)
 const completePair=table=>!!table?.length && table.every(row=>row[1]!=='—'&&row[2]!=='—')
-for (const bike of bikes){
-  const v=spec.tyreData(bike)
+for (const bike of bikes)for(const year of bike.referenceYears){
+  const v=spec.tyreData(bike,year)
   assert.ok(v,bike.model)
   if(v.p||v.t||v.wear){
-    assert.ok(v.ref&&v.url&&new URL(v.url).protocol==='https:'&&spec.tyreScope(bike),bike.model)
+    assert.ok(v.ref&&v.url&&new URL(v.url).protocol==='https:'&&spec.tyreScope(bike,year),bike.model)
   }else assert.ok(v.reason,bike.model)
   for(const [field,unit] of [['p',/kpa|psi|bar|kgf?\/cm²|atm/i],['t',/mm|in\b|″/i]]){
     for(const row of v[field]||[]){
@@ -203,18 +204,21 @@ for (const bike of bikes){
     }
   }
 }
-const tyreSpecs=bikes.map(spec.tyreData)
-assert.equal(tyreSpecs.filter(v=>completePair(v.p)&&completePair(v.t)).length,173)
+const tyreSpecs=bikes.map(b=>spec.tyreData(b,b.referenceYears[0]))
+assert.equal(tyreSpecs.filter(v=>completePair(v.p)&&completePair(v.t)).length,162)
 assert.ok(tyreSpecs.every(v=>v.p||v.t))
-assert.equal(tyreSpecs.filter(v=>v.wear&&!v.t).length,23)
-assert.equal(bikes.filter(b=>completePair(spec.tyreData(b).p)).length,195)
-assert.equal(bikes.filter(b=>completePair(spec.tyreData(b).t)).length,177)
+assert.equal(tyreSpecs.filter(v=>v.wear&&!v.t).length,22)
+assert.equal(tyreSpecs.filter(v=>completePair(v.p)).length,184)
+assert.equal(tyreSpecs.filter(v=>completePair(v.t)).length,165)
 assert.deepEqual(lookup(401).p[0],['Cold, 0–90 kg','210 kPa (30 psi)','230 kPa (33 psi)'])
 assert.deepEqual(lookup(401).t[0],['Minimum','1.6 mm','1.6 mm'])
 assert.equal(lookup(278).p[1][2],'280 kPa (41 psi)')
-assert.equal(lookup(176).p[0][2],'—')
-for(const id of [379,389,396,398])assert.ok(!lookup(id).p&&lookup(id).reason.includes('conflict'))
-console.log('Checked all 200 tyre records, references, numeric units, load conditions and incomplete entries.')
+assert.equal(lookup(402).p[0][2],'250 kPa (2.5 bar)')
+assert.equal(lookup(203),undefined)
+assert.equal(lookup(203,1999).p[0][1],'2.50 kg/cm²')
+assert.equal(lookup(203,2004).p[0][1],'250 kPa')
+for(const id of [379,389,396])assert.ok(!lookup(id).p&&lookup(id).reason.includes('conflict'))
+console.log('Checked all '+bikes.length+' tyre records, references, numeric units, load conditions and incomplete entries.')
 
 // Oil recommendations are tied to the same stable IDs as the manuals.
 const oilBundle=await build({
@@ -223,8 +227,8 @@ const oilBundle=await build({
 })
 const oil=await import('data:text/javascript;base64,'+Buffer.from(oilBundle.outputFiles[0].contents).toString('base64'))
 assert.deepEqual(Object.keys(oil.oils).map(Number),bikes.map(b=>b.id).sort((a,b)=>a-b))
-for(const bike of bikes){
-  const {scope,grade,spec:quality,ref,url,other}=oil.oilData(bike)
+for(const bike of bikes)for(const year of bike.referenceYears){
+  const {scope,grade,spec:quality,ref,url,other}=oil.oilData(bike,year)
   assert.ok(scope && quality && ref && new URL(url).protocol==='https:',bike.model)
   assert.match(grade,/^SAE \d{1,2}W-\d{2}( or \d{1,2}W-\d{2})*$/)
   if(other)assert.ok(other.ref && new URL(other.url).protocol==='https:')
@@ -237,5 +241,70 @@ for(const id of [114,252]){
   assert.equal(oil.oils[id].grade,'SAE 10W-40')
   assert.match(oil.oils[id].note,/conflict/i)
 }
-assert.equal(oil.oils[176].other.url.includes('Novecento'),true)
+assert.ok(oil.oils[402].url.includes('Novecento'))
+assert.equal(oil.oilData(bikesById.get(203)),undefined)
 console.log('Verified engine oil recommendations and handbook references for every model.')
+
+// Keep maintenance figures tied to a specific bike, handbook and fastener.
+const torqueBundle=await build({
+  stdin:{contents:"export * from './src/torqueData.js'; export {default as torques} from './src/torque.json'",resolveDir:process.cwd()},
+  bundle:true,write:false,format:'esm',platform:'node'
+})
+const {torques,torqueData,torqueSource,needsMaintenanceYear}=await import('data:text/javascript;base64,'+Buffer.from(torqueBundle.outputFiles[0].contents).toString('base64'))
+assert.deepEqual(Object.keys(torques).map(Number),bikes.map(b=>b.id).sort((a,b)=>a-b))
+assert.equal(torqueData(null),undefined)
+assert.equal(torqueData({id:156}),undefined)
+let totalRows=0
+for(const bike of bikes){
+  const entry=torques[bike.id]
+  assert.equal(needsMaintenanceYear(bike),!!entry.editions)
+  if(entry.editions){
+    assert.equal(torqueData(bike),undefined)
+    const years=entry.editions.flatMap(d=>d.years)
+    assert.ok(years.length && new Set(years).size===years.length)
+    assert.deepEqual(years.sort((a,b)=>a-b),bike.referenceYears)
+    for(const year of years){
+      const book=torqueData(bike,year).url
+      assert.equal(oil.oilData(bike,year).url.split('#')[0],book)
+      assert.equal(spec.tyreSource(bike,year).split('#')[0],book)
+    }
+  }
+  for(const data of entry.editions||[entry]){
+    assert.ok(data.scope&&data.rows.length&&new URL(data.url).protocol==='https:',bike.model)
+    if(data.kind){
+      assert.equal(data.kind,'variant')
+      assert.ok(data.note)
+    }
+    for(const year of data.years||bike.referenceYears)assert.equal(torqueData(bike,String(year)),data)
+    const labels=new Set()
+    for(const row of data.rows){
+      assert.ok(row.part&&row.ref&&!labels.has(row.part.toLowerCase()),bike.model+' '+row.part)
+      labels.add(row.part.toLowerCase())
+      assert.match(row.nm,/^\d+(?:\.\d+)?(?:–\d+(?:\.\d+)?)?$/)
+      const [low,high=low]=row.nm.split('–').map(Number)
+      assert.ok(low>0&&high>=low)
+      const original=new URL(row.url||data.url)
+      assert.equal(original.protocol,'https:')
+      if(row.ref.startsWith('PDF p. '))original.hash='page='+row.ref.slice(7)
+      if(row.ref.startsWith('ManualsLib p. ')){
+        original.searchParams.set('page',row.ref.split(' ').at(-1))
+        original.hash='manual'
+      }
+      assert.equal(torqueSource(data,row),original.href)
+      totalRows++
+    }
+  }
+}
+const torqueFor=(id,part,year)=>torqueData(bikesById.get(id),year)?.rows.find(r=>r.part===part)?.nm
+assert.equal(torqueFor(202,'Engine drain plug'),'12')
+assert.equal(torqueFor(202,'Oil tank drain plug'),'15')
+assert.equal(torqueFor(32,'Rear axle nut'),'130')
+assert.equal(torqueFor(53,'Rear axle nut'),'125')
+assert.equal(torqueFor(25,'Rear axle nut'),'105')
+assert.equal(torqueFor(218,'Front axle bolt · 101 Scout'),'80')
+assert.equal(torqueFor(218,'Front axle bolt · Classic, Bobber, Super and Sport Scout'),'70')
+assert.equal(torqueData(bikesById.get(203),'1998'),undefined)
+assert.equal(torqueFor(203,'Engine oil drain plug',2001),'34')
+assert.equal(torqueFor(203,'Engine oil drain plug',2005),'29')
+assert.ok(!torques[402].rows.some(row=>/drain plug/i.test(row.part)))
+console.log('Checked '+totalRows+' torque entries, editions, units, restrictions and source links for '+bikes.length+' bikes.')

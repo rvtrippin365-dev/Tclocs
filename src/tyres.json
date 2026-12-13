@@ -207,26 +207,6 @@
     "url": "https://www.manualslib.com/manual/538499/Triumph-Bonneville.html?page=107#manual",
     "ref": "ManualsLib pp. 107, 118, 85"
   },
-  "21": {
-    "p": [
-      [
-        "Cold",
-        "250 kPa (36 psi)",
-        "290 kPa (42 psi)"
-      ]
-    ],
-    "t": [
-      [
-        "Minimum",
-        "1.5 mm",
-        "2.0 mm"
-      ]
-    ],
-    "ref": "ManualsLib pp. 119, 120, 185",
-    "url": "https://www.manualslib.com/manual/3782177/Honda-Cbr1000rr-2024.html?page=185#manual",
-    "scope": "US and Canadian edition · 2024",
-    "wear": "Replace the tyre immediately if a tread wear indicator becomes visible."
-  },
   "24": {
     "p": [
       [
@@ -335,26 +315,6 @@
     "url": "https://www.manualslib.com/manual/744509/Honda-Vfr800a-2005.html?page=228#manual",
     "scope": "VFR800/A Interceptor, 2005"
   },
-  "30": {
-    "p": [
-      [
-        "Cold",
-        "250 kPa (36 psi)",
-        "290 kPa (42 psi)"
-      ]
-    ],
-    "t": [
-      [
-        "Minimum",
-        "1.5 mm",
-        "2.0 mm"
-      ]
-    ],
-    "ref": "ManualsLib pp. 52, 53, 119",
-    "url": "https://www.manualslib.com/manual/3579867/Honda-Cbr600rr-2024.html?page=119#manual",
-    "scope": "US edition · 2024",
-    "wear": "Replace the tyre immediately if a tread wear indicator becomes visible."
-  },
   "31": {
     "p": [
       [
@@ -434,26 +394,6 @@
     "ref": "ManualsLib pp. 206, 257",
     "url": "https://www.manualslib.com/manual/2999959/Bmw-S-1000-Rr-2021.html?page=257#manual",
     "reason": "No numeric tread limit was verified."
-  },
-  "36": {
-    "p": [
-      [
-        "Cold",
-        "250 kPa (36 psi)",
-        "290 kPa (42 psi)"
-      ]
-    ],
-    "t": [
-      [
-        "Minimum",
-        "1.5 mm",
-        "2.0 mm"
-      ]
-    ],
-    "ref": "ManualsLib pp. 119, 121, 186",
-    "url": "https://www.manualslib.com/manual/3782890/Honda-Nc750x-2024.html?page=186#manual",
-    "scope": "US and Canadian edition · 2024",
-    "wear": "Replace the tyre immediately if a tread wear indicator becomes visible."
   },
   "41": {
     "p": [
@@ -1111,26 +1051,6 @@
     "wear": "Triumph recommends replacing tyres before they reach the minimum depth.",
     "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Modern_Classics_Owners_Handbook_English.pdf?v=1587544424#page=171",
     "ref": "PDF pp. 136, 163, 167, 171"
-  },
-  "90": {
-    "p": [
-      [
-        "Cold",
-        "250 kPa (36 psi)",
-        "290 kPa (42 psi)"
-      ]
-    ],
-    "t": [
-      [
-        "Minimum",
-        "1.5 mm",
-        "2.0 mm"
-      ]
-    ],
-    "ref": "ManualsLib pp. 113, 114, 184",
-    "url": "https://www.manualslib.com/manual/3791818/Honda-Cb1000r-2024.html?page=184#manual",
-    "scope": "US and Canadian edition · 2024",
-    "wear": "Replace the tyre immediately if a tread wear indicator becomes visible."
   },
   "92": {
     "ref": "ManualsLib pp. 92, 93",
@@ -2086,26 +2006,6 @@
     "scope": "CRF1100AL / DL series, handbook for Malaysia, Indonesia and Taiwan · 2019",
     "wear": "Replace the tyre immediately if a tread wear indicator becomes visible."
   },
-  "163": {
-    "p": [
-      [
-        "Cold",
-        "250 kPa (36 psi)",
-        "290 kPa (42 psi)"
-      ]
-    ],
-    "t": [
-      [
-        "Minimum",
-        "1.5 mm",
-        "2.0 mm"
-      ]
-    ],
-    "ref": "ManualsLib pp. 116, 117, 177",
-    "url": "https://www.manualslib.com/manual/3749377/Honda-Cb650r-2025.html?page=177#manual",
-    "scope": "US and Canadian edition · 2025",
-    "wear": "Replace the tyre immediately if a tread wear indicator becomes visible."
-  },
   "164": {
     "p": [
       [
@@ -2279,21 +2179,6 @@
     "wear": "Replace the tyre as soon as the centre tread reaches the specified minimum.",
     "url": "https://www.manualslib.com/manual/3490743/Yamaha-Tracer-9-GtPlus-2023.html?page=124#manual"
   },
-  "176": {
-    "ref": "ManualsLib p. 39",
-    "url": "https://www.manualslib.com/manual/1050909/Benelli-Tornado-Tre1130.html?page=39#manual",
-    "p": [
-      [
-        "Cold, standard",
-        "250 kPa (36.25 psi)",
-        "—"
-      ]
-    ],
-    "wear": "Follow the applicable Highway Code minimum.",
-    "scope": "Tornado Tre 1130 only",
-    "note": "Check after parking for at least three hours. The rear pressure is inconsistent across units. Confirm with Benelli before inflating or adjusting for long trips.",
-    "reason": "Rear pressure and numerical tread limit unverified."
-  },
   "177": {
     "p": [
       [
@@ -2357,26 +2242,6 @@
     "wear": "Triumph recommends replacing tyres before they reach the minimum depth.",
     "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Modern_Classics_Owners_Handbook_English.pdf?v=1587544424#page=179",
     "ref": "PDF pp. 136, 179"
-  },
-  "184": {
-    "p": [
-      [
-        "Cold",
-        "250 kPa (36 psi)",
-        "290 kPa (42 psi)"
-      ]
-    ],
-    "t": [
-      [
-        "Minimum",
-        "1.5 mm",
-        "2.0 mm"
-      ]
-    ],
-    "ref": "ManualsLib pp. 80, 81, 139",
-    "url": "https://www.manualslib.com/manual/3460221/Honda-Cbr650r-2023.html?page=139#manual",
-    "scope": "US and Canadian edition · 2023",
-    "wear": "Replace the tyre immediately if a tread wear indicator becomes visible."
   },
   "185": {
     "p": [
@@ -2574,23 +2439,78 @@
     "note": "For the road tyres listed on page 112 only."
   },
   "203": {
-    "p": [
-      [
-        "Cold",
-        "250 kPa",
-        "290 kPa"
-      ]
-    ],
-    "t": [
-      [
-        "Minimum",
-        "1.5 mm",
-        "2.0 mm"
-      ]
-    ],
-    "scope": "NT650V 2004–05, Finnish handbook",
-    "ref": "PDF p. 21",
-    "url": "https://www.hondabikes.fi/content/download/6963/43352/file/NT650V%202004-05%20k%C3%A4sikirja.pdf#page=21"
+    "editions": [
+      {
+        "years": [
+          1999
+        ],
+        "p": [
+          [
+            "Cold",
+            "2.50 kg/cm²",
+            "2.90 kg/cm²"
+          ]
+        ],
+        "t": [
+          [
+            "Minimum",
+            "1.5 mm",
+            "2.0 mm"
+          ]
+        ],
+        "scope": "NT650V 1999, Finnish handbook",
+        "ref": "PDF pp. 16–17",
+        "url": "https://www.hondabikes.fi/content/download/6959/43336/file/NT650V%201999%20k%C3%A4sikirja.pdf#page=16"
+      },
+      {
+        "years": [
+          2000,
+          2001,
+          2002,
+          2003
+        ],
+        "p": [
+          [
+            "Cold",
+            "2.50 kg/cm²",
+            "2.90 kg/cm²"
+          ]
+        ],
+        "t": [
+          [
+            "Minimum",
+            "1.5 mm",
+            "2.0 mm"
+          ]
+        ],
+        "scope": "NT650V 2000–03, Finnish handbook",
+        "ref": "PDF pp. 16–17",
+        "url": "https://www.hondabikes.fi/content/download/6960/43340/file/NT650V%202000-2003%20k%C3%A4sikirja.pdf#page=16"
+      },
+      {
+        "years": [
+          2004,
+          2005
+        ],
+        "p": [
+          [
+            "Cold",
+            "250 kPa",
+            "290 kPa"
+          ]
+        ],
+        "t": [
+          [
+            "Minimum",
+            "1.5 mm",
+            "2.0 mm"
+          ]
+        ],
+        "scope": "NT650V 2004–05, Finnish handbook",
+        "ref": "PDF p. 21",
+        "url": "https://www.hondabikes.fi/content/download/6963/43352/file/NT650V%202004-05%20k%C3%A4sikirja.pdf#page=21"
+      }
+    ]
   },
   "204": {
     "p": [
@@ -3077,31 +2997,6 @@
     "url": "https://cdn.shopify.com/s/files/1/0345/2492/1988/files/Tiger-Sport_EN_01.pdf?v=1587544428#page=140",
     "ref": "PDF pp. 115, 140"
   },
-  "254": {
-    "p": [
-      [
-        "Rider only",
-        "250 kPa (36 psi)",
-        "290 kPa (42 psi)"
-      ],
-      [
-        "With passenger",
-        "250 kPa (36 psi)",
-        "290 kPa (42 psi)"
-      ]
-    ],
-    "t": [
-      [
-        "Minimum",
-        "1.5 mm",
-        "2.0 mm"
-      ]
-    ],
-    "ref": "ManualsLib pp. 15, 128, 186",
-    "url": "https://www.manualslib.com/manual/3456222/Honda-Cbr600r3-2024.html?page=186#manual",
-    "scope": "CBR600R3 · 2024",
-    "wear": "Replace the tyre immediately if a tread wear indicator becomes visible."
-  },
   "256": {
     "p": [
       [
@@ -3258,30 +3153,6 @@
     ],
     "ref": "ManualsLib pp. 40, 41",
     "url": "https://www.manualslib.com/manual/2539006/Bmw-R-1150-Rt-2003.html?page=41#manual"
-  },
-  "275": {
-    "p": [
-      [
-        "Rider only",
-        "250 kPa (36 psi)",
-        "290 kPa (42 psi)"
-      ],
-      [
-        "With passenger",
-        "250 kPa (36 psi)",
-        "290 kPa (42 psi)"
-      ]
-    ],
-    "t": [
-      [
-        "Minimum",
-        "1.5 mm",
-        "2.0 mm"
-      ]
-    ],
-    "wear": "Replace the tyre immediately if a tread wear indicator becomes visible.",
-    "ref": "PDF pp. 15, 117, 185",
-    "url": "https://2rom-prd-data.hondamotopub.com/om/HMEE/CB750A/2025/CB750_OM_32MLB610_eng_WEB.pdf#page=185"
   },
   "276": {
     "p": [
@@ -3544,30 +3415,6 @@
     "ref": "PDF pp. 12, 85, 157",
     "url": "https://motos.honda.es/wp-content/uploads/manuales/NC750S.pdf#page=157"
   },
-  "298": {
-    "p": [
-      [
-        "Rider only",
-        "250 kPa (36 psi)",
-        "290 kPa (42 psi)"
-      ],
-      [
-        "With passenger",
-        "250 kPa (36 psi)",
-        "290 kPa (42 psi)"
-      ]
-    ],
-    "t": [
-      [
-        "Minimum",
-        "1.5 mm",
-        "2.0 mm"
-      ]
-    ],
-    "ref": "ManualsLib pp. 17, 252, 340",
-    "url": "https://www.manualslib.com/manual/3943873/Honda-Nt1100-2025.html?page=340#manual",
-    "wear": "Replace the tyre immediately if a tread wear indicator becomes visible."
-  },
   "300": {
     "p": [
       [
@@ -3752,26 +3599,6 @@
     "url": "https://www.manualslib.com/manual/2129244/Bmw-F-800-Gt-2015.html?page=139#manual",
     "reason": "No numeric tread limit was verified."
   },
-  "324": {
-    "p": [
-      [
-        "Cold",
-        "225 kPa (33 psi)",
-        "225 kPa (33 psi)"
-      ]
-    ],
-    "t": [
-      [
-        "Minimum",
-        "1.5 mm",
-        "2.0 mm"
-      ]
-    ],
-    "ref": "ManualsLib pp. 102, 103, 169",
-    "url": "https://www.manualslib.com/manual/3882301/Honda-Cmx1100a-2021.html?page=169#manual",
-    "scope": "US and Canadian edition · 2021",
-    "wear": "Replace the tyre immediately if a tread wear indicator becomes visible."
-  },
   "330": {
     "p": [
       [
@@ -3789,30 +3616,6 @@
     "ref": "ManualsLib pp. 95, 131",
     "url": "https://www.manualslib.com/manual/2123015/Bmw-F-800-St-2007.html?page=131#manual",
     "reason": "No numeric tread limit was verified."
-  },
-  "331": {
-    "p": [
-      [
-        "Rider only",
-        "225 kPa (33 psi)",
-        "250 kPa (36 psi)"
-      ],
-      [
-        "With passenger",
-        "225 kPa (33 psi)",
-        "280 kPa (41 psi)"
-      ]
-    ],
-    "t": [
-      [
-        "Minimum",
-        "3.0 mm",
-        "3.0 mm"
-      ]
-    ],
-    "ref": "ManualsLib pp. 14, 122, 180",
-    "url": "https://www.manualslib.com/manual/3610167/Honda-Xl750-2023.html?page=180#manual",
-    "wear": "Replace the tyre immediately if a tread wear indicator becomes visible."
   },
   "335": {
     "p": [
@@ -4344,26 +4147,6 @@
     "url": "https://assets.ctfassets.net/oifkva25gsx4/7a90krsi8IFGx0mAfyJdcV/cbf2ee204409935148097452e141ee66/OM_-_848_Evo_-_EN_-_MY13.pdf#page=107",
     "reason": "The printed bar and kg/cm² figures conflict. Confirm cold pressures with Ducati for your exact bike."
   },
-  "380": {
-    "p": [
-      [
-        "Cold",
-        "250 kPa (36 psi)",
-        "290 kPa (42 psi)"
-      ]
-    ],
-    "t": [
-      [
-        "Minimum",
-        "1.5 mm",
-        "2.0 mm"
-      ]
-    ],
-    "ref": "ManualsLib pp. 116, 117, 184",
-    "url": "https://www.manualslib.com/manual/3721854/Honda-Cb750-2025.html?page=184#manual",
-    "scope": "US and Canadian edition · 2025",
-    "wear": "Replace the tyre immediately if a tread wear indicator becomes visible."
-  },
   "383": {
     "p": [
       [
@@ -4489,19 +4272,6 @@
     "url": "https://www.manualslib.com/manual/3152715/Ducati-749s-2005.html?page=175#manual",
     "reason": "The printed bar and kg/cm² figures conflict. Confirm cold pressures with Ducati for your exact bike."
   },
-  "398": {
-    "t": [
-      [
-        "Minimum at most worn point",
-        "2 mm",
-        "2 mm"
-      ]
-    ],
-    "scope": "999R",
-    "ref": "ManualsLib pp. 167, 168",
-    "url": "https://www.manualslib.com/manual/2393743/Ducati-999r.html?page=167#manual",
-    "reason": "The printed bar and kg/cm² figures conflict. Confirm cold pressures with Ducati for your exact bike."
-  },
   "401": {
     "ref": "ManualsLib pp. 60–61, 90",
     "p": [
@@ -4532,5 +4302,25 @@
     "scope": "MT-03, 660 cc single-cylinder, 2007",
     "note": "Load includes rider, passenger, luggage and accessories.",
     "url": "https://www.manualslib.com/manual/4503598/Yamaha-Mt-03-2007.html?page=60#manual"
+  },
+  "402": {
+    "p": [
+      [
+        "Cold, Dunlop D207F RR",
+        "250 kPa (2.5 bar)",
+        "250 kPa (2.5 bar)"
+      ]
+    ],
+    "t": [
+      [
+        "Minimum",
+        "1.6 mm",
+        "2.0 mm"
+      ]
+    ],
+    "scope": "Tornado Tre 900 Limited Edition only · UK workshop manual",
+    "note": "Use only for the Limited Edition and the tyres shown. The standard 900 handbook gives a different rear pressure. Confirm settings with Benelli before long trips.",
+    "ref": "ManualsLib pp. 19–20, 93",
+    "url": "https://www.manualslib.com/manual/1052731/Benelli-Tornado-Tre-Novicento-903.html?page=19#manual"
   }
 }

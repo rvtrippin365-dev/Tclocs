@@ -1,24 +1,25 @@
-"""Join the current TCLOCS directory and its two handbook references by bike ID."""
+"""Join the TCLOCS directory and its maintenance references by bike ID."""
 import json
 from pathlib import Path
 import sys
 
 
 def load_bikes():
-    """Return one record per directory entry, with nested oil and tyre records."""
+    """Return bikes with nested oil, tyres and torque records, preserving all editions."""
     root = Path(__file__).resolve().parent.parent
 
     def read(relative):
         return json.loads((root / relative).read_text(encoding="utf-8"))
 
     bikes = read("assets/data.json")["bikes"]
-    oil = read("src/oil.json")
-    tyres = read("src/tyres.json")
+    references = {
+        name: read(f"src/{name}.json") for name in ("oil", "tyres", "torque")
+    }
     ids = {str(bike["id"]) for bike in bikes}
-    if len(ids) != len(bikes) or ids != oil.keys() or ids != tyres.keys():
-        raise ValueError("The directory, oil and tyre records need matching, unique bike IDs.")
+    if len(ids) != len(bikes) or any(ids != data.keys() for data in references.values()):
+        raise ValueError("The directory, oil, tyre and torque records need matching, unique bike IDs.")
     return [
-        {**bike, "oil": oil[str(bike["id"])], "tyres": tyres[str(bike["id"])]}
+        {**bike, **{name: data[str(bike["id"])] for name, data in references.items()}}
         for bike in bikes
     ]
 

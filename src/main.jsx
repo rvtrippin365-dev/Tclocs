@@ -46,8 +46,8 @@ function App() {
     else navigate(view,'',true)
   }
   const open=(b)=>navigate(view,'/model/'+b.id)
-  const inspect=(b)=>{
-    inspections.start(b.id,'',true)
+  const inspect=(b,year=filters.year)=>{
+    inspections.start(b.id,'',true,year)
     navigate('inspections','',!!bike)
     window.scrollTo(0,0)
   }
@@ -71,7 +71,7 @@ function App() {
       {view==='inspections'?<Inspections log={inspections}/>:<Directory {...{filters,patch,reset,allRows,open,inspect}}/>}
     </main>
     <footer className="wrap"><p>TCLOCS · Motorcycle directory and pre-ride inspections</p></footer>
-    {bike && <Details nearby={allRows} {...{bike,close,inspect}} browse={b=>navigate(view,'/model/'+b.id,true)}/>}
+    {bike && <Details year={filters.year} nearby={allRows} {...{bike,close,inspect}} browse={b=>navigate(view,'/model/'+b.id,true)}/>}
   </>
 }
 createRoot(document.getElementById('root')).render(<App/>)

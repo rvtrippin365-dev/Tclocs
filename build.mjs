@@ -33,7 +33,7 @@ const html=`<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#ffffff">
-<meta name="description" content="Follow a T-CLOCS pre-ride inspection and find motorcycle manuals, tyre specifications and engine oil grades by make, model and year.">
+<meta name="description" content="Follow a T-CLOCS pre-ride inspection and find motorcycle manuals, tyre specifications, engine oil grades and tightening torques by make, model and year.">
 <title>TCLOCS · Motorcycle Directory</title>
 <link rel="icon" href="data:image/svg+xml,${encodeURIComponent(mark)}">
 <style>${css}</style>

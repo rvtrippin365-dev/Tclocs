@@ -2,11 +2,11 @@
 
 [Open TCLOCS](https://rvtrippin365-dev.github.io/Tclocs/)
 
-Search 200 motorcycle model families from 13 makes and carry out a T-CLOCS pre-ride inspection. Select **Inspect** beside a bike to start or resume its checklist. The checklist is where you can open its manual, model page and any available manual library.
+Search 187 motorcycle model families from 13 makes and carry out a T-CLOCS pre-ride inspection. Select **Inspect** beside a bike to start or resume its checklist. The checklist is where you can open its manual, model page and any available manual library.
 
 ## Project files
 
-- [Motorcycles and manuals](assets/data.json), [tyre data](src/tyres.json) and [engine oil data](src/oil.json) share stable motorcycle IDs.
+- [Motorcycles and manuals](assets/data.json), [tyre data](src/tyres.json), [engine oil data](src/oil.json) and [tightening torques](src/torque.json) share stable motorcycle IDs.
 - [Python tools](python/) include a current data reader and an archive of the research, preparation and verification scripts.
 - The `src/` directory contains the React components and inspection checklist.
 
@@ -17,7 +17,7 @@ The app stores display preferences and inspection records in the rider’s brows
 Open `site/index.html` in a modern browser. The directory and inspections work offline. External manuals and other web links need an internet connection.
 
 - Type a make or model into the search bar. Press `/` to focus the search.
-- Select a row to see tyre specifications and engine oil requirements. Check the motorcycle’s year, market, engine and trim against the manual.
+- Select a row to see tyre specifications, engine oil requirements and tightening torques. Check the motorcycle’s year, market, engine and trim against the manual.
 - Use the Make, Model and Year filters together in the directory and the inspection picker. Years marked “handbook” date the reference. They may differ from a motorcycle’s model year. Click a column header to sort on desktop or use the sort button on mobile.
 - Open the inspection checklist to follow the manual links.
 
@@ -36,6 +36,14 @@ Select a motorcycle to see its recommended engine oil grade and quality specific
 Check the precise variant and edition under **Applies to**. Check the handbook linked in the checklist’s oil section for the exact specification. Match the quality specification and viscosity to your motorcycle and expected temperatures. Follow the manufacturer's restrictions. Where the engine and gearbox have separate oil supplies, check the handbook for the gearbox specifications.
 
 The oil reference also appears under **Oil and other fluids** during an inspection. A custom bike has no assigned manual or oil specification.
+
+## Tightening torques
+
+Open **Tightening torques** in a motorcycle’s details or in any inspection section. Each entry gives the fastener, its tightening torque in newton-metres (N·m) and a page or section reference. The references open the manual or service instructions from the inspection checklist.
+
+Check **Applies to** against the bike’s model year, variant and equipment. If several editions are available, select the matching year. An unlisted year has no verified figures. The directory includes bikes with at least one verified routine maintenance torque. Fastener coverage varies by model. Figures for optional kits, special setup and recalls alone do not qualify a bike for inclusion.
+
+Read the full procedure before working on a fastener. Follow the specified thread preparation, replacement requirements, tightening stages and sequence. If a figure is missing or the fit is uncertain, check the correct service manual or ask a qualified technician.
 
 ## Inspecting your motorcycle
 

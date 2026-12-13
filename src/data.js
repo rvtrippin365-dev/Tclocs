@@ -18,6 +18,10 @@ export const yearLabel=b=>{
   const label=years.length===1?String(years[0]):years[0]+'–'+years.at(-1)
   return label+(b.yearBasis==='handbook'?' handbook':'')
 }
+// An edition with its own year range must be selected explicitly.
+export function maintenanceEdition(entry,year){
+  return entry?.editions?entry.editions.find(e=>e.years.includes(Number(year))):entry
+}
 export function yearOptions(rows){
   return [...new Set(rows.flatMap(b=>b.referenceYears))].sort((a,b)=>b-a).map(String)
 }

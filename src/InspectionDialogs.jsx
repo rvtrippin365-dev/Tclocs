@@ -15,7 +15,7 @@ export function BikePicker({record,creating,choose,close}){
   function submitSearch(event){
     if(event.key!=='Enter'||event.nativeEvent.isComposing)return
     event.preventDefault()
-    if(filtered.length===1) choose(filtered[0].id,'')
+    if(filtered.length===1) choose(filtered[0].id,'',filters.year)
     else if(!filtered.length&&q.trim()) choose(null,q.trim())
   }
   return <Modal close={close} title={creating?'New inspection':'Choose motorcycle'}>
@@ -36,7 +36,7 @@ export function BikePicker({record,creating,choose,close}){
           <Plus size={18}/><span>{q.trim()?'Use “'+q.trim()+'” as a custom bike':'Continue as “My motorcycle”'}</span><ArrowRight size={16}/>
         </button>}
         {!!filtered.length&&<h3>{q.trim()||narrowed?'Matching models':'Motorcycle directory'}</h3>}
-        {filtered.map(b=><button key={b.id} className="picker-row" onClick={()=>choose(b.id,'')}>
+        {filtered.map(b=><button key={b.id} className="picker-row" onClick={()=>choose(b.id,'',filters.year)}>
           <Logo make={b.make}/>
           <span>{b.make} {modelFor(b)}<small>{yearLabel(b)}</small></span>
           {!creating&&record.bikeId===b.id?<Check size={17}/>:<ChevronRight size={16}/>}
