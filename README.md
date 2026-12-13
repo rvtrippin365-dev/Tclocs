@@ -2,7 +2,7 @@
 
 [Open TCLOCS](https://rvtrippin365-dev.github.io/Tclocs/)
 
-Search 202 motorcycle model families from 13 makes and carry out a T-CLOCS pre-ride inspection. The directory includes motorcycles with an engine displacement of 500 cc or more. Each entry provides a manual or listing. When a library is available, you can open it from the model details.
+Search 202 motorcycle model families from 13 makes and carry out a T-CLOCS pre-ride inspection. Each entry provides a manual or listing. When a library is available, you can open it from the model details.
 
 ## Project files
 
@@ -19,7 +19,7 @@ Open `site/index.html` in a modern browser. The directory and inspections work o
 
 - Type a make or model into the search bar. Press `/` to focus the search.
 - Select a row to see the manual edition, available library links, tyre specifications and engine oil requirements. Check the motorcycle’s year, market, engine and trim against the manual.
-- Filter by make or manual type. Click a column header to sort on desktop or use the sort button on mobile.
+- Use the Make, Model and Year filters together in the directory, Saved and the inspection picker. Years marked “handbook” date the reference. They may differ from a motorcycle’s model year. Undated records remain available. Click a column header to sort on desktop or use the sort button on mobile.
 - Use Export to download a CSV of all matching models.
 - Bookmark a motorcycle to find it under Saved. Bookmarks and display preferences stay in the current browser.
 - Open About TCLOCS for downloads.

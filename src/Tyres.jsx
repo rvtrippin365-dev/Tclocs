@@ -1,5 +1,5 @@
 import {ArrowUpRight,BookOpen,ChevronDown,ChevronRight,Gauge,Info} from 'lucide-react'
-import {ext,nameFor} from './data'
+import {ext,modelFor,nameFor,yearLabel} from './data'
 import {Logo,Save} from './ui'
 import {tyreData,tyreScope,tyreSource} from './tyreData'
 
@@ -57,7 +57,7 @@ export function TyreList({rows,open,saved,onSave}){
     {rows.map(b=><article className="tyre-entry" key={b.id}>
       <div className="tyre-id">
         <button className="tyre-name" onClick={()=>open(b)} aria-label={'View '+nameFor(b)+' details'}>
-          <Logo make={b.make}/><span>{b.make}<strong>{b.model}</strong></span><ChevronRight size={16}/>
+          <Logo make={b.make}/><span>{b.make} · {yearLabel(b)}<strong>{modelFor(b)}</strong></span><ChevronRight size={16}/>
         </button>
         <Save bike={b} saved={saved} onSave={onSave}/>
       </div>

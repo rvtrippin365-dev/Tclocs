@@ -4,7 +4,7 @@ import {checklistSource} from './checklist'
 import {Logo,Modal,Save} from './ui'
 import {TyrePanel} from './Tyres'
 import {OilPanel} from './Oil'
-import {exportOil,exportTyres,exportModels,ext,linkAction,nameFor,bikes,makes,isDirect,getResults,baseFilter} from './data'
+import {exportOil,exportTyres,exportModels,ext,linkAction,modelFor,nameFor,yearLabel,bikes,makes,isDirect,getResults,baseFilter} from './data'
 import logoSources from '../assets/logos-sources.json'
 
 function Manual({bike}){
@@ -34,7 +34,7 @@ function ModelContent({bike,saved,onSave,inspect,mode}){
   return <div className="drawer-body">
     <div className="identity">
       <Logo make={bike.make}/>
-      <div><div className="make-label">{bike.make}</div><h2>{bike.model}</h2></div>
+      <div><div className="make-label">{bike.make} · {yearLabel(bike)}</div><h2>{modelFor(bike)}</h2></div>
       <Save withText {...{bike,saved,onSave}}/>
     </div>
     <button className="inspect-model" onClick={()=>inspect(bike)}>
@@ -72,13 +72,13 @@ export function About({close}){
   return <Modal title="About TCLOCS" close={close}>
     <div className="drawer-body about-content">
       <h2>Motorcycle manuals</h2>
-      <p>Search {bikes.length} models across {makes.length} makes with an engine displacement of at least 500 cc. Select a motorcycle to see its manual, tyre specifications and engine oil requirements.</p>
+      <p>Browse {bikes.length} models from {makes.length} makes. Filter by make, model or year. Select a motorcycle to see its manual, tyre specifications and engine oil requirements.</p>
       <dl>
         <div><dt>Direct manual links</dt><dd>{direct}</dd></div>
         <div><dt>Model pages and download listings</dt><dd>{bikes.length-direct-lookups}</dd></div>
         {lookups>0&&<div><dt>Manual searches</dt><dd>{lookups}</dd></div>}
       </dl>
-      <p>Each link covers a particular edition or helps you find one. Check the year, market, engine and trim against your motorcycle before using a manual.</p>
+      <p>Year filters use the listed years for each model. A year marked “handbook” dates the reference and may differ from the model year. Check each manual’s year, market, engine and trim against your motorcycle.</p>
       <section className="sources">
         <h3>Tyre specifications</h3>
         <p>Open Tyres to see front and rear figures for the editions shown. Each table links to its source. Some handbooks give a wear indicator or cite local law without a measurement. A dash means no figure was verified for that wheel.</p>

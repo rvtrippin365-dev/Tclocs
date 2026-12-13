@@ -2,7 +2,7 @@ import assert from 'node:assert/strict'
 import {build} from 'esbuild'
 
 const code = await build({entryPoints:['src/data.js'], bundle:true, write:false, format:'esm',platform:'node'})
-const {bikes,bikesById,readSaved,baseFilter,getResults,makes,types,normalise,linkAction,exportModels,readLocal,storeLocal}=await import('data:text/javascript;base64,'+Buffer.from(code.outputFiles[0].contents).toString('base64'))
+const {bikes,bikesById,readSaved,baseFilter,getResults,modelFor,yearOptions,yearLabel,makes,types,normalise,linkAction,exportModels,readLocal,storeLocal}=await import('data:text/javascript;base64,'+Buffer.from(code.outputFiles[0].contents).toString('base64'))
 const find = query=>getResults({...baseFilter,query},null)
 assert.equal(bikes.length,202)
 assert.equal(makes.length,13)
@@ -18,6 +18,27 @@ for(const [q,id] of Object.entries({'R 1200 R':321,'Yamaha MT07':25,'CB750 Horne
   assert.deepEqual(find(q).map(b=>b.id),[id],q)
 }
 assert.deepEqual(find('Ninja ZX-6R').map(b=>b.model),['Ninja ZX-6R · 2002','Ninja ZX-6R · 2024'])
+const zx={...baseFilter,make:'Kawasaki',model:'Ninja ZX-6R'}
+assert.equal(modelFor(bikesById.get(53)),zx.model)
+assert.deepEqual(yearOptions(getResults(zx,null)),['2024','2002'])
+for(const mode of ['directory','tyres','oil']){
+  assert.deepEqual(getResults({...zx,mode,year:'2002'},null).map(b=>b.id),[53])
+  assert.deepEqual(getResults({...zx,mode,year:'2024'},null).map(b=>b.id),[32])
+  assert.deepEqual(getResults({...zx,mode,year:'2024'},[53]),[])
+  assert.deepEqual(getResults({...zx,mode,year:'2024'},[53,32]).map(b=>b.id),[32])
+}
+const deauville=getResults({...baseFilter,make:'Honda',model:'NT650V Deauville',year:'2001'},null)
+assert.equal(deauville.length,1)
+assert.equal(yearLabel(deauville[0]),'1998–2005')
+assert.equal(yearOptions(bikes).at(-1),'undated')
+assert.deepEqual(getResults({...baseFilter,year:'undated'},null),getResults(baseFilter,null).filter(b=>!b.referenceYears.length))
+for(const b of bikes){
+  assert.ok(['handbook','listed','undated'].includes(b.yearBasis))
+  assert.equal(b.yearBasis==='undated',!b.referenceYears.length)
+  assert.equal(yearLabel(b).includes('handbook'),b.yearBasis==='handbook')
+  assert.deepEqual(b.referenceYears,[...new Set(b.referenceYears)].sort((a,b)=>a-b))
+  for(const year of b.referenceYears)assert.ok(getResults({...baseFilter,model:modelFor(b),make:b.make,year:String(year)},null).includes(b))
+}
 assert.equal(bikesById.get(278).model,'TMAX 530')
 assert.equal(new Set(bikes.map(b=>b.make+' '+b.model)).size,bikes.length)
 for(const make of makes)assert.deepEqual(find(make),getResults({...baseFilter,make},null))
@@ -41,7 +62,7 @@ const actions={'Model search':'Search for manual','Model manual page':'Open mode
 assert.equal(bikesById.size,bikes.length)
 for(const b of bikes) {
   assert.equal(bikesById.get(b.id),b)
-  assert.deepEqual(Object.keys(b).sort(),['edition','id','library','make','model','source','type','url'])
+  assert.deepEqual(Object.keys(b).sort(),['edition','id','library','make','model','referenceYears','source','type','url','yearBasis'])
   assert.equal(linkAction(b),actions[b.type]??'Open manual')
   assert.ok(b.url.startsWith('https://'))
   assert.ok(!b.library||b.library.startsWith('https://'))
@@ -74,8 +95,8 @@ exportModels([bikes[0]])
 assert.equal(download.download,'TCLOCS-models.csv')
 const csv=await (await fetch(download.href)).text()
 const [header,first]=csv.split('\r\n')
-assert.equal(header,'"Make","Model / family","Link type","Manual model / edition","Manual source","Link URL","Manual library"')
-assert.equal(first,['make','model','type','edition','source','url','library'].map(k=>'"'+bikes[0][k]+'"').join(','))
+assert.equal(header,'"Make","Model / family","Reference year","Link type","Manual model / edition","Manual source","Link URL","Manual library"')
+assert.equal(first,[bikes[0].make,bikes[0].model,yearLabel(bikes[0]),bikes[0].type,bikes[0].edition,bikes[0].source,bikes[0].url,bikes[0].library].map(s=>'"'+s+'"').join(','))
 console.log('Verified all 202 models, '+tests.size+' distinct searches, sorting, manual links, saved models and CSV export.')
 
 // Bundle both inspection modules together so the tests exercise the same checklist as the app.
