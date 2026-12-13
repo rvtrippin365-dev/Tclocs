@@ -59,15 +59,13 @@ p{color:var(--muted);line-height:1.56}
 .wordmark svg{width:37px;color:var(--accent)}
 .navbar nav{height:100%;display:flex;gap:clamp(28px,2.8vw,46px)}
 .navbar nav button{position:relative;color:var(--muted);font-size:14px;font-weight:560;gap:9px;letter-spacing:-.14px}
-.navbar nav button:hover,.utilities button:hover{color:var(--text)}
+.navbar nav button:hover,.navbar .theme:hover{color:var(--text)}
 .navbar nav button[aria-current]{font-weight:670;color:var(--text)}
 .navbar nav button[aria-current] svg{color:var(--accent);stroke-width:2.2}
 .navbar nav button[aria-current]:after{content:"";position:absolute;bottom:-1px;border-radius:2px 2px 0 0;width:100%;height:3px;background:var(--accent)}
 .saved-count{font-size:12px;background:var(--soft);color:var(--sub);min-width:20px;padding:3px 5px;border-radius:20px;line-height:1.2}
-.utilities{margin-left:auto;display:flex;align-items:center;gap:22px}
-.utilities i,.separator,.drawer-actions i{height:22px;background:var(--line);width:1px}
-.utilities .about{font-size:13.5px;letter-spacing:-.18px;font-weight:500;color:var(--sub)}
-.utilities .theme{color:var(--sub);margin:0 -8px}
+.separator,.drawer-actions i{height:22px;background:var(--line);width:1px}
+.navbar .theme{color:var(--sub);margin:0 -8px 0 auto}
 main.wrap{padding:26px 0 0;flex:1}
 .hero{
   color:white;position:relative;display:flex;align-items:center;border-radius:16px;overflow:hidden;
@@ -150,9 +148,6 @@ table{width:100%;border-collapse:collapse;text-align:left}
 .empty{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px;min-height:300px;padding:32px;text-align:center;margin-top:22px}
 .empty svg{color:var(--grey);margin-bottom:9px}
 .empty .primary{margin-top:11px}
-footer.wrap{font-size:12.5px;color:var(--muted);padding:27px 0 35px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-footer div,footer a{display:flex;align-items:center;gap:20px}
-footer div a:not([class]){gap:7px;color:inherit}
-footer div a:hover{color:var(--orange)}
+footer.wrap{font-size:12.5px;text-align:center;padding:27px 0 35px}
 .toast{position:fixed;z-index:4;bottom:25px;left:50%;transform:translateX(-50%);background:var(--text);color:var(--panel);min-width:max-content;max-width:90%;font-weight:500;line-height:1.35;box-shadow:0 6px 30px #12121222;display:flex;align-items:center;gap:10px;border-radius:10px;padding:14px 18px;font-size:13px}
 .toast svg{color:var(--accent)}

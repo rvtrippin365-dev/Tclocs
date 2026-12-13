@@ -1,10 +1,10 @@
 import {useEffect,useMemo,useState} from 'react'
 import {createRoot} from 'react-dom/client'
-import {BookmarkCheck,Info} from 'lucide-react'
+import {BookmarkCheck} from 'lucide-react'
 import './style.css'
 import {Header} from './ui'
 import {Directory} from './Directory'
-import {About,Details,OfflineLink} from './Details'
+import {Details} from './Details'
 import {Inspections} from './Inspections'
 import {useInspectionLog} from './useInspectionLog'
 import './secondary.css'
@@ -17,12 +17,12 @@ import './vin.css'
 import {baseFilter,bikesById,getResults,nameFor,readLocal,readSaved,storeLocal} from './data'
 
 function routeInfo(){
-  const [,view='directory',sub='',id='']=location.hash.match(/^#(directory|tyres|oil|saved|inspections)(?:\/(about|model)(?:\/(\d+))?)?$/)||[]
-  return {view,about:sub==='about',bike:sub==='model'?bikesById.get(Number(id)):null}
+  const [,view='directory',id]=location.hash.match(/^#(directory|tyres|oil|saved|inspections)(?:\/model\/(\d+))?$/)||[]
+  return {view,bike:id?bikesById.get(Number(id)):null}
 }
 function App() {
   const [route,setRoute]=useState(routeInfo)
-  const {view,about,bike}=route
+  const {view,bike}=route
   const [dark,setDark]=useState(()=>readLocal('dark',false))
   const [filtersByView,setFilters]=useState({directory:baseFilter,tyres:{...baseFilter,mode:'tyres'},oil:{...baseFilter,mode:'oil'},saved:baseFilter})
   const [saved,setSaved]=useState(readSaved)
@@ -61,7 +61,6 @@ function App() {
     navigate('inspections','',!!bike)
     window.scrollTo(0,0)
   }
-  const showAbout=()=>navigate(view,'/about')
   const onSave=(b)=>{
     const active=saved.includes(b.id)
     const list=active?saved.filter(n=>n!==b.id):[...saved,b.id]
@@ -84,7 +83,7 @@ function App() {
     storeLocal('dark',dark)
   },[dark])
   useEffect(()=>{
-    document.title='TCLOCS · '+(bike?nameFor(bike):about?'About TCLOCS':view==='directory'?'Motorcycle Directory':view==='oil'?'Engine oil':view==='tyres'?'Tyre specifications':view==='inspections'?'Inspections':'Saved motorcycles')
+    document.title='TCLOCS · '+(bike?nameFor(bike):view==='directory'?'Motorcycle Directory':view==='oil'?'Engine oil':view==='tyres'?'Tyre specifications':view==='inspections'?'Inspections':'Saved motorcycles')
   },[route])
   useEffect(()=>{
     if(!message)return
@@ -92,15 +91,12 @@ function App() {
     return ()=>clearTimeout(timer)
   },[message])
   return <>
-    <Header view={view==='tyres'||view==='oil'?'directory':view} {...{go,dark,setDark}} about={showAbout} count={saved.length}/>
+    <Header view={view==='tyres'||view==='oil'?'directory':view} {...{go,dark,setDark}} count={saved.length}/>
     <main className="wrap">
       {view==='inspections'?<Inspections log={inspections} saved={saved}/>:<Directory key={savedView?'saved':'directory'} {...{savedView,saved,onSave,filters,patch,reset,allRows,open,go,inspect}}/>}
     </main>
-    <footer className="wrap"><p>TCLOCS · Motorcycle directory and pre-ride inspections</p>
-      <div><button onClick={showAbout}><Info size={15}/>About TCLOCS</button><OfflineLink/></div>
-    </footer>
+    <footer className="wrap"><p>TCLOCS · Motorcycle directory and pre-ride inspections</p></footer>
     {bike && <Details mode={filters.mode} {...{bike,close,saved,onSave,nearby,inspect}} browse={b=>navigate(view,'/model/'+b.id,true)}/>}
-    {about && <About close={close}/>}
     {!bike && message && <div className="toast" role="status"><BookmarkCheck size={18}/>{message.text}</div>}
   </>
 }

@@ -1,5 +1,5 @@
 import {useEffect,useRef} from 'react'
-import {Bookmark, ClipboardCheck, ChevronDown, Info, LayoutGrid, Moon, Search, Sun, X} from 'lucide-react'
+import {Bookmark, ClipboardCheck, ChevronDown, LayoutGrid, Moon, Search, Sun, X} from 'lucide-react'
 import {logos} from 'app-assets'
 import {nameFor} from './data'
 
@@ -10,7 +10,7 @@ export function Wordmark(){
     </svg><strong>TCLOCS</strong>
   </span>
 }
-export function Header({view,go,count,about,dark,setDark}){
+export function Header({view,go,count,dark,setDark}){
   return <header className="header"><div className="wrap navbar">
     <button className="brand-button" aria-label="TCLOCS home" onClick={()=>go('directory',true)}><Wordmark/></button>
     <nav aria-label="Main navigation">
@@ -19,13 +19,9 @@ export function Header({view,go,count,about,dark,setDark}){
           <Icon size={18}/>{label}{key==='saved' && count>0 && <span className="saved-count">{count}</span>}
         </button>)}
     </nav>
-    <div className="utilities">
-      <button className="about" aria-label="About TCLOCS" title="About TCLOCS" onClick={about}><Info size={18}/><span>About TCLOCS</span></button>
-      <i/>
-      <button className="icon-button theme" aria-label={dark?'Switch to light mode':'Switch to dark mode'} title={dark?'Light mode':'Dark mode'} onClick={()=>setDark(!dark)}>
-        {dark?<Sun size={20}/>:<Moon size={20}/>}
-      </button>
-    </div>
+    <button className="icon-button theme" aria-label={dark?'Switch to light mode':'Switch to dark mode'} title={dark?'Light mode':'Dark mode'} onClick={()=>setDark(!dark)}>
+      {dark?<Sun size={20}/>:<Moon size={20}/>}
+    </button>
   </div></header>
 }
 

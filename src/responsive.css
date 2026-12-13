@@ -24,8 +24,6 @@
   .navbar{gap:38px}
   .navbar nav{gap:24px}
   .navbar nav button{font-size:13.5px;gap:6px}
-  .utilities{gap:15px}
-  .utilities .about{font-size:13px}
   .wordmark strong{font-size:26px}
   .wordmark svg{width:32px}
   .hero{height:250px}
@@ -53,7 +51,6 @@
   .toolbar .reset{width:100%;justify-content:flex-start;padding:0}
   .controls .separator,.controls .export span{display:none}
   .toolbar .controls{flex:none}
-  footer.wrap{flex-wrap:wrap;justify-content:center;text-align:center}
 }
 @media(max-width:840px){
   .hero h1{font-size:45px}
@@ -63,7 +60,6 @@
   .models td:first-child,.models th:first-child{padding-left:14px}
   .models .make div{gap:8px}
   .toolbar .select:not(.mobile-sort) svg:first-child{display:none}
-  .utilities .about span{display:none}
   .navbar nav{gap:26px}
   .page-intro,.saved-intro{flex-wrap:wrap;margin:5px 0 20px}
   .saved-intro .search{width:100%}
@@ -71,14 +67,10 @@
 @media(max-width:715px){
   .wrap{width:calc(100% - 36px)}
   .navbar{height:auto;flex-wrap:wrap;gap:0}
-  .brand-button,.utilities{height:60px}
+  .brand-button{height:60px}
   .wordmark strong{font-size:25px}
   .wordmark svg{width:30px}
-  .utilities .about span{display:inline}
-  .utilities .about{font-size:12px;gap:6px}
-  .utilities .about svg{width:16px}
-  .utilities .theme{margin-right:-7px}
-  .utilities i{height:17px}
+  .navbar .theme{margin-right:-7px}
   .navbar nav{width:100%;height:45px;order:3;gap:0;justify-content:space-between}
   .navbar nav button{font-size:13.5px;flex:1;gap:7px}
   .navbar nav button svg{width:16px}
@@ -129,7 +121,7 @@
   .models .save svg{width:18px}
   .pagination{flex-direction:column;text-align:center;font-size:12px;padding:15px 8px}
   .pagination nav{gap:3px}
-  footer.wrap{font-size:11.5px;padding:21px 0 26px;gap:10px}
+  footer.wrap{font-size:11.5px;padding:21px 0 26px}
   .page-intro h1,.saved-intro h1{font-size:28px}
   .page-intro p,.saved-intro p{font-size:13px}
   .page-intro .controls>*{font-size:13px}
@@ -138,10 +130,9 @@
   .drawer-body .identity{gap:11px}
   .identity .logo{width:39px;height:39px}
   .identity .make-label{gap:5px;font-size:13px}
-  .identity h2,.about-content h2{font-size:22px}
+  .identity h2{font-size:22px}
   .identity .save-large{padding:0 8px;font-size:12.5px;gap:5px}
   .drawer-body h3{font-size:15.5px}
-  .about-content dl{padding:15px;font-size:12px}
   .toast{min-width:auto;width:max-content}
 }
 @media(max-width:515px) {
@@ -166,7 +157,6 @@
   .hero .eyebrow{font-size:8px;gap:6px}
   .hero h1{font-size:36px}
   .hero .search input::placeholder{font-size:12px}
-  .utilities .about span{display:none}
   .navbar nav button{font-size:12px;gap:5px}
   .navbar nav button[aria-current]:after{width:78px}
   .models tr{grid-template-columns:31px minmax(0,1fr) 38px;column-gap:9px;padding-left:11px}

@@ -6,10 +6,9 @@ Search 200 motorcycle model families from 13 makes and carry out a T-CLOCS pre-r
 
 ## Project files
 
-- Select **Download offline app** on the live site to save the standalone HTML file.
 - [Motorcycles and manuals](assets/data.json), [tyre data](src/tyres.json) and [engine oil data](src/oil.json) share stable motorcycle IDs.
 - [Python tools](python/) include a current data reader and an archive of the research, preparation and verification scripts.
-- [App source](src/) contains the React components and inspection checklist.
+- The `src/` directory contains the React components and inspection checklist.
 
 The app stores saved motorcycles and inspection history in the rider’s browser. Those records stay on the device.
 
@@ -22,7 +21,6 @@ Open `site/index.html` in a modern browser. The directory and inspections work o
 - Use the Make, Model and Year filters together in the directory, Saved and the inspection picker. Years marked “handbook” date the reference. They may differ from a motorcycle’s model year. Click a column header to sort on desktop or use the sort button on mobile.
 - Use Export to download a CSV of all matching models. Page references are included in tyre and oil exports. Open the inspection checklist to follow the manual links.
 - Bookmark a motorcycle to find it under Saved. Bookmarks and display preferences stay in the current browser.
-- Open About TCLOCS for downloads.
 
 ## Find a bike by VIN
 
@@ -64,7 +62,7 @@ The 30 checks follow the Motorcycle Safety Foundation’s [T-CLOCS checklist](ht
 
 ## Development
 
-GitHub Pages serves the root of `main`. After changing the app, run `npm run build` and commit both `index.html` and `site/index.html` to update the main address and existing bookmarks. On GitHub Pages, **App source** downloads the full repository ZIP including the Python scripts.
+GitHub Pages serves the root of `main`. After changing the app, run `npm run build` and commit both `index.html` and `site/index.html` to update the main address and existing bookmarks.
 
 Use Node.js 22 or newer and npm. In the directory containing `package.json`, run the following commands.
 
