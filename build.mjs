@@ -3,8 +3,8 @@ import fs from 'node:fs'
 import path from 'node:path'
 import {zipSync} from 'fflate'
 
-const notices = ['react', 'react-dom', 'scheduler', 'lucide-react', '@fontsource/exo-2', '@fontsource/barlow-condensed', '@fontsource-variable/inter'].map(pkg => {
-  return pkg + '\n' + fs.readFileSync('node_modules/'+pkg+'/LICENSE','utf8')
+const notices = ['@zxing/library', 'ts-custom-error', 'tesseract.js', 'regenerator-runtime', 'react', 'react-dom', 'scheduler', 'lucide-react', '@fontsource/exo-2', '@fontsource/barlow-condensed', '@fontsource-variable/inter'].map(pkg => {
+  return pkg + '\n' + fs.readFileSync('node_modules/'+pkg+(pkg==='tesseract.js'?'/LICENSE.md':'/LICENSE'),'utf8')
 }).join('\n\n')
 
 function asset(filename) {
@@ -47,7 +47,7 @@ fs.mkdirSync('site',{recursive:true})
 // GitHub Pages serves the repository root. Keep existing /site/ links working too.
 fs.writeFileSync('index.html',html)
 fs.writeFileSync('site/index.html',html)
-const files = ['README.md','serve.mjs','test.mjs','build.mjs','package.json','package-lock.json','site/index.html']
+const files = ['README.md','serve.mjs','test.mjs','test-vin-match.mjs','test-vin.mjs','build.mjs','package.json','package-lock.json','site/index.html']
 files.push('assets/data.json','assets/ride.webp','assets/logos-sources.json')
 for (const folder of ['assets/logos','src']) {
   for (const file of fs.readdirSync(folder,{recursive:true})) {

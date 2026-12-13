@@ -1,4 +1,5 @@
-import {useRef} from 'react'
+import {useRef,useState} from 'react'
+import {ScanButton,VinScanner} from './VinScanner'
 import {ArrowDown,ArrowUp,ArrowUpDown,Bookmark,ClipboardCheck,ChevronLeft,ChevronRight,ChevronsUpDown,Download,Motorbike,SearchX,X} from 'lucide-react'
 import {Logo,Save,SearchBox,Select} from './ui'
 import {bikes,exportOil,exportModels,exportTyres,makes,modelFor,nameFor,perPage,yearLabel} from './data'
@@ -9,8 +10,8 @@ import {BikeFilters} from './BikeFilters'
 import {OilList} from './Oil'
 import {Droplet,Gauge} from 'lucide-react'
 
-function Hero({savedView,filters,patch}){
-  const box=<SearchBox value={filters.query} update={query=>patch({query})}/>
+function Hero({savedView,filters,patch,scan}){
+  const box=<SearchBox value={filters.query} update={query=>patch({query})}>{!savedView&&<ScanButton onClick={scan}/>}</SearchBox>
   if(savedView) return <div className="saved-intro">
     <div><h1>Saved motorcycles</h1><p>Your bookmarks are stored in this browser.</p></div>{box}
   </div>
@@ -128,6 +129,12 @@ function ModelTable({filters:f,rows,patch,open,inspect,saved,onSave}){
 
 export function Directory({savedView,saved,onSave,filters,patch,reset,allRows,open,go,inspect}){
   const top=useRef(null)
+  const [scanning,setScanning]=useState(false)
+  function selectScanned(bike){
+    setScanning(false)
+    patch({make:bike.make,model:modelFor(bike),year:bike.referenceYears.length===1?String(bike.referenceYears[0]):'',query:'',coverage:''})
+    open(bike)
+  }
   const paged=Math.max(1,Math.min(filters.page,Math.ceil(allRows.length/perPage)))
   const rows=allRows.slice((paged-1)*perPage,paged*perPage)
   const filtered=filters.make || filters.model || filters.year || filters.coverage || filters.query.trim()
@@ -137,7 +144,8 @@ export function Directory({savedView,saved,onSave,filters,patch,reset,allRows,op
     if(top.current.getBoundingClientRect().top < 0)top.current.scrollIntoView({block:'start'})
   }
   return <>
-    <Hero savedView={savedView} filters={filters} patch={patch}/>
+    <Hero savedView={savedView} filters={filters} patch={patch} scan={()=>setScanning(true)}/>
+    {scanning&&<VinScanner choose={selectScanned} close={()=>setScanning(false)}/>}
     <section className="directory" ref={top} aria-label="Motorcycle list">
       {!emptySaved && <Toolbar {...{filters,patch,reset,filtered,savedView,saved}} rows={allRows}/>}
       {rows.length?<div className="panel table-wrap">

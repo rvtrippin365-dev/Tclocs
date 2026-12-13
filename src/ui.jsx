@@ -43,7 +43,7 @@ export function Save({bike,saved,onSave,withText=false}){
     <Bookmark size={19} fill={active?'currentColor':'none'}/>{withText && (active?'Saved':'Save')}
   </button>
 }
-export function SearchBox({value,update}){
+export function SearchBox({value,update,children}){
   const input=useRef(null)
   useEffect(()=>{
     const shortcut = e=>{
@@ -59,10 +59,11 @@ export function SearchBox({value,update}){
   return <div className="search" role="search">
     <Search size={21}/>
     <input ref={input} type="search" value={value} onChange={e=>update(e.target.value)}
-      aria-label="Search by make or model" placeholder="Search by make or model…"
+      aria-label="Search by make or model" placeholder={children?'Make or model…':'Search by make or model…'}
       spellCheck="false" autoComplete="off"
       onKeyDown={e=>{if(e.key==='Escape'){e.preventDefault();update('')} if(e.key==='Enter')e.target.blur()}}/>
-    {value?<button className="icon-button" aria-label="Clear search" onClick={()=>{update('');input.current.focus()}}><X size={19}/></button>:<kbd>/</kbd>}
+    {value?<button className="icon-button" aria-label="Clear search" onClick={()=>{update('');input.current.focus()}}><X size={19}/></button>:!children&&<kbd>/</kbd>}
+    {children}
   </div>
 }
 export function Select({label,value,onChange,icon:Icon,children,shown,className=''}){

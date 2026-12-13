@@ -24,6 +24,19 @@ Open `site/index.html` in a modern browser. The directory and inspections work o
 - Bookmark a motorcycle to find it under Saved. Bookmarks and display preferences stay in the current browser.
 - Open About TCLOCS for downloads.
 
+## Find a bike by VIN
+
+1. Choose **Scan VIN** in the directory, on an empty checklist or in the motorcycle picker. The live site needs camera permission for scanning. You can also upload a photo or type the 17 characters.
+2. Centre the VIN barcode in the camera frame and hold it still. For a printed VIN, fill the frame with a single line and tap **Read text**. Check the result against the bike and correct any misread characters.
+3. Choose **Find bike**. Confirm the model, year, trim and market before selecting a result. A possible match may point to a different handbook year or a related model. If none fits, use the directory search or choose a custom name in the inspection picker.
+4. Optionally tick **Remember this VIN on this device** before selecting the bike. Look up the same VIN again to use or forget the saved link. Inspection history remains tied to the selected catalogue entry.
+
+The app reads Code 39, Code 128 and QR codes on the device. Printed text recognition loads Tesseract software and language data from jsDelivr on demand, with file integrity checks. No image is uploaded. Use the HTTPS site or localhost for camera access.
+
+For new VINs, **Find bike** sends characters 1–8 and 10–11 to the [NHTSA vPIC decoder](https://vpic.nhtsa.dot.gov/decoder/). The check digit and last six serial digits are omitted. Partial VINs can return an uncertain model year. The decoder primarily covers US-market vehicles. Other markets may require manual selection. Saved links use a SHA-256 fingerprint and bike ID in this browser. Full VINs are excluded from app storage, inspection history and exports.
+
+Barcode reading, typed entry and remembered links can work offline. New automatic lookups and initial text reader downloads need internet access.
+
 ## Tyre reference
 
 Choose **Tyres** in the directory or open `#tyres`. Each entry identifies the model or manual edition, with separate front and rear columns. Select **All tyre data** to filter for pressures, numeric tread figures or missing values. **Export** includes all matching motorcycles across pages, with a separate row for each load, pressure or wear condition. The same reference appears in the model details and in the first inspection section for a directory bike. No specification is assigned to custom names.

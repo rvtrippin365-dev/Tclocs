@@ -5,6 +5,7 @@ import {BikeDiagram} from './BikeDiagram'
 import {OilPanel} from './Oil'
 import {TyrePanel} from './Tyres'
 import {Logo} from './ui'
+import {ScanButton,VinScanner} from './VinScanner'
 import {ext,linkAction,modelFor,yearLabel} from './data'
 import {BikePicker,InspectionHistory} from './InspectionDialogs'
 import {amended,answer,counts,endStep,exportInspection,finish,items,recordBike,recordName,resultLabel} from './inspection'
@@ -45,7 +46,7 @@ function ManualLinks({bike}){
   </div>
 }
 
-function BikeBar({record,patch,choose}){
+function BikeBar({record,patch,choose,scan}){
   const bike=recordBike(record)
   const selected=bike||record.label||record.bikeId
   const complete=!!record.completed
@@ -57,7 +58,8 @@ function BikeBar({record,patch,choose}){
   return <div className="panel">
     <div className="bike-bar">
       {complete?<div className="chosen-bike">{details}</div>:
-        <button className="chosen-bike" onClick={choose} aria-label={selected?'Change motorcycle, '+recordName(record):'Choose motorcycle'}>{details}</button>}
+        <button className={selected?'chosen-bike':'chosen-bike choose-bike'} onClick={choose} aria-label={selected?'Change motorcycle, '+recordName(record):'Choose motorcycle'}>{details}</button>}
+      {!complete&&!selected&&<ScanButton onClick={scan}/>}
       {!complete?<div className="mileage">
         <label htmlFor="odometer">Odometer</label>
         <div><input type="text" inputMode="decimal" placeholder="Optional" id="odometer" maxLength={10} value={record.mileage}
@@ -265,7 +267,7 @@ export function Inspections({log,saved}){
     <div className="inspection-grid" ref={area}>
       <Steps {...{record,progress,jump}}/>
       <div className="inspection-work">
-        <BikeBar record={record} patch={patch} choose={()=>setModal('choose')}/>
+        <BikeBar record={record} patch={patch} choose={()=>setModal('choose')} scan={()=>setModal('vin')}/>
         {progress.issue>0&&<Issues {...{progress,record,jump}}/>}
         {record.step===0&&<TyrePanel bike={recordBike(record)} inspection/>}
         {checklist[record.step]?.letter==='O'&&<OilPanel bike={recordBike(record)} inspection/>}
@@ -274,6 +276,7 @@ export function Inspections({log,saved}){
         <p className="inspection-footnote">Based on the Motorcycle Safety Foundation’s <a href={checklistSource} {...ext}>T-CLOCS checklist (PDF) <ArrowUpRight size={13}/></a>. Use your motorcycle’s manual for specifications and procedures.</p>
       </div>
     </div>
+    {modal==='vin'&&<VinScanner context="inspection" choose={b=>choose(b.id,'')} close={close}/>}
     {modal==='history'&&<InspectionHistory records={records} remove={log.remove} close={close} onSelect={id=>{select(id);close();top()}}/>}
     {(modal==='choose'||modal==='new')&&<BikePicker {...{saved,record,records,choose,close}} creating={modal==='new'}/>}
   </div>
