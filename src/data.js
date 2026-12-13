@@ -6,10 +6,9 @@ export const {bikes}=data
 export const bikesById=new Map(bikes.map(b=>[b.id,b]))
 export const fmt = x => x.toLocaleString('en-GB')
 export const makes = [...new Set(bikes.map(b=>b.make))].sort((a,b)=>a.localeCompare(b,'en'))
-export const types = [...new Set(bikes.map(b=>b.type))].sort((a,b)=>a.localeCompare(b,'en'))
 export const isDirect = b => !['Model manual page','Model search','Manual download listing'].includes(b.type)
 export const linkAction = b => isDirect(b)?'Open manual':b.type==='Model search'?'Search for manual':b.type==='Model manual page'?'Open model page':'View downloads'
-export const baseFilter = {make:'',model:'',year:'',type:'',query:'',sort:'make',direction:1,page:1,mode:'directory',coverage:''}
+export const baseFilter = {make:'',model:'',year:'',query:'',sort:'make',direction:1,page:1,mode:'directory',coverage:''}
 export const perPage = 20
 export const ext={target:'_blank',rel:'noopener noreferrer'}
 export const normalise=s=>s.toLowerCase().normalize('NFD').replace(/[^a-z0-9]/g,'')
@@ -34,14 +33,13 @@ const index=new Map(bikes.map(b=>[b.id,{
 
 const compare = new Intl.Collator('en', {numeric:true}).compare
 export function getResults(filters, saved) {
-  const {make,model,year,type,query,sort,direction}=filters
+  const {make,model,year,query,sort,direction}=filters
   const terms = query.split(/\s+/).map(normalise).filter(Boolean)
   const needle = normalise(query)
   let results = bikes.filter(b=> {
     if ((saved && !saved.includes(b.id)) || (make && make!==b.make)) return false
     if(model && modelFor(b)!==model)return false
     if(year && (year==='undated'?b.referenceYears.length>0:!b.referenceYears.includes(Number(year))))return false
-    if(type && !(type==='direct'?isDirect(b):type===b.type)) return false
     if(filters.mode==='oil' && !matchOil(b,filters.coverage))return false
     if(filters.mode==='tyres' && !matchTyres(b,filters.coverage)) return false
     return true

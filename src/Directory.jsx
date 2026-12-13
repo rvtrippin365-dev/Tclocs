@@ -1,7 +1,7 @@
 import {useRef} from 'react'
 import {ArrowDown,ArrowUp,ArrowUpDown,ArrowUpRight,BookOpen,Bookmark,ChevronLeft,ChevronRight,ChevronsUpDown,Download,Search,SearchX,X} from 'lucide-react'
 import {Logo,Save,SearchBox,Select} from './ui'
-import {bikes,exportOil,exportModels,exportTyres,ext,linkAction,makes,modelFor,nameFor,perPage,types,yearLabel} from './data'
+import {bikes,exportOil,exportModels,exportTyres,ext,linkAction,makes,modelFor,nameFor,perPage,yearLabel} from './data'
 import {tyreOptions} from './tyreData'
 import {TyreList} from './Tyres'
 import {oilOptions} from './oilData'
@@ -24,11 +24,17 @@ function Hero({savedView,filters,patch}){
   </section>
 }
 
+const coverageFilters={
+  oil:{icon:Droplet,label:'Filter by oil grade',all:'All oil grades',options:oilOptions},
+  tyres:{icon:Gauge,label:'Filter by tyre data',all:'All tyre data',options:tyreOptions}
+}
+
 function Toolbar({filters:f,rows,patch,reset,filtered,savedView,saved}){
-  const switchMode=mode=>{if(f.mode!==mode)patch({mode,type:'',coverage:''})}
+  const coverage=coverageFilters[f.mode]
+  const switchMode=mode=>{if(f.mode!==mode)patch({mode,coverage:''})}
   const exportRows=f.mode==='oil'?exportOil:f.mode==='tyres'?exportTyres:exportModels
   const exportLabel=f.mode==='oil'?'Export engine oil specifications as CSV':f.mode==='tyres'?'Export tyre specifications as CSV':'Export results as CSV'
-  return <div className="toolbar">
+  return <div className="toolbar" data-mode={f.mode}>
     <div className="results-title">
       <h2 className="sr-only">{filtered?'Results':savedView?'Saved models':'All models'}</h2>
       <div className="directory-mode" role="group" aria-label="Directory view">
@@ -41,24 +47,15 @@ function Toolbar({filters:f,rows,patch,reset,filtered,savedView,saved}){
     </div>
     <div className="controls">
       <BikeFilters filters={f} patch={patch} saved={savedView?saved:null}/>
-      {f.mode==='oil'?<Select icon={Droplet} label="Filter by oil grade" className="manual-select" value={f.coverage}
-        shown={oilOptions[f.coverage]||'All oil grades'} onChange={coverage=>patch({coverage})}>
-        <option value="">All oil grades</option>
-        {Object.entries(oilOptions).map(([k,text])=><option value={k} key={k}>{text}</option>)}
-      </Select>:f.mode==='tyres'?<Select icon={Gauge} label="Filter by tyre data" className="manual-select" value={f.coverage}
-        shown={tyreOptions[f.coverage]||'All tyre data'} onChange={coverage=>patch({coverage})}>
-        <option value="">All tyre data</option>
-        {Object.entries(tyreOptions).map(([k,text])=><option value={k} key={k}>{text}</option>)}
-      </Select>:<Select icon={BookOpen} label="Filter by manual type" className="manual-select" value={f.type}
-        shown={f.type==='direct'?'Direct manuals':f.type||<><em>All manual types</em><b>Manuals</b></>} onChange={type=>patch({type})}>
-        <option value="">All manual types</option>
-        <option value="direct">All direct manuals</option>
-        {types.map(t=><option key={t}>{t}</option>)}
+      {coverage&&<Select icon={coverage.icon} label={coverage.label} className="coverage-select" value={f.coverage}
+        shown={coverage.options[f.coverage]||coverage.all} onChange={value=>patch({coverage:value})}>
+        <option value="">{coverage.all}</option>
+        {Object.entries(coverage.options).map(([k,text])=><option value={k} key={k}>{text}</option>)}
       </Select>}
       <span className="select mobile-sort">
         <ArrowUpDown size={17}/><select aria-label="Sort models" value={f.sort+','+f.direction}
           onChange={e=>{const [sort,dir]=e.target.value.split(',');patch({sort,direction:Number(dir)})}}>
-          {[['make','Make'],['name','Model'],['edition','Edition'],['type','Manual type']].flatMap(([key,label])=>[
+          {[['make','Make'],['name','Model'],['edition','Edition'],['type','Manual link']].flatMap(([key,label])=>[
             <option key={key+'asc'} value={key+',1'}>{label} A–Z</option>,
             <option key={key+'desc'} value={key+',-1'}>{label} Z–A</option>
           ])}
@@ -134,7 +131,7 @@ export function Directory({savedView,saved,onSave,filters,patch,reset,allRows,op
   const top=useRef(null)
   const paged=Math.max(1,Math.min(filters.page,Math.ceil(allRows.length/perPage)))
   const rows=allRows.slice((paged-1)*perPage,paged*perPage)
-  const filtered=filters.make || filters.model || filters.year || filters.type || filters.coverage || filters.query.trim()
+  const filtered=filters.make || filters.model || filters.year || filters.coverage || filters.query.trim()
   const emptySaved=savedView && !saved.length
   function toPage(page){
     patch({page})
