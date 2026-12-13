@@ -5,7 +5,6 @@ import {BikeDiagram} from './BikeDiagram'
 import {OilPanel} from './Oil'
 import {TyrePanel} from './Tyres'
 import {Logo} from './ui'
-import {ScanButton,VinScanner} from './VinScanner'
 import {ext,linkAction,modelFor,yearLabel} from './data'
 import {BikePicker} from './InspectionDialogs'
 import {amended,answer,counts,endStep,finish,items,recordBike,recordName,resultLabel} from './inspection'
@@ -46,7 +45,7 @@ function ManualLinks({bike}){
   </div>
 }
 
-function BikeBar({record,choose,scan}){
+function BikeBar({record,choose}){
   const bike=recordBike(record)
   const selected=bike||record.label||record.bikeId
   const complete=!!record.completed
@@ -59,7 +58,6 @@ function BikeBar({record,choose,scan}){
     <div className="bike-bar">
       {complete?<div className="chosen-bike">{details}</div>:
         <button className={selected?'chosen-bike':'chosen-bike choose-bike'} onClick={choose} aria-label={selected?'Change motorcycle, '+recordName(record):'Choose motorcycle'}>{details}</button>}
-      {!complete&&!selected&&<ScanButton onClick={scan}/>}
     </div>
     {bike&&<ManualLinks key={bike.id} bike={bike}/>}
   </div>
@@ -257,7 +255,7 @@ export function Inspections({log}){
     <div className="inspection-grid" ref={area}>
       <Steps {...{record,progress,jump}}/>
       <div className="inspection-work">
-        <BikeBar record={record} choose={()=>setModal('choose')} scan={()=>setModal('vin')}/>
+        <BikeBar record={record} choose={()=>setModal('choose')}/>
         {progress.issue>0&&<Issues {...{progress,record,jump}}/>}
         {record.step===0&&<TyrePanel bike={recordBike(record)} inspection/>}
         {checklist[record.step]?.letter==='O'&&<OilPanel bike={recordBike(record)} inspection/>}
@@ -266,7 +264,6 @@ export function Inspections({log}){
         <p className="inspection-footnote">Based on the Motorcycle Safety Foundation’s <a href={checklistSource} {...ext}>T-CLOCS checklist (PDF) <ArrowUpRight size={13}/></a>. Use your motorcycle’s manual for specifications and procedures.</p>
       </div>
     </div>
-    {modal==='vin'&&<VinScanner context="inspection" choose={b=>choose(b.id,'')} close={close}/>}
     {(modal==='choose'||modal==='new')&&<BikePicker {...{record,choose,close}} creating={modal==='new'}/>}
   </div>
 }

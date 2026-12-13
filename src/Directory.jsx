@@ -1,17 +1,16 @@
-import {useRef,useState} from 'react'
-import {ScanButton,VinScanner} from './VinScanner'
+import {useRef} from 'react'
 import {ArrowDown,ArrowUp,ArrowUpDown,ClipboardCheck,ChevronLeft,ChevronRight,ChevronsUpDown,Motorbike,SearchX,X} from 'lucide-react'
 import {Logo,SearchBox} from './ui'
 import {bikes,makes,modelFor,nameFor,perPage,yearLabel} from './data'
 import {BikeFilters} from './BikeFilters'
 
-function Hero({filters,patch,scan}){
+function Hero({filters,patch}){
   return <section className="hero" aria-label="Motorcycle directory">
     <div className="hero-text">
       <div className="eyebrow"><i/>{bikes.length} models<b/>{makes.length} makes</div>
       <h1>Motorcycle directory</h1>
       <p>Find your bike and start a pre-ride inspection.</p>
-      <SearchBox value={filters.query} update={query=>patch({query})}><ScanButton onClick={scan}/></SearchBox>
+      <SearchBox value={filters.query} update={query=>patch({query})}/>
     </div>
   </section>
 }
@@ -98,12 +97,6 @@ function ModelTable({filters:f,rows,patch,open,inspect}){
 
 export function Directory({filters,patch,reset,allRows,open,inspect}){
   const top=useRef(null)
-  const [scanning,setScanning]=useState(false)
-  function selectScanned(bike){
-    setScanning(false)
-    patch({make:bike.make,model:modelFor(bike),year:bike.referenceYears.length===1?String(bike.referenceYears[0]):'',query:''})
-    open(bike)
-  }
   const paged=Math.max(1,Math.min(filters.page,Math.ceil(allRows.length/perPage)))
   const rows=allRows.slice((paged-1)*perPage,paged*perPage)
   const filtered=filters.make || filters.model || filters.year || filters.query.trim()
@@ -112,8 +105,7 @@ export function Directory({filters,patch,reset,allRows,open,inspect}){
     if(top.current.getBoundingClientRect().top < 0)top.current.scrollIntoView({block:'start'})
   }
   return <>
-    <Hero filters={filters} patch={patch} scan={()=>setScanning(true)}/>
-    {scanning&&<VinScanner choose={selectScanned} close={()=>setScanning(false)}/>}
+    <Hero filters={filters} patch={patch}/>
     <section className="directory" ref={top} aria-label="Motorcycle list">
       <Toolbar {...{filters,patch,reset,filtered}} rows={allRows}/>
       {rows.length?<div className="panel table-wrap">

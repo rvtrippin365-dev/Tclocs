@@ -30,7 +30,7 @@ export function Logo({make}){
     {logos[make]?<img src={logos[make]} alt=""/>:(letters.length>1?letters:make.slice(0,2)).toUpperCase()}
   </span>
 }
-export function SearchBox({value,update,children}){
+export function SearchBox({value,update}){
   const input=useRef(null)
   useEffect(()=>{
     const shortcut = e=>{
@@ -50,7 +50,6 @@ export function SearchBox({value,update,children}){
       spellCheck="false" autoComplete="off"
       onKeyDown={e=>{if(e.key==='Escape'){e.preventDefault();update('')} if(e.key==='Enter')e.target.blur()}}/>
     {value&&<button className="icon-button" aria-label="Clear search" onClick={()=>{update('');input.current.focus()}}><X size={19}/></button>}
-    {children}
   </div>
 }
 export function Select({label,value,onChange,icon:Icon,children,shown,className=''}){

@@ -5,7 +5,7 @@
   "scripts": {
     "build": "node build.mjs",
     "start": "node serve.mjs",
-    "test": "node test.mjs && node test-vin.mjs && node test-vin-match.mjs"
+    "test": "node test.mjs"
   },
   "keywords": [],
   "author": "",
@@ -14,12 +14,10 @@
     "@fontsource-variable/inter": "^5.3.2",
     "@fontsource/barlow-condensed": "^5.3.1",
     "@fontsource/exo-2": "^5.3.1",
-    "@zxing/library": "0.23.0",
     "esbuild": "^0.28.2",
     "fflate": "^0.8.4",
     "lucide-react": "^1.91.0",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1",
-    "tesseract.js": "7.0.0"
+    "react-dom": "^19.3.1"
   }
 }

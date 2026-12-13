@@ -12,7 +12,6 @@ import './inspections.css'
 import './tyres.css'
 import './oil.css'
 import './bikeFilters.css'
-import './vin.css'
 import {baseFilter,bikesById,getResults,nameFor,readLocal,storeLocal} from './data'
 
 function routeInfo(){

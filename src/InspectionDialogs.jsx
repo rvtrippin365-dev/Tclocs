@@ -1,5 +1,4 @@
 import {useState} from 'react'
-import {ScanButton,VinScanner} from './VinScanner'
 import {ArrowRight, Check, ChevronRight, Plus, Search, X} from 'lucide-react'
 import {Logo,Modal} from './ui'
 import {BikeFilters} from './BikeFilters'
@@ -8,7 +7,6 @@ import {counts} from './inspection'
 
 export function BikePicker({record,creating,choose,close}){
   const [q,setQ]=useState('')
-  const [scanning,setScanning]=useState(false)
   const [filters,setFilters]=useState(baseFilter)
   const patch=values=>setFilters(old=>({...old,...values}))
   const narrowed=!!(filters.make||filters.model||filters.year)
@@ -20,7 +18,6 @@ export function BikePicker({record,creating,choose,close}){
     if(filtered.length===1) choose(filtered[0].id,'')
     else if(!filtered.length&&q.trim()) choose(null,q.trim())
   }
-  if(scanning)return <VinScanner context="inspection" choose={b=>choose(b.id,'')} close={()=>setScanning(false)}/>
   return <Modal close={close} title={creating?'New inspection':'Choose motorcycle'}>
     <div className="drawer-body picker">
       <p>{switching?'Choose another motorcycle to start or resume its checklist.':
@@ -30,7 +27,6 @@ export function BikePicker({record,creating,choose,close}){
         <input aria-label="Search motorcycles or enter a name" placeholder="Search or name a bike" maxLength={90}
           value={q} onChange={e=>setQ(e.target.value)} onKeyDown={submitSearch}/>
         {q&&<button className="icon-button" aria-label="Clear motorcycle search" onClick={()=>setQ('')}><X size={16}/></button>}
-        {!q&&<ScanButton onClick={()=>setScanning(true)}/>}
       </div>
       <BikeFilters filters={{...filters,query:q}} patch={patch}/>
       {narrowed&&<button className="reset picker-reset" onClick={()=>setFilters(baseFilter)}><X size={14}/>Clear filters</button>}
