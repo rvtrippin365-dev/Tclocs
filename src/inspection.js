@@ -5,11 +5,11 @@ export const items=checklist.flatMap(section=>section.items)
 export const endStep=checklist.length
 export const resultLabel={pass:'Pass',issue:'Issue',na:'N/A'}
 
-export function blankInspection(bikeId=null,label='',unit='mi'){
+export function blankInspection(bikeId=null,label=''){
   const timestamp=Date.now()
   return {
     id:globalThis.crypto?.randomUUID?.()||timestamp.toString(36)+Math.random().toString(36).slice(2),
-    bikeId,label,started:timestamp,updated:timestamp,completed:null,step:0,answers:{},notes:{},summary:'',mileage:'',unit
+    bikeId,label,started:timestamp,updated:timestamp,completed:null,step:0,answers:{},notes:{},summary:''
   }
 }
 export function recordBike(record){

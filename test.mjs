@@ -113,6 +113,7 @@ const emptyProgress={pass:0,issue:0,na:0,done:0,remaining:30}
 assert.equal(recordName(blank),'BMW R 1200 GS')
 assert.deepEqual(recordBike(blank),bikes[0])
 assert.equal(blank.completed,null)
+assert.ok(!Object.hasOwn(blank,'mileage')&&!Object.hasOwn(blank,'unit'))
 assert.deepEqual(counts(blank.answers),emptyProgress)
 assert.strictEqual(answer(blank,tyres,'na'),blank)
 assert.strictEqual(answer(blank,tyres,'other'),blank)
@@ -136,7 +137,7 @@ for(const item of [tyres,pressure,cables]){
 
 const note='Rear tyre, cut near "rim"'
 const summary='Book a service'
-let draft=amended(mixed,{notes:{tyres:note},summary,mileage:'13450'})
+let draft=amended(mixed,{notes:{tyres:note},summary})
 for(const item of items.slice(0,-1)){
   if(!draft.answers[item.id]) draft=answer(draft,item,'pass')
 }
@@ -157,11 +158,16 @@ assert.strictEqual(answer(complete,tyres,'pass'),complete)
 assert.strictEqual(finish(complete,ended+1),complete)
 assert.deepEqual(complete,snapshot)
 
-const custom=amended(blankInspection(null,'Blue, "Commuter"','km'),{mileage:'601'})
+const custom=blankInspection(null,'Blue, "Commuter"')
 assert.equal(recordBike(custom),null)
 assert.equal(recordName(custom),custom.label)
 assert.equal(recordName(blankInspection()),'My motorcycle')
 const emptyLog=validLog(null)
+const legacyDraft={...draft,mileage:'13450',unit:'km'}
+const resumed=validLog({current:draft.id,records:[legacyDraft]}).records[0]
+assert.deepEqual(resumed.answers,draft.answers)
+assert.deepEqual(resumed.notes,draft.notes)
+assert.equal(resumed.summary,summary)
 const originalLog=saveRecord(emptyLog,draft)
 const twoRecords=saveRecord(originalLog,custom)
 const history=saveRecord(twoRecords,complete)

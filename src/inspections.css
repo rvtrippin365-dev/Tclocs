@@ -41,6 +41,8 @@
 .inspection-work{display:grid;grid-template-columns:100%;gap:16px;min-width:0}
 .bike-bar{display:flex;align-items:center;gap:14px;min-height:72px;padding:14px var(--inset)}
 .chosen-bike{display:flex;align-items:center;gap:11px;font-weight:630;font-size:15px;line-height:1.35;letter-spacing:-.24px;text-align:left;min-width:0;min-height:40px;justify-content:flex-start}
+button.chosen-bike:only-child{width:100%}
+button.chosen-bike:only-child>svg:last-child{margin-left:auto}
 .chosen-bike span{overflow-wrap:anywhere}
 .chosen-bike>.logo{width:31px;height:31px}
 .chosen-bike>svg{color:var(--muted)}
@@ -53,12 +55,6 @@
 .manual-actions .copy{color:var(--muted);width:32px;height:32px}
 .guide-link{display:flex;align-items:center;min-height:36px;font-size:12.5px;font-weight:570;gap:5px;color:var(--orange)}
 .guide-link:hover{text-decoration:underline}
-.mileage,.final-mileage{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--muted);font-weight:510;margin-left:auto}
-.mileage>div{display:flex;border:1px solid var(--border);border-radius:7px;height:38px;align-items:center;background:var(--panel);color:var(--text);padding:0 8px 0 11px}
-.mileage input{min-width:0;width:86px;outline:none;height:100%}
-.mileage input::placeholder{color:var(--grey);font-size:13px;font-weight:420}
-.mileage>div:focus-within{border-color:var(--accent);box-shadow:0 0 0 2px #f5713c1f}
-.mileage select{border-left:1px solid var(--line);border-radius:0;padding:1px 0 1px 6px;background:var(--panel);color:var(--muted);font-size:13px}
 .checks-panel{overflow:hidden}
 .checks-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:22px var(--inset) 20px}
 .checks-heading h2{font-size:25px;letter-spacing:-.78px;outline:none}
@@ -144,8 +140,6 @@
   .check-actions{gap:6px}
   .check-actions button{padding-inline:10px}
   .bike-bar{flex-wrap:wrap;gap:5px 12px}
-  .mileage{gap:8px}
-  .mileage input{width:75px}
   .chosen-bike{font-size:14px}
 }
 @media (max-width:985px){
@@ -161,9 +155,6 @@
   .inspection-intro p{font-size:12px;gap:6px}
   .inspection-intro .primary{font-size:13px;padding-inline:12px}
   .review-stats{gap:14px}
-  .mileage:only-child{margin:0}
-  .mileage{margin-left:0}
-  .bike-bar .mileage:last-child{margin-left:auto}
   .bike-bar{gap:9px 15px}
 }
 @media (max-width:840px) and (min-width:716px){
@@ -208,18 +199,14 @@
   .review-link{margin:0;background:var(--soft)}
   .review-link .step-badge svg{width:19px;height:19px}
   .inspection-work{gap:12px}
-  .bike-bar{padding:9px var(--inset) 13px;gap:5px 10px}
+  .bike-bar{padding:10px var(--inset);min-height:60px;gap:5px 10px}
   .chosen-bike{gap:9px;min-height:40px;font-size:14px}
   .chosen-bike>.logo{height:27px;width:27px}
   .chosen-bike svg:first-child{width:22px}
   .manual-actions{gap:1px 11px}
   .manual-actions .guide-link{font-size:12px}
   .manual-actions .guide-link svg:last-child{display:none}
-  .bike-bar .mileage:last-child{width:100%;justify-content:space-between;gap:8px}
-  .mileage>div{height:35px;padding-inline:9px 6px}
-  .mileage input,.mileage select,.picker input,.inspection-note{font-size:16px}
-  .mileage select{font-size:14px}
-  .mileage input{width:94px}
+  .picker input,.inspection-note{font-size:16px}
   .checks-heading{padding-block:17px}
   .checks-heading h2{font-size:21px;letter-spacing:-.5px}
   .kicker{font-size:10px;letter-spacing:1px}

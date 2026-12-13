@@ -35,7 +35,7 @@ export function useInspectionLog(){
   function start(bikeId=null,label='',resume=false){
     const previous=resume && log.records.find(item=>!item.completed && item.bikeId===bikeId && item.label===label)
     if(previous) commit({...log,current:previous.id})
-    else commit(saveRecord(log,blankInspection(bikeId,label,record.unit)))
+    else commit(saveRecord(log,blankInspection(bikeId,label)))
   }
   return {record,storageError,stored:!!stored,update,start}
 }

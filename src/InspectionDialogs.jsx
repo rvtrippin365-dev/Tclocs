@@ -13,7 +13,7 @@ export function BikePicker({record,creating,choose,close}){
   const patch=values=>setFilters(old=>({...old,...values}))
   const narrowed=!!(filters.make||filters.model||filters.year)
   const filtered=getResults({...filters,query:q})
-  const switching=!creating&&(record.bikeId||record.label)&&(counts(record.answers).done||Object.keys(record.notes).length||record.mileage||record.summary)
+  const switching=!creating&&(record.bikeId||record.label)&&(counts(record.answers).done||Object.keys(record.notes).length||record.summary)
   function submitSearch(event){
     if(event.key!=='Enter'||event.nativeEvent.isComposing)return
     event.preventDefault()

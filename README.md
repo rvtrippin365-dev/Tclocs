@@ -52,7 +52,7 @@ The oil reference is also in each model’s details and under **Oil and other fl
 
 ## Inspecting your motorcycle
 
-1. Select **Inspections** and choose your motorcycle or enter a custom name. You can also open a directory entry and select **Inspect this motorcycle** to start or resume a draft for that model. The odometer reading is optional. Manual links appear for a selected directory bike. Custom bikes have no assigned manual.
+1. Select **Inspections** and choose your motorcycle or enter a custom name. You can also open a directory entry and select **Inspect this motorcycle** to start or resume a draft for that model. Manual links appear for a selected directory bike. Custom bikes have no assigned manual.
 2. Work through tyres and wheels, controls, lights and electrics, oil and other fluids, chassis, and stands. Mark each check **Pass** or **Issue**. Use **N/A** only where a part is not fitted. Select the same result again to clear it. Add notes for readings and faults.
 3. Choose **Review inspection** to find missed checks or revisit a section. Once each check has a result, choose **Finish inspection** to save a read-only report. Start a new inspection for each ride.
 4. Your current checklist reopens in this browser. The app keeps records on this device but does not list past reports.

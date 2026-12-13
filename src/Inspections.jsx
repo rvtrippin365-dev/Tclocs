@@ -46,7 +46,7 @@ function ManualLinks({bike}){
   </div>
 }
 
-function BikeBar({record,patch,choose,scan}){
+function BikeBar({record,choose,scan}){
   const bike=recordBike(record)
   const selected=bike||record.label||record.bikeId
   const complete=!!record.completed
@@ -60,13 +60,6 @@ function BikeBar({record,patch,choose,scan}){
       {complete?<div className="chosen-bike">{details}</div>:
         <button className={selected?'chosen-bike':'chosen-bike choose-bike'} onClick={choose} aria-label={selected?'Change motorcycle, '+recordName(record):'Choose motorcycle'}>{details}</button>}
       {!complete&&!selected&&<ScanButton onClick={scan}/>}
-      {!complete?<div className="mileage">
-        <label htmlFor="odometer">Odometer</label>
-        <div><input type="text" inputMode="decimal" placeholder="Optional" id="odometer" maxLength={10} value={record.mileage}
-          onChange={e=>{const v=e.target.value.replace(',','.');if(/^(?:\d{1,8}(?:\.\d{0,1})?)?$/.test(v))patch({mileage:v})}}/>
-          <select aria-label="Distance unit" value={record.unit} onChange={e=>patch({unit:e.target.value})}><option>mi</option><option>km</option></select>
-        </div>
-      </div>:record.mileage&&<span className="final-mileage">Odometer <strong>{record.mileage} {record.unit}</strong></span>}
     </div>
     {bike&&<ManualLinks key={bike.id} bike={bike}/>}
   </div>
@@ -236,7 +229,7 @@ export function Inspections({log}){
     const changed=record.bikeId!==bikeId || record.label!==label
     if(modal==='new')start(bikeId,label)
     else if(changed){
-      if((record.bikeId||record.label)&&(progress.done||Object.keys(record.notes).length||record.mileage||record.summary)) start(bikeId,label,true)
+      if((record.bikeId||record.label)&&(progress.done||Object.keys(record.notes).length||record.summary)) start(bikeId,label,true)
       else patch({bikeId,label})
     }
     close()
@@ -264,7 +257,7 @@ export function Inspections({log}){
     <div className="inspection-grid" ref={area}>
       <Steps {...{record,progress,jump}}/>
       <div className="inspection-work">
-        <BikeBar record={record} patch={patch} choose={()=>setModal('choose')} scan={()=>setModal('vin')}/>
+        <BikeBar record={record} choose={()=>setModal('choose')} scan={()=>setModal('vin')}/>
         {progress.issue>0&&<Issues {...{progress,record,jump}}/>}
         {record.step===0&&<TyrePanel bike={recordBike(record)} inspection/>}
         {checklist[record.step]?.letter==='O'&&<OilPanel bike={recordBike(record)} inspection/>}
