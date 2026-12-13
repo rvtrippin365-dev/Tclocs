@@ -1,52 +1,30 @@
 import {useRef,useState} from 'react'
 import {ScanButton,VinScanner} from './VinScanner'
 import {ArrowDown,ArrowUp,ArrowUpDown,ClipboardCheck,ChevronLeft,ChevronRight,ChevronsUpDown,Motorbike,SearchX,X} from 'lucide-react'
-import {Logo,SearchBox,Select} from './ui'
+import {Logo,SearchBox} from './ui'
 import {bikes,makes,modelFor,nameFor,perPage,yearLabel} from './data'
-import {tyreOptions} from './tyreData'
-import {TyreList} from './Tyres'
-import {oilOptions} from './oilData'
 import {BikeFilters} from './BikeFilters'
-import {OilList} from './Oil'
-import {Droplet,Gauge} from 'lucide-react'
 
 function Hero({filters,patch,scan}){
   return <section className="hero" aria-label="Motorcycle directory">
     <div className="hero-text">
       <div className="eyebrow"><i/>{bikes.length} models<b/>{makes.length} makes</div>
       <h1>Motorcycle directory</h1>
-      <p>Check tyres and engine oil, or start a pre-ride inspection.</p>
+      <p>Find your bike and start a pre-ride inspection.</p>
       <SearchBox value={filters.query} update={query=>patch({query})}><ScanButton onClick={scan}/></SearchBox>
     </div>
   </section>
 }
 
-const coverageFilters={
-  oil:{icon:Droplet,label:'Filter by oil grade',all:'All oil grades',options:oilOptions},
-  tyres:{icon:Gauge,label:'Filter by tyre data',all:'All tyre data',options:tyreOptions}
-}
-
 function Toolbar({filters:f,rows,patch,reset,filtered}){
-  const coverage=coverageFilters[f.mode]
-  const switchMode=mode=>{if(f.mode!==mode)patch({mode,coverage:''})}
-  return <div className="toolbar" data-mode={f.mode}>
+  return <div className="toolbar">
     <div className="results-title">
-      <h2 className="sr-only">{filtered?'Results':'All models'}</h2>
-      <div className="directory-mode" role="group" aria-label="Directory view">
-        <button aria-pressed={f.mode==='directory'} onClick={()=>switchMode('directory')}><Motorbike size={18}/>Bikes</button>
-        <button aria-pressed={f.mode==='tyres'} onClick={()=>switchMode('tyres')}><Gauge size={17}/>Tyres</button>
-        <button aria-pressed={f.mode==='oil'} onClick={()=>switchMode('oil')}><Droplet size={16}/>Oil</button>
-      </div>
+      <h2><Motorbike size={22}/>Bikes</h2>
       <span className="counter" aria-live="polite" aria-atomic="true">{rows.length}<span className="sr-only"> models</span></span>
       {filtered && <button className="reset" onClick={reset}><X size={14}/>Clear filters</button>}
     </div>
     <div className="controls">
       <BikeFilters filters={f} patch={patch}/>
-      {coverage&&<Select icon={coverage.icon} label={coverage.label} className="coverage-select" value={f.coverage}
-        shown={coverage.options[f.coverage]||coverage.all} onChange={value=>patch({coverage:value})}>
-        <option value="">{coverage.all}</option>
-        {Object.entries(coverage.options).map(([k,text])=><option value={k} key={k}>{text}</option>)}
-      </Select>}
       <span className="select mobile-sort">
         <ArrowUpDown size={17}/><select aria-label="Sort models" value={f.sort+','+f.direction}
           onChange={e=>{const [sort,dir]=e.target.value.split(',');patch({sort,direction:Number(dir)})}}>
@@ -123,12 +101,12 @@ export function Directory({filters,patch,reset,allRows,open,inspect}){
   const [scanning,setScanning]=useState(false)
   function selectScanned(bike){
     setScanning(false)
-    patch({make:bike.make,model:modelFor(bike),year:bike.referenceYears.length===1?String(bike.referenceYears[0]):'',query:'',coverage:''})
+    patch({make:bike.make,model:modelFor(bike),year:bike.referenceYears.length===1?String(bike.referenceYears[0]):'',query:''})
     open(bike)
   }
   const paged=Math.max(1,Math.min(filters.page,Math.ceil(allRows.length/perPage)))
   const rows=allRows.slice((paged-1)*perPage,paged*perPage)
-  const filtered=filters.make || filters.model || filters.year || filters.coverage || filters.query.trim()
+  const filtered=filters.make || filters.model || filters.year || filters.query.trim()
   function toPage(page){
     patch({page})
     if(top.current.getBoundingClientRect().top < 0)top.current.scrollIntoView({block:'start'})
@@ -139,7 +117,7 @@ export function Directory({filters,patch,reset,allRows,open,inspect}){
     <section className="directory" ref={top} aria-label="Motorcycle list">
       <Toolbar {...{filters,patch,reset,filtered}} rows={allRows}/>
       {rows.length?<div className="panel table-wrap">
-        {filters.mode==='oil'?<OilList {...{rows,open}}/>:filters.mode==='tyres'?<TyreList {...{rows,open}}/>:<ModelTable {...{filters,rows,patch,open,inspect}}/>}
+        <ModelTable {...{filters,rows,patch,open,inspect}}/>
         <Pagination count={allRows.length} current={paged} go={toPage}/>
       </div>:<div className="empty panel">
         <SearchX size={32}/><h2>No matching models</h2><p>Try another make, model or year, or clear your filters.</p>

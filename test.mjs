@@ -21,10 +21,8 @@ assert.deepEqual(find('Ninja ZX-6R').map(b=>b.model),['Ninja ZX-6R · 2002','Nin
 const zx={...baseFilter,make:'Kawasaki',model:'Ninja ZX-6R'}
 assert.equal(modelFor(bikesById.get(53)),zx.model)
 assert.deepEqual(yearOptions(getResults(zx)),['2024','2002'])
-for(const mode of ['directory','tyres','oil']){
-  assert.deepEqual(getResults({...zx,mode,year:'2002'}).map(b=>b.id),[53])
-  assert.deepEqual(getResults({...zx,mode,year:'2024'}).map(b=>b.id),[32])
-}
+assert.deepEqual(getResults({...zx,year:'2002'}).map(b=>b.id),[53])
+assert.deepEqual(getResults({...zx,year:'2024'}).map(b=>b.id),[32])
 const deauville=getResults({...baseFilter,make:'Honda',model:'NT650V Deauville',year:'2001'})
 assert.equal(deauville.length,1)
 assert.equal(yearLabel(deauville[0]),'1998–2005')
@@ -187,7 +185,6 @@ const specBundle=await build({
 })
 const spec=await import('data:text/javascript;base64,'+Buffer.from(specBundle.outputFiles[0].contents).toString('base64'))
 const lookup=(id)=>spec.tyreData(spec.bikesById.get(id))
-const tyreMatches=coverage=>spec.getResults({...baseFilter,mode:'tyres',coverage})
 const completePair=table=>!!table?.length && table.every(row=>row[1]!=='—'&&row[2]!=='—')
 for (const bike of bikes){
   const v=spec.tyreData(bike)
@@ -206,10 +203,10 @@ for (const bike of bikes){
     }
   }
 }
-assert.equal(tyreMatches('both').length,173)
-assert.equal(tyreMatches('both').length+tyreMatches('missing').length,bikes.length)
-assert.equal(tyreMatches('none').length,0)
-assert.equal(tyreMatches('wear').length,23)
+const tyreSpecs=bikes.map(spec.tyreData)
+assert.equal(tyreSpecs.filter(v=>completePair(v.p)&&completePair(v.t)).length,173)
+assert.ok(tyreSpecs.every(v=>v.p||v.t))
+assert.equal(tyreSpecs.filter(v=>v.wear&&!v.t).length,23)
 assert.equal(bikes.filter(b=>completePair(spec.tyreData(b).p)).length,195)
 assert.equal(bikes.filter(b=>completePair(spec.tyreData(b).t)).length,177)
 assert.deepEqual(lookup(401).p[0],['Cold, 0–90 kg','210 kPa (30 psi)','230 kPa (33 psi)'])
@@ -217,7 +214,7 @@ assert.deepEqual(lookup(401).t[0],['Minimum','1.6 mm','1.6 mm'])
 assert.equal(lookup(278).p[1][2],'280 kPa (41 psi)')
 assert.equal(lookup(176).p[0][2],'—')
 for(const id of [379,389,396,398])assert.ok(!lookup(id).p&&lookup(id).reason.includes('conflict'))
-console.log('Checked all 200 tyre records, references, numeric units, load conditions, incomplete entries and coverage filters.')
+console.log('Checked all 200 tyre records, references, numeric units, load conditions and incomplete entries.')
 
 // Oil recommendations are tied to the same stable IDs as the manuals.
 const oilBundle=await build({
@@ -226,21 +223,12 @@ const oilBundle=await build({
 })
 const oil=await import('data:text/javascript;base64,'+Buffer.from(oilBundle.outputFiles[0].contents).toString('base64'))
 assert.deepEqual(Object.keys(oil.oils).map(Number),bikes.map(b=>b.id).sort((a,b)=>a-b))
-const byGrade=(coverage,make='')=>oil.getResults({...baseFilter,mode:'oil',coverage,make})
-assert.equal(byGrade('').length,bikes.length)
 for(const bike of bikes){
   const {scope,grade,spec:quality,ref,url,other}=oil.oilData(bike)
   assert.ok(scope && quality && ref && new URL(url).protocol==='https:',bike.model)
   assert.match(grade,/^SAE \d{1,2}W-\d{2}( or \d{1,2}W-\d{2})*$/)
   if(other)assert.ok(other.ref && new URL(other.url).protocol==='https:')
-  for(const g of grade.slice(4).split(' or '))assert.ok(oil.oilOptions[g]&&oil.matchOil(bike,g))
 }
-for(const grade of Object.keys(oil.oilOptions)){
-  const exact=bikes.filter(b=>oil.oilData(b).grade.slice(4).split(' or ').includes(grade))
-  assert.deepEqual(new Set(byGrade(grade).map(b=>b.id)),new Set(exact.map(b=>b.id)))
-}
-assert.deepEqual(byGrade('0W-30','BMW'),[])
-assert.ok(byGrade('5W-40','BMW').some(b=>b.id===2))
 assert.equal(oil.oils[53].scope,lookup(53).scope)
 assert.equal(oil.oils[53].url,lookup(53).url)
 assert.equal(oil.oils[279].grade,'SAE 5W-40 or 10W-50')
@@ -250,4 +238,4 @@ for(const id of [114,252]){
   assert.match(oil.oils[id].note,/conflict/i)
 }
 assert.equal(oil.oils[176].other.url.includes('Novecento'),true)
-console.log('Verified engine oil recommendations, grade filters and handbook references for every model.')
+console.log('Verified engine oil recommendations and handbook references for every model.')

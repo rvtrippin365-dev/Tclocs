@@ -16,25 +16,20 @@ import './vin.css'
 import {baseFilter,bikesById,getResults,nameFor,readLocal,storeLocal} from './data'
 
 function routeInfo(){
-  const [,view='directory',id]=location.hash.match(/^#(directory|tyres|oil|inspections)(?:\/model\/(\d+))?$/)||[]
+  // Older specification links still open the corresponding bike.
+  const [,section,id]=location.hash.match(/^#(directory|tyres|oil|inspections)(?:\/model\/(\d+))?$/)||[]
+  const view=section==='inspections'?'inspections':'directory'
   return {view,bike:id?bikesById.get(Number(id)):null}
 }
 function App() {
   const [route,setRoute]=useState(routeInfo)
   const {view,bike}=route
   const [dark,setDark]=useState(()=>readLocal('dark',false))
-  const [filtersByView,setFilters]=useState({directory:baseFilter,tyres:{...baseFilter,mode:'tyres'},oil:{...baseFilter,mode:'oil'}})
+  const [filters,setFilters]=useState(baseFilter)
   const inspections=useInspectionLog()
-  const filters=filtersByView[view]||baseFilter
   const allRows=useMemo(()=>getResults(filters),[filters])
-  const nearby=allRows
-  const setForView=(view,filters)=>setFilters(old=>({...old,[view]:filters}))
-  const patch=values=>{
-    const target=values.mode||view
-    setForView(target,{...filters,page:1,...values})
-    if(target!==view)navigate(target)
-  }
-  const reset=()=>setForView(view,{...baseFilter,mode:filters.mode})
+  const patch=values=>setFilters(old=>({...old,page:1,...values}))
+  const reset=()=>setFilters(baseFilter)
   const navigate=(view,sub='',replace=false)=>{
     const target='#'+view+sub
     if(location.hash!==target){
@@ -43,7 +38,7 @@ function App() {
     }
   }
   const go=(next,resetAll=false)=>{
-    if(resetAll) setForView(next,baseFilter)
+    if(resetAll) reset()
     navigate(next)
     window.scrollTo(0,0)
   }
@@ -69,15 +64,15 @@ function App() {
     storeLocal('dark',dark)
   },[dark])
   useEffect(()=>{
-    document.title='TCLOCS · '+(bike?nameFor(bike):view==='directory'?'Motorcycle Directory':view==='oil'?'Engine oil':view==='tyres'?'Tyre specifications':'Inspections')
+    document.title='TCLOCS · '+(bike?nameFor(bike):view==='directory'?'Motorcycle Directory':'Inspections')
   },[route])
   return <>
-    <Header view={view==='tyres'||view==='oil'?'directory':view} {...{go,dark,setDark}}/>
+    <Header {...{view,go,dark,setDark}}/>
     <main className="wrap">
       {view==='inspections'?<Inspections log={inspections}/>:<Directory {...{filters,patch,reset,allRows,open,inspect}}/>}
     </main>
     <footer className="wrap"><p>TCLOCS · Motorcycle directory and pre-ride inspections</p></footer>
-    {bike && <Details mode={filters.mode} {...{bike,close,nearby,inspect}} browse={b=>navigate(view,'/model/'+b.id,true)}/>}
+    {bike && <Details nearby={allRows} {...{bike,close,inspect}} browse={b=>navigate(view,'/model/'+b.id,true)}/>}
   </>
 }
 createRoot(document.getElementById('root')).render(<App/>)

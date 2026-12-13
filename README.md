@@ -36,7 +36,7 @@ Barcode reading, typed entry and remembered links can work offline. New automati
 
 ## Tyre reference
 
-Choose **Tyres** in the directory or open `#tyres`. Each entry identifies the model or manual edition, with separate front and rear columns. Select **All tyre data** to filter for pressures, numeric tread figures or missing values. The same reference appears in the model details and in the first inspection section for a directory bike. No specification is assigned to custom names.
+Select a motorcycle to see its tyre specifications, including separate front and rear values. The same information appears in the first inspection section. Custom bikes have no assigned specifications.
 
 Use the stated year, market, variant, tyre sizes and load to determine whether the figures apply to your bike. Some directory entries represent multiple model years. The tyre section of the inspection checklist links to the handbook used for the figures. Its edition can differ from the one listed in the directory.
 
@@ -44,11 +44,11 @@ Check pressures cold and compare the correct handbook with the label on the moto
 
 ## Engine oil
 
-Choose **Oil** in the directory or open `#oil`. Search by make and model or use **All oil grades** to filter the listed SAE viscosity grades. The filter checks the main grade field. The manual may list additional options for specific temperatures.
+Select a motorcycle to see its recommended engine oil grade and quality specification. The manual may list additional options for specific temperatures.
 
 Check the precise variant and edition under **Applies to**. Check the handbook linked in the checklist’s oil section for the exact specification. Match the quality specification and viscosity to your motorcycle and expected temperatures. Follow the manufacturer's restrictions. Where the engine and gearbox have separate oil supplies, check the handbook for the gearbox specifications.
 
-The oil reference is also in each model’s details and under **Oil and other fluids** during an inspection. A custom bike has no assigned manual or oil specification.
+The oil reference also appears under **Oil and other fluids** during an inspection. A custom bike has no assigned manual or oil specification.
 
 ## Inspecting your motorcycle
 

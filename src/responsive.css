@@ -41,10 +41,8 @@
   .models th:nth-child(3){width:22%}
   .models .make div{font-size:13px}
   .toolbar .select:first-child{max-width:169px}
-  .toolbar .coverage-select{max-width:175px}
   .results-title{gap:7px}
   .results-title h2{font-size:21px}
-  .toolbar .reset{width:100%;justify-content:flex-start;padding:0}
   .toolbar .controls{flex:none}
 }
 @media(max-width:840px){
@@ -88,7 +86,7 @@
   .results-title h2{font-size:20px;letter-spacing:-.55px}
   .toolbar .reset{width:auto;font-size:12px;margin-left:4px}
   .counter{line-height:21px;min-width:22px;font-size:11.5px;padding:0 8px}
-  .toolbar .select,.toolbar .coverage-select,.toolbar .select:first-child{font-size:13px;min-width:0;max-width:none;gap:3px;padding:0 7px;height:38px;justify-content:space-between}
+  .toolbar .select,.toolbar .select:first-child{font-size:13px;min-width:0;max-width:none;gap:3px;padding:0 7px;height:38px;justify-content:space-between}
   .toolbar .select{padding-left:10px}
   .toolbar .controls svg:last-of-type{margin-left:0}
   .models,.models tbody{display:block}
@@ -125,6 +123,7 @@
   .hero:before{background-size:auto 88%;background-position:right -55px top 0}
   .hero h1{font-size:clamp(37px,10.2vw,45px)}
   .hero .eyebrow{font-size:9px;letter-spacing:1px}
+  .toolbar .reset{margin:0;padding:4px}
   .toolbar .select{font-size:12.5px;padding:0 6px 0 9px}
   .models tr{padding:13px 9px 9px 14px;column-gap:11px}
   .models .logo{width:32px;height:32px}

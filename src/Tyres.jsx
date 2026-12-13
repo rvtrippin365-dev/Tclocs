@@ -1,6 +1,5 @@
-import {ArrowUpRight,BookOpen,ChevronDown,ChevronRight,Gauge,Info} from 'lucide-react'
-import {ext,modelFor,nameFor,yearLabel} from './data'
-import {Logo} from './ui'
+import {ArrowUpRight,BookOpen,ChevronDown,Gauge,Info} from 'lucide-react'
+import {ext} from './data'
 import {tyreData,tyreScope,tyreSource} from './tyreData'
 
 function Reading({value}){
@@ -51,15 +50,4 @@ export function TyrePanel({bike,inspection=false}){
     <Specification bike={bike} inspection={inspection}/>
     {(p||t||wear)?<Caution/>:<p className="tyre-caution">Check the matching handbook and the pressure label on the bike before riding.</p>}
   </details>
-}
-export function TyreList({rows,open}){
-  return <div className="tyre-list">
-    <Caution/>
-    {rows.map(b=><article className="tyre-entry" key={b.id}>
-      <button className="tyre-name" onClick={()=>open(b)} aria-label={'View '+nameFor(b)+' details'}>
-        <Logo make={b.make}/><span>{b.make} · {yearLabel(b)}<strong>{modelFor(b)}</strong></span><ChevronRight size={16}/>
-      </button>
-      <Specification bike={b}/>
-    </article>)}
-  </div>
 }

@@ -1,6 +1,4 @@
 import data from '../assets/data.json'
-import {matchOil} from './oilData'
-import {matchTyres} from './tyreData'
 export const {bikes}=data
 // IDs are stable across directory changes, including deletions.
 export const bikesById=new Map(bikes.map(b=>[b.id,b]))
@@ -8,7 +6,7 @@ export const fmt = x => x.toLocaleString('en-GB')
 export const makes = [...new Set(bikes.map(b=>b.make))].sort((a,b)=>a.localeCompare(b,'en'))
 export const isDirect = b => !['Model manual page','Model search','Manual download listing'].includes(b.type)
 export const linkAction = b => isDirect(b)?'Open manual':b.type==='Model search'?'Search for manual':b.type==='Model manual page'?'Open model page':'View downloads'
-export const baseFilter = {make:'',model:'',year:'',query:'',sort:'make',direction:1,page:1,mode:'directory',coverage:''}
+export const baseFilter = {make:'',model:'',year:'',query:'',sort:'make',direction:1,page:1}
 export const perPage = 20
 export const ext={target:'_blank',rel:'noopener noreferrer'}
 export const normalise=s=>s.toLowerCase().normalize('NFD').replace(/[^a-z0-9]/g,'')
@@ -37,8 +35,6 @@ export function getResults(filters) {
     if (make && make!==b.make) return false
     if(model && modelFor(b)!==model)return false
     if(year && !b.referenceYears.includes(Number(year)))return false
-    if(filters.mode==='oil' && !matchOil(b,filters.coverage))return false
-    if(filters.mode==='tyres' && !matchTyres(b,filters.coverage)) return false
     return true
   })
   if (needle) {
@@ -55,10 +51,6 @@ export function getResults(filters) {
   }
   const key = sort==='name' ? 'model' : sort==='edition' ? sort : 'make'
   return results.sort((a,b)=>{
-    if(filters.mode==='tyres'){
-      const available=Number(matchTyres(b,'any'))-Number(matchTyres(a,'any'))
-      if(available)return available
-    }
     const diff = compare(a[key],b[key]) || compare(a.make,b.make) || compare(a.model,b.model)
     return diff*direction
   })
